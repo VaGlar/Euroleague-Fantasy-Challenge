@@ -2106,7 +2106,7 @@
   {
    "round": 15,
    "trades": 3,
-   "bank": 0.1,
+   "bank": 0.0,
    "squad": [
     {
      "id": 3766,
@@ -2115,20 +2115,9 @@
      "person_id": "003469",
      "name": "VEZENKOV, SASHA",
      "team": "OLY",
-     "role": "πάγκος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 27.1
-    },
-    {
-     "id": 3834,
-     "price": 16.6,
-     "position": "Guard",
-     "person_id": "012640",
-     "name": "HIFI, NADIR",
-     "team": "PRS",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 21.2
     },
     {
      "id": 3850,
@@ -2138,8 +2127,19 @@
      "name": "MALEDON, THEO",
      "team": "MAD",
      "role": "5άδα",
-     "captain": false,
+     "captain": true,
      "x_now": 18.9
+    },
+    {
+     "id": 3791,
+     "price": 15.3,
+     "position": "Guard",
+     "person_id": "013369",
+     "name": "JONES, CARLIK",
+     "team": "PAR",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 18.7
     },
     {
      "id": 7424,
@@ -2153,15 +2153,15 @@
      "x_now": 18.3
     },
     {
-     "id": 3806,
-     "price": 10.8,
-     "position": "Guard",
-     "person_id": "013370",
-     "name": "WASHINGTON, DUANE",
-     "team": "MUN",
-     "role": "5άδα",
+     "id": 7221,
+     "price": 13.5,
+     "position": "Forward",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
+     "role": "πάγκος",
      "captain": false,
-     "x_now": 15.3
+     "x_now": 17.1
     },
     {
      "id": 3872,
@@ -2181,31 +2181,9 @@
      "person_id": "008325",
      "name": "KAMENJAS, KENAN",
      "team": "BAS",
-     "role": "6ος",
-     "captain": false,
-     "x_now": 11.5
-    },
-    {
-     "id": 3936,
-     "price": 4.7,
-     "position": "Forward",
-     "person_id": "011085",
-     "name": "ROGKAVOPOULOS, NIKOLAOS",
-     "team": "PAN",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 5.0
-    },
-    {
-     "id": 3983,
-     "price": 5.0,
-     "position": "Forward",
-     "person_id": "007960",
-     "name": "DAVIDOVAC, DEJAN",
-     "team": "RED",
      "role": "5άδα",
      "captain": false,
-     "x_now": 4.4
+     "x_now": 11.5
     },
     {
      "id": 3971,
@@ -2214,9 +2192,20 @@
      "person_id": "004761",
      "name": "MARINKOVIC, VANJA",
      "team": "PAR",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 4.3
+    },
+    {
+     "id": 11541,
+     "price": 4.4,
+     "position": "Guard",
+     "person_id": "014741",
+     "name": "CARDENAS, ALVARO",
+     "team": "PAM",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 4.2
     },
     {
      "id": 4005,
@@ -2228,10 +2217,21 @@
      "role": "πάγκος",
      "captain": false,
      "x_now": 3.9
+    },
+    {
+     "id": 3867,
+     "price": 4.0,
+     "position": "Forward",
+     "person_id": "001255",
+     "name": "PAPANIKOLAOU, KOSTAS",
+     "team": "OLY",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 2.8
     }
    ],
-   "x_total": 148.0,
-   "decided_at": "2026-11-30T05:09+00:00"
+   "x_total": 145.2,
+   "decided_at": "2026-12-01T05:11+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2242,5 +2242,5 @@
   "raw": 1654.2,
   "avg_raw": 1393.5
  },
- "generated": "2026-11-30T05:09:48.306134+00:00"
+ "generated": "2026-12-01T05:11:01.063556+00:00"
 }
