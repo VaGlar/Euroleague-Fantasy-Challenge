@@ -66,3 +66,45 @@ Each round's top 20 by the model: predicted 17.6, actual 15.0 (−15%); the plai
   autopilot's xFPT.
 - **Again after R10–R12:** does the top's overestimation fade as the season's games add up (as the second half of 003
   says)? If not, a correction fitted on two seasons' early rounds together. The refit waits for 005.
+
+---
+
+## Again after R14 (2/12/2026) · `rerun_r14.py` → `result_r14.json`
+
+**Question:** does the top's overestimation fade after the early rounds, as the second half of 003 suggested?
+
+**A2: live, each round's top 20 by the model**
+
+| Rounds | n | predicted | actual | | plain average |
+|---|---|---|---|---|---|
+| R1–5 | 1,407 | 17.8 | 14.7 | **−18%** | 20.0 |
+| R6–10 | 1,754 | 17.5 | 16.3 | **−7%** | 18.5 |
+| R11–14 | 1,438 | 17.5 | 16.1 | **−8%** | 18.5 |
+
+Overall bias −0.2 / −0.2 / −0.3: the level is right; the gap is in the top only (10–15: −1.5 to −2.0 in every block).
+
+**E2: the backtest model, each round's top 20**
+
+| Season | rounds ≤ 8 | rounds ≥ 9 |
+|---|---|---|
+| 2024 | −18.6% | −9.6% (26 rounds) |
+| 2025 | −18.0% | −14.6% (30 rounds) |
+| 2026 | −17.8% | −15.5% (6 rounds) |
+
+**F2: «shrink the top» for rounds ≥ 9**, fitted on one season, judged on another:
+- 2024 → 2025: the best fit is no shrink (s = 1.0), 0.0 squad points;
+- 2025 → 2024: k 12, s 0.9, MAE +0.005, squad points +0.2/round;
+- 2025 → 2026 (6 rounds): +4.1/round, MAE −0.004 (noise at 6 rounds).
+
+### Conclusions
+- **It halves after the early rounds but doesn't go away:** −7/−8% live after R5, −10/−15% in the backtest's second
+  halves. It is selection («winner's curse»): the top 20 by any noisy estimate include those it overrates. The plain
+  average does it more (18.5 for the same players).
+- **No correction helps the picks:** shrinking the top changes the numbers, hardly the order; squad points 0.0 / +0.2,
+  MAE ±0.005. Same as in the early rounds.
+
+### Decision
+- **No model change.**
+- **The app says it all season:** the ⓘ next to the team's xFPT (and the autopilot's) now shows in every round, not only
+  the first 8: «~15% in the first ~8 Rounds, ~8–10% after; a team of the best is ~10% optimistic».
+- The refit is 005 (around round 17).
