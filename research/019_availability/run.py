@@ -153,7 +153,9 @@ def main():
     half = df[df["avail"] == 0.5]
     res["half"] = {"n": len(half), "list": half[["round", "name", "team", "x_full", "status"]].round(1).to_dict("records")}
     res["proposals"] = {k: {"n": len(g), "not_played": int((g["status"] != "played").sum()),
-                            "list": g[g["status"] != "played"][["round", "name", "role", "status"]].to_dict("records")}
+                            # the owner's lineup is personal: counts only in this public file
+                            **({} if k == "my_lineup" else
+                               {"list": g[g["status"] != "played"][["round", "name", "role", "status"]].to_dict("records")})}
                         for k, g in pr.groupby("kind")} if not pr.empty else {}
     res["news_names"] = news_names(snaps)
     (HERE / "result.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str))

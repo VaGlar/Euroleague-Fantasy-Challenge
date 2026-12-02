@@ -32,6 +32,9 @@ MIN_GAIN_PER_TRADE = 2.0  # weighted xFPT a trade must add over the full 3-round
 # halves with each game after (share 67% → 33% → 14% → 6% → 3%): a bad start doesn't zero a 10-credit
 # player, and by his 4th-5th game only his own form counts. Rates by eye; tuned on the logged results
 PRICE_PRIOR_GAMES = 2
+# new to the EuroLeague (no last season here): the price is all we know of him, so it weighs as 6 games after
+# his 1st (R&D 021 again at R14, rounds 2-14: newcomers' error 5.757 -> 5.675, the others the same)
+PRICE_PRIOR_GAMES_NEW = 6
 PRICE_PRIOR_DECAY = 0.5
 PRICE_PRIOR_MAX_GAMES = 12   # past this the weight is < 0.1%: skipped
 
@@ -316,6 +319,13 @@ def fantasy_state(clubs: pd.DataFrame, roster: pd.DataFrame, season: int) -> dic
     except Exception as e:  # noqa: BLE001
         out["team_error"] = f"ομάδα: {type(e).__name__}: {e}"
     return out
+
+
+def price_prior_k(games: pd.Series, newcomer: pd.Series) -> pd.Series:
+    """How many games the price-based estimate counts as, for a player with `games` this season (1+): 6 after
+    the 1st game for a newcomer to the EuroLeague, 2 for the others, halving with each game after."""
+    k0 = np.where(newcomer.fillna(False).astype(bool), PRICE_PRIOR_GAMES_NEW, PRICE_PRIOR_GAMES)
+    return pd.Series(k0 * PRICE_PRIOR_DECAY ** (games.astype(float) - 1), index=games.index)
 
 
 def round_over(fixtures: pd.DataFrame, rnd) -> bool:
@@ -960,7 +970,7 @@ def build(offline: bool = False) -> dict:
                   & (table["position"] == pos) & ~table["unregistered"].fillna(False).astype(bool))
             if nc.any():
                 g_ = table.loc[nc, "games"].astype(float)
-                k_ = PRICE_PRIOR_GAMES * PRICE_PRIOR_DECAY ** (g_ - 1)
+                k_ = price_prior_k(g_, table.loc[nc, "prev_pir"].isna())
                 est_nc = (slope * table.loc[nc, "price"] + icpt).clip(lower=0)   # the market's estimate, no discount
                 # out by the news for this round's game: the price doesn't bring him back
                 now_f = f_game[nc] * table.loc[nc, "news_avail"].fillna(1.0)

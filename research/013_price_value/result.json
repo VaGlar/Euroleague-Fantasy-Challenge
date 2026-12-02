@@ -1,0 +1,109 @@
+{
+ "forecast": {
+  "matchdays": [
+   3,
+   14
+  ],
+  "n": 4064,
+  "sd_change": 0.253,
+  "share_rise_0.3": 0.113,
+  "zero": {
+   "n": 4064,
+   "mae": 0.181
+  },
+  "real_points": {
+   "n": 4064,
+   "mae": 0.075,
+   "corr": 0.921,
+   "flagged": 345,
+   "flag_rose": 1.0,
+   "flag_rose_0.3": 1.0,
+   "flag_mean_change": 0.531,
+   "unflagged_mean_change": -0.094,
+   "recall_0.3": 0.752
+  },
+  "our_xfpt": {
+   "n": 4064,
+   "mae": 0.184,
+   "corr": 0.14,
+   "flagged": 3,
+   "flag_rose": 0.333,
+   "flag_rose_0.3": 0.0,
+   "flag_mean_change": 0.0,
+   "unflagged_mean_change": -0.041,
+   "recall_0.3": 0.0
+  },
+  "flag_gain_after_1": {
+   "n": 3,
+   "mean": -0.0
+  },
+  "flag_gain_after_3": {
+   "n": 2,
+   "mean": -0.2
+  },
+  "flag_gain_after_5": {
+   "n": 2,
+   "mean": -0.45
+  }
+ },
+ "credit": {
+  "2025": {
+   "-2": {
+    "rounds": 36,
+    "expected": 163.7,
+    "real": 149.83
+   },
+   "-1": {
+    "rounds": 36,
+    "expected": 164.51,
+    "real": 147.84
+   },
+   "0": {
+    "rounds": 36,
+    "expected": 165.6,
+    "real": 149.63
+   },
+   "1": {
+    "rounds": 36,
+    "expected": 166.47,
+    "real": 151.09
+   },
+   "2": {
+    "rounds": 36,
+    "expected": 167.25,
+    "real": 149.83
+   },
+   "per_credit_expected": 0.91,
+   "per_credit_real": 0.32
+  },
+  "2026": {
+   "-2": {
+    "rounds": 12,
+    "expected": 155.91,
+    "real": 132.3
+   },
+   "-1": {
+    "rounds": 12,
+    "expected": 156.98,
+    "real": 134.72
+   },
+   "0": {
+    "rounds": 12,
+    "expected": 157.95,
+    "real": 128.56
+   },
+   "1": {
+    "rounds": 12,
+    "expected": 158.91,
+    "real": 132.34
+   },
+   "2": {
+    "rounds": 12,
+    "expected": 159.98,
+    "real": 132.96
+   },
+   "per_credit_expected": 1.01,
+   "per_credit_real": -0.11
+  }
+ }
+}

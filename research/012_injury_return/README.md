@@ -51,3 +51,14 @@ looks small because the case is rare, not because the error is small.
 - **App:** a «↩ επιστρέφει» (returning) flag with ⓘ (players list, card, court, trades).
 - ⏳ **Recheck** with this season's data mid-season (together with 005).
 - 1/10: together with participation (020) the two corrections stacked; see 022.
+
+## Recheck on this season (2/12, rounds 3–14, `rerun_2026.py` → `result_2026.json`)
+
+| | Played | Predicted (no correction) | Actual |
+|---|---|---|---|
+| back after 3/3 absences, all | 96 | 2.35 | 2.37 |
+| back after 3/3, predicted ≥ 10 | 8 | 12.55 | 11.89 |
+
+- The factor fitted on 2026 is **0.90** for miss3 = 3 (2024: 0.72, 2025: 0.82). The returning players are overestimated less this season, but only 8 good ones returned: too few to judge.
+- The live ×0.8 against no correction: MAE (played) 5.867 → 5.864, MAE (returning) 5.095 → 5.086, squad points +2.8 over 12 rounds. Still a small win, in the noise.
+- **Decision:** keep ×0.8. Recheck at the end of the season with all three seasons; the next fit should pool them (a ~0.8 average, so no change expected).
