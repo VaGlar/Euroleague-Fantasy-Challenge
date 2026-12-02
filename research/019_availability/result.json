@@ -1,32 +1,406 @@
 {
- "games": 10,
- "rows": 331,
- "hours_before_median": 4.1,
+ "games": 140,
+ "rows": 4829,
+ "hours_before_median": 3.8499999999999996,
  "calibration": {
   "0.0": {
-   "n": 17,
-   "played": 0.0,
-   "n_relevant": 5,
-   "played_relevant": 0.0
+   "n": 354,
+   "played": 0.037,
+   "n_relevant": 131,
+   "played_relevant": 0.038
+  },
+  "0.25": {
+   "n": 10,
+   "played": 0.1,
+   "n_relevant": 4,
+   "played_relevant": 0.25
   },
   "0.5": {
-   "n": 16,
-   "played": 0.5,
-   "n_relevant": 9,
-   "played_relevant": 0.667
+   "n": 147,
+   "played": 0.354,
+   "n_relevant": 46,
+   "played_relevant": 0.478
   },
   "1.0": {
-   "n": 298,
-   "played": 0.732,
-   "n_relevant": 105,
-   "played_relevant": 0.962
+   "n": 4318,
+   "played": 0.714,
+   "n_relevant": 1449,
+   "played_relevant": 0.965
   }
  },
  "surprises": {
-  "n": 4,
-  "of_relevant_fit": 105,
-  "xfpt_counted": 47.5,
+  "n": 50,
+  "of_relevant_fit": 1449,
+  "xfpt_counted": 538.2,
   "list": [
+   {
+    "round": 14,
+    "name": "MILLER-MCINTYRE, CODI",
+    "team": "OLY",
+    "x_now": 10.4,
+    "status": "out",
+    "hours_before": 6.1
+   },
+   {
+    "round": 14,
+    "name": "GIBSON, UMOJA",
+    "team": "BAR",
+    "x_now": 8.2,
+    "status": "out",
+    "hours_before": 5.7
+   },
+   {
+    "round": 14,
+    "name": "FORREST, TRENT",
+    "team": "ULK",
+    "x_now": 8.2,
+    "status": "out",
+    "hours_before": 5.7
+   },
+   {
+    "round": 14,
+    "name": "LUCIC, VLADIMIR",
+    "team": "MUN",
+    "x_now": 10.6,
+    "status": "dnp",
+    "hours_before": 4.7
+   },
+   {
+    "round": 14,
+    "name": "OMORUYI, EUGENE",
+    "team": "BES",
+    "x_now": 12.0,
+    "status": "out",
+    "hours_before": 2.7
+   },
+   {
+    "round": 14,
+    "name": "WARREN, TJ",
+    "team": "PRS",
+    "x_now": 9.7,
+    "status": "out",
+    "hours_before": 2.7
+   },
+   {
+    "round": 13,
+    "name": "STEVENS, LAMAR",
+    "team": "PAR",
+    "x_now": 10.0,
+    "status": "out",
+    "hours_before": 5.6
+   },
+   {
+    "round": 13,
+    "name": "GIBSON, UMOJA",
+    "team": "BAR",
+    "x_now": 8.9,
+    "status": "out",
+    "hours_before": 5.4
+   },
+   {
+    "round": 13,
+    "name": "BESSON, HUGO",
+    "team": "ASV",
+    "x_now": 9.3,
+    "status": "out",
+    "hours_before": 3.4
+   },
+   {
+    "round": 13,
+    "name": "WILEY, AUSTIN",
+    "team": "MUN",
+    "x_now": 13.0,
+    "status": "out",
+    "hours_before": 4.9
+   },
+   {
+    "round": 12,
+    "name": "GIBSON, UMOJA",
+    "team": "BAR",
+    "x_now": 10.7,
+    "status": "out",
+    "hours_before": 6.3
+   },
+   {
+    "round": 12,
+    "name": "MONEKE, CHIMA",
+    "team": "RED",
+    "x_now": 13.7,
+    "status": "out",
+    "hours_before": 6.3
+   },
+   {
+    "round": 12,
+    "name": "MILLS, PATTY",
+    "team": "ASV",
+    "x_now": 10.3,
+    "status": "out",
+    "hours_before": 4.8
+   },
+   {
+    "round": 12,
+    "name": "LUCIC, VLADIMIR",
+    "team": "MUN",
+    "x_now": 10.0,
+    "status": "out",
+    "hours_before": 4.8
+   },
+   {
+    "round": 12,
+    "name": "WILEY, AUSTIN",
+    "team": "MUN",
+    "x_now": 9.6,
+    "status": "dnp",
+    "hours_before": 4.8
+   },
+   {
+    "round": 11,
+    "name": "STEVENS, LAMAR",
+    "team": "PAR",
+    "x_now": 10.9,
+    "status": "out",
+    "hours_before": 3.6
+   },
+   {
+    "round": 11,
+    "name": "MELLI, NICOLO",
+    "team": "ULK",
+    "x_now": 8.2,
+    "status": "out",
+    "hours_before": 3.6
+   },
+   {
+    "round": 10,
+    "name": "HAYES, KEVARRIUS",
+    "team": "PAR",
+    "x_now": 11.4,
+    "status": "out",
+    "hours_before": 5.6
+   },
+   {
+    "round": 10,
+    "name": "WASHINGTON, DUANE",
+    "team": "MUN",
+    "x_now": 9.4,
+    "status": "out",
+    "hours_before": 4.8
+   },
+   {
+    "round": 10,
+    "name": "DA SILVA, OSCAR",
+    "team": "MUN",
+    "x_now": 8.3,
+    "status": "out",
+    "hours_before": 4.8
+   },
+   {
+    "round": 9,
+    "name": "ZIZIC, ANTE",
+    "team": "BES",
+    "x_now": 12.1,
+    "status": "dnp",
+    "hours_before": 6.3
+   },
+   {
+    "round": 9,
+    "name": "DOTSON, DEVON",
+    "team": "BES",
+    "x_now": 10.3,
+    "status": "out",
+    "hours_before": 6.3
+   },
+   {
+    "round": 9,
+    "name": "GIBSON, UMOJA",
+    "team": "BAR",
+    "x_now": 14.1,
+    "status": "out",
+    "hours_before": 6.3
+   },
+   {
+    "round": 9,
+    "name": "THEIS, DANIEL",
+    "team": "TEL",
+    "x_now": 11.1,
+    "status": "dnp",
+    "hours_before": 2.9
+   },
+   {
+    "round": 9,
+    "name": "RHODEN, JARED",
+    "team": "PRS",
+    "x_now": 9.7,
+    "status": "out",
+    "hours_before": 2.9
+   },
+   {
+    "round": 9,
+    "name": "WARREN, TJ",
+    "team": "PRS",
+    "x_now": 9.3,
+    "status": "out",
+    "hours_before": 2.9
+   },
+   {
+    "round": 8,
+    "name": "MICIC, VASILIJE",
+    "team": "HTA",
+    "x_now": 11.2,
+    "status": "out",
+    "hours_before": 3.9
+   },
+   {
+    "round": 8,
+    "name": "SEDEKERSKIS, TADAS",
+    "team": "BAS",
+    "x_now": 12.1,
+    "status": "out",
+    "hours_before": 6.9
+   },
+   {
+    "round": 8,
+    "name": "DUARTE, CHRIS",
+    "team": "BAS",
+    "x_now": 10.8,
+    "status": "out",
+    "hours_before": 6.9
+   },
+   {
+    "round": 8,
+    "name": "ETIENNE, TYSON",
+    "team": "PRS",
+    "x_now": 11.3,
+    "status": "out",
+    "hours_before": 2.9
+   },
+   {
+    "round": 8,
+    "name": "WARREN, TJ",
+    "team": "PRS",
+    "x_now": 8.9,
+    "status": "out",
+    "hours_before": 2.9
+   },
+   {
+    "round": 7,
+    "name": "WARREN, TJ",
+    "team": "PRS",
+    "x_now": 11.2,
+    "status": "out",
+    "hours_before": 4.6
+   },
+   {
+    "round": 7,
+    "name": "SLOUKAS, KOSTAS",
+    "team": "PAN",
+    "x_now": 12.0,
+    "status": "out",
+    "hours_before": 4.1
+   },
+   {
+    "round": 7,
+    "name": "DUARTE, CHRIS",
+    "team": "BAS",
+    "x_now": 8.1,
+    "status": "out",
+    "hours_before": 4.1
+   },
+   {
+    "round": 6,
+    "name": "MILUTINOV, NIKOLA",
+    "team": "OLY",
+    "x_now": 12.7,
+    "status": "dnp",
+    "hours_before": 4.4
+   },
+   {
+    "round": 6,
+    "name": "WARREN, TJ",
+    "team": "PRS",
+    "x_now": 10.6,
+    "status": "out",
+    "hours_before": 3.9
+   },
+   {
+    "round": 6,
+    "name": "MILLS, PATTY",
+    "team": "ASV",
+    "x_now": 13.7,
+    "status": "out",
+    "hours_before": 4.3
+   },
+   {
+    "round": 6,
+    "name": "WATERS, TREMONT",
+    "team": "ASV",
+    "x_now": 10.2,
+    "status": "out",
+    "hours_before": 4.3
+   },
+   {
+    "round": 6,
+    "name": "CROWDER, JAE",
+    "team": "ASV",
+    "x_now": 9.0,
+    "status": "out",
+    "hours_before": 4.3
+   },
+   {
+    "round": 5,
+    "name": "HIFI, NADIR",
+    "team": "PRS",
+    "x_now": 16.4,
+    "status": "out",
+    "hours_before": 0.8
+   },
+   {
+    "round": 5,
+    "name": "TOPPIN, JACOB",
+    "team": "HTA",
+    "x_now": 9.9,
+    "status": "dnp",
+    "hours_before": 0.2
+   },
+   {
+    "round": 4,
+    "name": "PETRUSEV, FILIP",
+    "team": "DUB",
+    "x_now": 9.8,
+    "status": "dnp",
+    "hours_before": 2.9
+   },
+   {
+    "round": 4,
+    "name": "RHODEN, JARED",
+    "team": "PRS",
+    "x_now": 9.8,
+    "status": "out",
+    "hours_before": 2.9
+   },
+   {
+    "round": 3,
+    "name": "GUDURIC, MARKO",
+    "team": "MIL",
+    "x_now": 11.7,
+    "status": "out",
+    "hours_before": 4.4
+   },
+   {
+    "round": 3,
+    "name": "BEAUCHAMP, MARJON",
+    "team": "MUN",
+    "x_now": 8.2,
+    "status": "out",
+    "hours_before": 3.9
+   },
+   {
+    "round": 2,
+    "name": "TOPPIN, JACOB",
+    "team": "HTA",
+    "x_now": 13.8,
+    "status": "out",
+    "hours_before": 0.4
+   },
    {
     "round": 1,
     "name": "LEAF, TJ",
@@ -62,13 +436,1009 @@
   ]
  },
  "missed": {
-  "n": 0,
-  "of_out": 17,
-  "list": []
+  "n": 13,
+  "of_out": 354,
+  "list": [
+   {
+    "round": 14,
+    "name": "BOLOMBOY, JOEL",
+    "team": "ASV",
+    "pir": 7.0
+   },
+   {
+    "round": 13,
+    "name": "MIROTIC, NIKOLA",
+    "team": "PAM",
+    "pir": 7.0
+   },
+   {
+    "round": 10,
+    "name": "FOURNIER, EVAN",
+    "team": "OLY",
+    "pir": 1.0
+   },
+   {
+    "round": 10,
+    "name": "SMITH JR, NICK",
+    "team": "MAD",
+    "pir": -2.0
+   },
+   {
+    "round": 9,
+    "name": "WALKER IV, LONNIE",
+    "team": "BES",
+    "pir": 36.0
+   },
+   {
+    "round": 9,
+    "name": "PLOTAS, NIKOLAOS",
+    "team": "OLY",
+    "pir": 5.0
+   },
+   {
+    "round": 9,
+    "name": "NTILIKINA, FRANK",
+    "team": "PRS",
+    "pir": -4.0
+   },
+   {
+    "round": 8,
+    "name": "PAPAGIANNIS, GEORGIOS",
+    "team": "IST",
+    "pir": 2.0
+   },
+   {
+    "round": 8,
+    "name": "PLOTAS, NIKOLAOS",
+    "team": "OLY",
+    "pir": -4.0
+   },
+   {
+    "round": 6,
+    "name": "WILLIAMS-GOSS, NIGEL",
+    "team": "ZAL",
+    "pir": -2.0
+   },
+   {
+    "round": 4,
+    "name": "FALL, MOUSTAPHA",
+    "team": "PAN",
+    "pir": 2.0
+   },
+   {
+    "round": 4,
+    "name": "KOKILA, KEVIN",
+    "team": "VIR",
+    "pir": 1.0
+   },
+   {
+    "round": 3,
+    "name": "HAYES-DAVIS, NIGEL",
+    "team": "PAN",
+    "pir": 18.0
+   }
+  ]
  },
  "half": {
-  "n": 16,
+  "n": 147,
   "list": [
+   {
+    "round": 14,
+    "name": "VILDOZA, LUCA",
+    "team": "PAR",
+    "x_full": 5.5,
+    "status": "out"
+   },
+   {
+    "round": 14,
+    "name": "HAYES, KILLIAN",
+    "team": "BAR",
+    "x_full": 6.4,
+    "status": "out"
+   },
+   {
+    "round": 14,
+    "name": "MARTIN, TYRESE",
+    "team": "BAR",
+    "x_full": 5.3,
+    "status": "played"
+   },
+   {
+    "round": 14,
+    "name": "BOLMARO, LEANDRO",
+    "team": "MIL",
+    "x_full": 8.0,
+    "status": "out"
+   },
+   {
+    "round": 14,
+    "name": "JONES, CHRIS",
+    "team": "RED",
+    "x_full": 12.2,
+    "status": "played"
+   },
+   {
+    "round": 13,
+    "name": "HAYES, KEVARRIUS",
+    "team": "PAR",
+    "x_full": 7.0,
+    "status": "played"
+   },
+   {
+    "round": 13,
+    "name": "HAYES, KILLIAN",
+    "team": "BAR",
+    "x_full": 6.7,
+    "status": "out"
+   },
+   {
+    "round": 13,
+    "name": "BUTLER, JARED",
+    "team": "RED",
+    "x_full": 5.8,
+    "status": "played"
+   },
+   {
+    "round": 13,
+    "name": "MILUTINOV, NIKOLA",
+    "team": "OLY",
+    "x_full": 6.6,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "MANTZOUKAS, ELEFTHERIOS",
+    "team": "PAN",
+    "x_full": 4.0,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "HAYES, KEVARRIUS",
+    "team": "PAR",
+    "x_full": 9.2,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "THOMPSON, ETHAN",
+    "team": "PAR",
+    "x_full": 8.7,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "WILLIS, DEREK",
+    "team": "PAR",
+    "x_full": 2.1,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "MAKOUNDOU, YOAN",
+    "team": "BAR",
+    "x_full": 1.6,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "NUNEZ, JUAN",
+    "team": "BAR",
+    "x_full": 0.6,
+    "status": "dnp"
+   },
+   {
+    "round": 12,
+    "name": "SEDEKERSKIS, TADAS",
+    "team": "BAS",
+    "x_full": 9.8,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "SANTOS, MARCIO",
+    "team": "BAS",
+    "x_full": 7.4,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "BEGARIN, JUHANN",
+    "team": "ASV",
+    "x_full": 0.6,
+    "status": "out"
+   },
+   {
+    "round": 12,
+    "name": "FERNANDO, BRUNO",
+    "team": "IST",
+    "x_full": 12.3,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "DOSSOU-YOVO, MATHIS",
+    "team": "ASV",
+    "x_full": 5.8,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "JEFFRIES, DAQUAN",
+    "team": "BES",
+    "x_full": 3.5,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "BEGARIN, JUHANN",
+    "team": "ASV",
+    "x_full": 0.9,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "ROGKAVOPOULOS, NIKOLAOS",
+    "team": "PAN",
+    "x_full": 4.2,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "UBAL, AGUSTIN",
+    "team": "BAR",
+    "x_full": 1.8,
+    "status": "dnp"
+   },
+   {
+    "round": 11,
+    "name": "NUNEZ, JUAN",
+    "team": "BAR",
+    "x_full": 0.5,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "MANTZOUKAS, ELEFTHERIOS",
+    "team": "PAN",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "DOZIER, PJ",
+    "team": "IST",
+    "x_full": 5.0,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "BALDASSO, TOMMASO",
+    "team": "VIR",
+    "x_full": 3.0,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "MIROTIC, NIKOLA",
+    "team": "PAM",
+    "x_full": 12.6,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "REUVERS, NATHAN",
+    "team": "PAM",
+    "x_full": 7.6,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "GUEYE, MOUHAMADOU",
+    "team": "PAM",
+    "x_full": 4.5,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "WALKUP, THOMAS",
+    "team": "DUB",
+    "x_full": 3.0,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "SATORANSKY, TOMAS",
+    "team": "HTA",
+    "x_full": 8.2,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "LAVI, GUR",
+    "team": "TEL",
+    "x_full": 1.5,
+    "status": "out"
+   },
+   {
+    "round": 11,
+    "name": "JEKIRI, TONYE",
+    "team": "PAR",
+    "x_full": 10.3,
+    "status": "played"
+   },
+   {
+    "round": 11,
+    "name": "WILLIS, DEREK",
+    "team": "PAR",
+    "x_full": 5.5,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "JEKIRI, TONYE",
+    "team": "PAR",
+    "x_full": 9.7,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "WILLIS, DEREK",
+    "team": "PAR",
+    "x_full": 5.6,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "LAVI, GUR",
+    "team": "TEL",
+    "x_full": 1.4,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "ANDERSON, JUSTIN",
+    "team": "DUB",
+    "x_full": 4.9,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "BALDASSO, TOMMASO",
+    "team": "VIR",
+    "x_full": 3.4,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "WALKUP, THOMAS",
+    "team": "DUB",
+    "x_full": 3.2,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "JAITEH, MAM",
+    "team": "DUB",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "MILJENOVIC, STEFAN",
+    "team": "RED",
+    "x_full": 0.4,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "MIROTIC, NIKOLA",
+    "team": "PAM",
+    "x_full": 10.1,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "REUVERS, NATHAN",
+    "team": "PAM",
+    "x_full": 6.2,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "DOSSOU-YOVO, MATHIS",
+    "team": "ASV",
+    "x_full": 5.7,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "SEDEKERSKIS, TADAS",
+    "team": "BAS",
+    "x_full": 8.8,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "DUARTE, CHRIS",
+    "team": "BAS",
+    "x_full": 7.8,
+    "status": "played"
+   },
+   {
+    "round": 10,
+    "name": "POWELL, DWIGHT",
+    "team": "ULK",
+    "x_full": 5.4,
+    "status": "played"
+   },
+   {
+    "round": 10,
+    "name": "KURUCS, RODIONS",
+    "team": "BAS",
+    "x_full": 4.4,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "CORDINIER, ISAIA",
+    "team": "IST",
+    "x_full": 7.6,
+    "status": "out"
+   },
+   {
+    "round": 10,
+    "name": "DOZIER, PJ",
+    "team": "IST",
+    "x_full": 5.3,
+    "status": "out"
+   },
+   {
+    "round": 9,
+    "name": "BALDASSO, TOMMASO",
+    "team": "VIR",
+    "x_full": 3.7,
+    "status": "out"
+   },
+   {
+    "round": 9,
+    "name": "PARRA, JOEL",
+    "team": "BAR",
+    "x_full": 7.2,
+    "status": "played"
+   },
+   {
+    "round": 9,
+    "name": "MONTERO, JEAN",
+    "team": "OLY",
+    "x_full": 18.2,
+    "status": "out"
+   },
+   {
+    "round": 9,
+    "name": "MILUTINOV, NIKOLA",
+    "team": "OLY",
+    "x_full": 12.4,
+    "status": "played"
+   },
+   {
+    "round": 9,
+    "name": "PETERS, ALEC",
+    "team": "MIL",
+    "x_full": 8.2,
+    "status": "played"
+   },
+   {
+    "round": 9,
+    "name": "MILJENOVIC, STEFAN",
+    "team": "RED",
+    "x_full": 0.5,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "FRANKS, ROBERT",
+    "team": "PAR",
+    "x_full": 5.0,
+    "status": "played"
+   },
+   {
+    "round": 8,
+    "name": "BLATT, TAMIR",
+    "team": "HTA",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "WALKER IV, LONNIE",
+    "team": "BES",
+    "x_full": 7.5,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "KORKMAZ, FURKAN",
+    "team": "BES",
+    "x_full": 3.3,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "ROGKAVOPOULOS, NIKOLAOS",
+    "team": "PAN",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "KOLOKO, CHRISTIAN",
+    "team": "RED",
+    "x_full": 6.7,
+    "status": "played"
+   },
+   {
+    "round": 8,
+    "name": "MILJENOVIC, STEFAN",
+    "team": "RED",
+    "x_full": 0.5,
+    "status": "out"
+   },
+   {
+    "round": 8,
+    "name": "HIFI, NADIR",
+    "team": "PRS",
+    "x_full": 11.5,
+    "status": "played"
+   },
+   {
+    "round": 8,
+    "name": "NTILIKINA, FRANK",
+    "team": "PRS",
+    "x_full": 3.5,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "HIFI, NADIR",
+    "team": "PRS",
+    "x_full": 13.8,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "NTILIKINA, FRANK",
+    "team": "PRS",
+    "x_full": 3.5,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "MONTERO, JEAN",
+    "team": "OLY",
+    "x_full": 8.1,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "TUBELIS, AZUOLAS",
+    "team": "ZAL",
+    "x_full": 14.8,
+    "status": "played"
+   },
+   {
+    "round": 7,
+    "name": "MILJENOVIC, STEFAN",
+    "team": "RED",
+    "x_full": 0.4,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "KOLOKO, CHRISTIAN",
+    "team": "RED",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "MINAYA, JUSTIN",
+    "team": "BAR",
+    "x_full": 3.2,
+    "status": "played"
+   },
+   {
+    "round": 7,
+    "name": "LESSORT, MATHIAS",
+    "team": "PAN",
+    "x_full": 19.1,
+    "status": "played"
+   },
+   {
+    "round": 7,
+    "name": "BONGA, ISAAC",
+    "team": "PAN",
+    "x_full": 6.2,
+    "status": "played"
+   },
+   {
+    "round": 7,
+    "name": "ROGKAVOPOULOS, NIKOLAOS",
+    "team": "PAN",
+    "x_full": 4.9,
+    "status": "out"
+   },
+   {
+    "round": 7,
+    "name": "WALKER IV, LONNIE",
+    "team": "BES",
+    "x_full": 5.8,
+    "status": "played"
+   },
+   {
+    "round": 6,
+    "name": "BONGA, ISAAC",
+    "team": "PAN",
+    "x_full": 5.2,
+    "status": "out"
+   },
+   {
+    "round": 6,
+    "name": "HIFI, NADIR",
+    "team": "PRS",
+    "x_full": 13.0,
+    "status": "out"
+   },
+   {
+    "round": 6,
+    "name": "IZUNDU, EBUKA",
+    "team": "RED",
+    "x_full": 6.8,
+    "status": "out"
+   },
+   {
+    "round": 6,
+    "name": "MILJENOVIC, STEFAN",
+    "team": "RED",
+    "x_full": 0.5,
+    "status": "out"
+   },
+   {
+    "round": 6,
+    "name": "STEVENS, LAMAR",
+    "team": "PAR",
+    "x_full": 5.4,
+    "status": "played"
+   },
+   {
+    "round": 5,
+    "name": "WASHINGTON JR, TYTY",
+    "team": "ASV",
+    "x_full": 6.5,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "EVBUOMWAN, TOSAN",
+    "team": "BAR",
+    "x_full": 6.6,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "LEE, SABEN",
+    "team": "ZAL",
+    "x_full": 3.9,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "NEBO, JOSH",
+    "team": "BAR",
+    "x_full": 0.0,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "MONTERO, JEAN",
+    "team": "OLY",
+    "x_full": 16.8,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "HALL, DONTA",
+    "team": "OLY",
+    "x_full": 8.7,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "PAYNE, CAMERON",
+    "team": "IST",
+    "x_full": 6.2,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "PAPAS, GEORGE",
+    "team": "OLY",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "STEVENS, LAMAR",
+    "team": "PAR",
+    "x_full": 7.5,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "TOPPIN, JACOB",
+    "team": "HTA",
+    "x_full": 9.1,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "GINAT, TOMER",
+    "team": "HTA",
+    "x_full": 1.9,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "HERNANGOMEZ, JUANCHO",
+    "team": "PAN",
+    "x_full": 10.2,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "LARKIN, SHANE",
+    "team": "ULK",
+    "x_full": 8.7,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "BALDWIN, PATRICK",
+    "team": "RED",
+    "x_full": 7.4,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "MOTLEY, JOHNATHAN",
+    "team": "RED",
+    "x_full": 2.0,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "THEIS, DANIEL",
+    "team": "TEL",
+    "x_full": 11.4,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "GUDURIC, MARKO",
+    "team": "MIL",
+    "x_full": 10.2,
+    "status": "played"
+   },
+   {
+    "round": 4,
+    "name": "DIBARTOLOMEO, JOHN",
+    "team": "TEL",
+    "x_full": 0.5,
+    "status": "out"
+   },
+   {
+    "round": 4,
+    "name": "WASHINGTON JR, TYTY",
+    "team": "ASV",
+    "x_full": 6.4,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "THEIS, DANIEL",
+    "team": "TEL",
+    "x_full": 8.1,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "LAUVERGNE, JOFFREY",
+    "team": "PAR",
+    "x_full": 5.8,
+    "status": "played"
+   },
+   {
+    "round": 3,
+    "name": "STEVENS, LAMAR",
+    "team": "PAR",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "WASHINGTON JR, TYTY",
+    "team": "ASV",
+    "x_full": 6.7,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "LARKIN, SHANE",
+    "team": "ULK",
+    "x_full": 11.2,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "LEE, SABEN",
+    "team": "ZAL",
+    "x_full": 4.7,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "JOSEPH, CORY",
+    "team": "OLY",
+    "x_full": 3.7,
+    "status": "played"
+   },
+   {
+    "round": 3,
+    "name": "PAPAS, GEORGE",
+    "team": "OLY",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "BALDWIN, PATRICK",
+    "team": "RED",
+    "x_full": 7.8,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "TOPPIN, JACOB",
+    "team": "HTA",
+    "x_full": 9.9,
+    "status": "out"
+   },
+   {
+    "round": 3,
+    "name": "GINAT, TOMER",
+    "team": "HTA",
+    "x_full": 0.0,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "WASHINGTON JR, TYTY",
+    "team": "ASV",
+    "x_full": 6.7,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "LAVI, GUR",
+    "team": "TEL",
+    "x_full": 1.8,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "SY, BANDJA",
+    "team": "PAR",
+    "x_full": 2.2,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "MATHEWS, GARRISON",
+    "team": "MIL",
+    "x_full": 6.7,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "KOKILA, KEVIN",
+    "team": "VIR",
+    "x_full": 6.5,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "MIROTIC, NIKOLA",
+    "team": "PAM",
+    "x_full": 16.8,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "OSETKOWSKI, DYLAN",
+    "team": "PAM",
+    "x_full": 4.9,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "MONEKE, CHIMA",
+    "team": "RED",
+    "x_full": 14.4,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "BALDWIN, PATRICK",
+    "team": "RED",
+    "x_full": 8.6,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "GINAT, TOMER",
+    "team": "HTA",
+    "x_full": 2.2,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "LARKIN, SHANE",
+    "team": "ULK",
+    "x_full": 15.8,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "BINGHAM, MARCUS",
+    "team": "ULK",
+    "x_full": 9.5,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "WASHINGTON, DUANE",
+    "team": "MUN",
+    "x_full": 9.2,
+    "status": "played"
+   },
+   {
+    "round": 2,
+    "name": "LEE, SABEN",
+    "team": "ZAL",
+    "x_full": 6.9,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "DUNSTON, BRYANT",
+    "team": "OLY",
+    "x_full": 2.5,
+    "status": "dnp"
+   },
+   {
+    "round": 2,
+    "name": "PAPAS, GEORGE",
+    "team": "OLY",
+    "x_full": 1.6,
+    "status": "out"
+   },
+   {
+    "round": 2,
+    "name": "SMITH JR, NICK",
+    "team": "MAD",
+    "x_full": 6.1,
+    "status": "played"
+   },
    {
     "round": 1,
     "name": "LARKIN, SHANE",
@@ -185,9 +1555,51 @@
  },
  "proposals": {
   "best_team": {
-   "n": 5,
-   "not_played": 1,
+   "n": 121,
+   "not_played": 8,
    "list": [
+    {
+     "round": 14,
+     "name": "JACKSON, EDWIN",
+     "role": "πάγκος",
+     "status": "dnp"
+    },
+    {
+     "round": 14,
+     "name": "MANTZOUKAS, ELEFTHERIOS",
+     "role": "πάγκος",
+     "status": "out"
+    },
+    {
+     "round": 11,
+     "name": "JACKSON, EDWIN",
+     "role": "πάγκος",
+     "status": "out"
+    },
+    {
+     "round": 8,
+     "name": "JACKSON, EDWIN",
+     "role": "πάγκος",
+     "status": "out"
+    },
+    {
+     "round": 4,
+     "name": "RICCI, GIAMPAOLO",
+     "role": "πάγκος",
+     "status": "dnp"
+    },
+    {
+     "round": 4,
+     "name": "DIOP, OUSMANE",
+     "role": "πάγκος",
+     "status": "dnp"
+    },
+    {
+     "round": 3,
+     "name": "DIOP, OUSMANE",
+     "role": "πάγκος",
+     "status": "out"
+    },
     {
      "round": 1,
      "name": "DESSERT, BRICE",
@@ -197,27 +1609,13 @@
    ]
   },
   "my_lineup": {
-   "n": 10,
-   "not_played": 2,
-   "list": [
-    {
-     "round": 1,
-     "name": "AKELE, NICOLA",
-     "role": "πάγκος",
-     "status": "out"
-    },
-    {
-     "round": 1,
-     "name": "DESSERT, BRICE",
-     "role": "5άδα",
-     "status": "out"
-    }
-   ]
+   "n": 28,
+   "not_played": 3
   }
  },
  "news_names": {
-  "statuses": 67,
-  "applied_before": 34,
-  "applied_now": 67
+  "statuses": 193,
+  "applied_before": 149,
+  "applied_now": 182
  }
 }

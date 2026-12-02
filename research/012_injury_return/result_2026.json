@@ -1,0 +1,78 @@
+{
+ "rounds": [
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "diag": {
+  "miss0_all": {
+   "n": 1920,
+   "pred": 9.06,
+   "actual": 9.39
+  },
+  "miss0_good": {
+   "n": 710,
+   "pred": 13.72,
+   "actual": 12.96
+  },
+  "miss1_all": {
+   "n": 368,
+   "pred": 5.61,
+   "actual": 5.74
+  },
+  "miss1_good": {
+   "n": 60,
+   "pred": 12.69,
+   "actual": 9.6
+  },
+  "miss2_all": {
+   "n": 186,
+   "pred": 4.53,
+   "actual": 5.69
+  },
+  "miss2_good": {
+   "n": 30,
+   "pred": 13.12,
+   "actual": 11.59
+  },
+  "miss3_all": {
+   "n": 96,
+   "pred": 2.35,
+   "actual": 2.37
+  },
+  "miss3_good": {
+   "n": 8,
+   "pred": 12.55,
+   "actual": 11.89
+  }
+ },
+ "fitted_2026": {
+  "0": 1.0,
+  "1": 1.005,
+  "2": 1.144,
+  "3": 0.896
+ },
+ "judged": {
+  "baseline": {
+   "mae_played": 5.867,
+   "mae_back": 5.095,
+   "n_back": 650,
+   "squad": 1635.3
+  },
+  "live_x0.8": {
+   "mae_played": 5.864,
+   "mae_back": 5.086,
+   "n_back": 650,
+   "squad": 1638.1
+  }
+ }
+}

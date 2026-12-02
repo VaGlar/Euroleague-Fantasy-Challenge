@@ -37,3 +37,20 @@ With both, the round's xFPT is multiplied by the matching factor. How right is a
 - A test confirms that an «out» written as «First Last Jr.» sets the player to 0.
 - **Limit:** a single round. The calibration (0.5 → 50%, the surprises at 1) needs 4–5 rounds to be judged. `run.py` can be run again at any time.
 - **1/10:** the same silent failure in another form: Gemini wrote **every** name in Greek («ΛΕΣΟΡ, ΜΑΘΙΑΣ»), so no injury from the news and no expert pick matched. `news.resolve_names` maps them back to the roster (a sound-alike Latin skeleton, the closest name only when it clearly stands out; 26/26 on the live digest), and the prompt now asks for the roster's Latin names.
+
+## Again at Round 14 (2/12: 140 games, 4,829 players, ~3.8 h before tip-off)
+
+| avail_game | Players | Played | Relevant (xFPT ≥ 8) | Played (relevant) |
+|---|---|---|---|---|
+| 0 | 354 | 3.7% | 131 | 3.8% |
+| 0.5 | 147 | 35% | 46 | 48% |
+| 1 | 4,318 | 71% | 1,449 | 96.5% |
+
+- **0** holds: 13 of 354 played, 11 of them for 7 PIR or less. Two cost real points (18 and 36 PIR).
+- **0.5** holds for relevant players (48%). Overall it is lower (35%) because many deep-bench players don't play anyway.
+- **At 1:** 50 surprises among 1,449 relevant players (3.5%, ~3.6 per round, spread over every round). 43 not on the roster, 7 dressed but did not play. 538 xFPT were counted while they didn't play, ~38 per round across all players, not the owner's.
+- 30 of the 50 surprises were more than 4 h before tip-off. A later snapshot would catch some, but no cheap fix.
+- **News names:** 182 of 193 statuses are matched now (149 before the 1/10 fix).
+- **Best team:** 8 of 121 proposed players didn't play (6.6%). The owner's lineup is reported as counts only; this file is public.
+
+**Decision:** no change. The game's flag is well calibrated and the misses at «1» are the late news that no snapshot sees.
