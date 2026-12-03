@@ -2120,26 +2120,15 @@
      "x_now": 27.1
     },
     {
-     "id": 3850,
-     "price": 13.9,
+     "id": 3834,
+     "price": 16.6,
      "position": "Guard",
-     "person_id": "007027",
-     "name": "MALEDON, THEO",
-     "team": "MAD",
+     "person_id": "012640",
+     "name": "HIFI, NADIR",
+     "team": "PRS",
      "role": "5άδα",
      "captain": true,
-     "x_now": 18.9
-    },
-    {
-     "id": 3791,
-     "price": 15.3,
-     "position": "Guard",
-     "person_id": "013369",
-     "name": "JONES, CARLIK",
-     "team": "PAR",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 18.7
+     "x_now": 20.2
     },
     {
      "id": 7424,
@@ -2164,6 +2153,17 @@
      "x_now": 17.1
     },
     {
+     "id": 4688,
+     "price": 11.9,
+     "position": "Guard",
+     "person_id": "013403",
+     "name": "WALKER IV, LONNIE",
+     "team": "BES",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 14.6
+    },
+    {
      "id": 3872,
      "price": 8.9,
      "position": "Head Coach",
@@ -2186,13 +2186,24 @@
      "x_now": 11.5
     },
     {
+     "id": 3936,
+     "price": 4.7,
+     "position": "Forward",
+     "person_id": "011085",
+     "name": "ROGKAVOPOULOS, NIKOLAOS",
+     "team": "PAN",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 5.0
+    },
+    {
      "id": 3971,
      "price": 4.3,
      "position": "Guard",
      "person_id": "004761",
      "name": "MARINKOVIC, VANJA",
      "team": "PAR",
-     "role": "6ος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 4.3
     },
@@ -2203,7 +2214,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 4.2
     },
@@ -2217,21 +2228,10 @@
      "role": "πάγκος",
      "captain": false,
      "x_now": 3.9
-    },
-    {
-     "id": 3867,
-     "price": 4.0,
-     "position": "Forward",
-     "person_id": "001255",
-     "name": "PAPANIKOLAOU, KOSTAS",
-     "team": "OLY",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 2.8
     }
    ],
-   "x_total": 145.2,
-   "decided_at": "2026-12-02T05:09+00:00"
+   "x_total": 140.4,
+   "decided_at": "2026-12-03T05:11+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2242,5 +2242,5 @@
   "raw": 1654.2,
   "avg_raw": 1393.5
  },
- "generated": "2026-12-02T05:09:12.665723+00:00"
+ "generated": "2026-12-03T05:11:06.049891+00:00"
 }
