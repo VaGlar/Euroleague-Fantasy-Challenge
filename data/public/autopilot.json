@@ -2116,7 +2116,7 @@
      "name": "VEZENKOV, SASHA",
      "team": "OLY",
      "role": "5άδα",
-     "captain": false,
+     "captain": true,
      "x_now": 27.1
     },
     {
@@ -2127,7 +2127,7 @@
      "name": "HIFI, NADIR",
      "team": "PRS",
      "role": "5άδα",
-     "captain": true,
+     "captain": false,
      "x_now": 20.2
     },
     {
@@ -2148,7 +2148,7 @@
      "person_id": "008192",
      "name": "TUBELIS, AZUOLAS",
      "team": "ZAL",
-     "role": "πάγκος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 17.1
     },
@@ -2159,7 +2159,7 @@
      "person_id": "013403",
      "name": "WALKER IV, LONNIE",
      "team": "BES",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 14.6
     },
@@ -2203,7 +2203,7 @@
      "person_id": "004761",
      "name": "MARINKOVIC, VANJA",
      "team": "PAR",
-     "role": "5άδα",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 4.3
     },
@@ -2214,7 +2214,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "6ος",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 4.2
     },
@@ -2231,7 +2231,151 @@
     }
    ],
    "x_total": 140.4,
-   "decided_at": "2026-12-03T14:07+00:00"
+   "decided_at": "2026-12-03T14:07+00:00",
+   "moves": {
+    "2": {
+     "in": [
+      7221,
+      4688
+     ],
+     "out": [
+      3971,
+      11541
+     ],
+     "captain": 3766,
+     "at": "2026-12-03T23:08+00:00"
+    }
+   }
+  },
+  {
+   "round": 16,
+   "trades": 1,
+   "bank": 0.5,
+   "squad": [
+    {
+     "id": 3766,
+     "price": 20.1,
+     "position": "Forward",
+     "person_id": "003469",
+     "name": "VEZENKOV, SASHA",
+     "team": "OLY",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 27.1
+    },
+    {
+     "id": 7424,
+     "price": 12.1,
+     "position": "Center",
+     "person_id": "014108",
+     "name": "DIARRA, ALIOU",
+     "team": "VIR",
+     "role": "5άδα",
+     "captain": true,
+     "x_now": 20.2
+    },
+    {
+     "id": 3834,
+     "price": 16.6,
+     "position": "Guard",
+     "person_id": "012640",
+     "name": "HIFI, NADIR",
+     "team": "PRS",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 19.9
+    },
+    {
+     "id": 7221,
+     "price": 13.5,
+     "position": "Forward",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 17.1
+    },
+    {
+     "id": 4688,
+     "price": 11.9,
+     "position": "Guard",
+     "person_id": "013403",
+     "name": "WALKER IV, LONNIE",
+     "team": "BES",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 14.6
+    },
+    {
+     "id": 4094,
+     "price": 6.2,
+     "position": "Center",
+     "person_id": "008325",
+     "name": "KAMENJAS, KENAN",
+     "team": "BAS",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 11.9
+    },
+    {
+     "id": 3897,
+     "price": 8.4,
+     "position": "Head Coach",
+     "person_id": "ADG",
+     "name": "JASIKEVICIUS, SARAS",
+     "team": "ULK",
+     "role": "coach",
+     "captain": false,
+     "x_now": 10.9
+    },
+    {
+     "id": 3936,
+     "price": 4.7,
+     "position": "Forward",
+     "person_id": "011085",
+     "name": "ROGKAVOPOULOS, NIKOLAOS",
+     "team": "PAN",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 5.0
+    },
+    {
+     "id": 11541,
+     "price": 4.4,
+     "position": "Guard",
+     "person_id": "014741",
+     "name": "CARDENAS, ALVARO",
+     "team": "PAM",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 4.3
+    },
+    {
+     "id": 4005,
+     "price": 4.1,
+     "position": "Forward",
+     "person_id": "000229",
+     "name": "JACKSON, EDWIN",
+     "team": "ASV",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 3.9
+    },
+    {
+     "id": 3971,
+     "price": 4.3,
+     "position": "Guard",
+     "person_id": "004761",
+     "name": "MARINKOVIC, VANJA",
+     "team": "PAR",
+     "role": "6ος",
+     "captain": false,
+     "x_now": 3.9
+    }
+   ],
+   "x_total": 140.4,
+   "decided_at": "2026-12-03T23:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2242,5 +2386,5 @@
   "raw": 1654.2,
   "avg_raw": 1393.5
  },
- "generated": "2026-12-03T14:07:38.293170+00:00"
+ "generated": "2026-12-03T23:08:10.051605+00:00"
 }
