@@ -11,3 +11,16 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Strict-Transport-Security: max-age=31536000
   Cross-Origin-Opener-Policy: same-origin
+
+# The page and its scripts must revalidate every load, so a deploy is never served stale from the
+# browser/PWA cache (the scripts have no hashed filename). "no-cache" = use the cached copy only after
+# the server confirms it is unchanged (a cheap 304), so updates land at once without re-downloading
+# everything each time.
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/team.js
+  Cache-Control: no-cache
+/opt.js
+  Cache-Control: no-cache
