@@ -194,6 +194,17 @@ details.fbox > summary::-webkit-details-marker { display: none; }
   #fsortwrap { display: none; }
 }
 
+/* ---- price bar: where this round's expected PIR sits between the rise/drop thresholds */
+.pbar-wrap { margin: 24px 6px 10px; }
+.pbar { position: relative; height: 30px; }
+.pbar-track { position: absolute; top: 11px; left: 0; right: 0; height: 8px; border-radius: 4px;
+  background: linear-gradient(90deg, var(--critical) 0 var(--fall), var(--border) var(--fall) var(--rise), var(--good) var(--rise) 100%); }
+.pbar-tick { position: absolute; top: 7px; width: 2px; height: 16px; background: var(--surface-1); opacity: .9; }
+.pbar-mark { position: absolute; top: 4px; width: 3px; height: 22px; background: var(--text-primary); border-radius: 2px; }
+.pbar-thr { position: absolute; top: -15px; transform: translateX(-50%); font-size: 11px; font-weight: 700; white-space: nowrap; }
+.pbar-thr.up { color: var(--good); } .pbar-thr.down { color: var(--critical); }
+.pbar-xp { position: absolute; top: 27px; transform: translateX(-50%); font-size: 11px; font-weight: 700; color: var(--text-secondary); }
+
 /* ---- my team: court */
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 10px; }
 .seg button { border: 0; background: none; color: var(--text-secondary); font: inherit; padding: 6px 12px; cursor: pointer; }
@@ -850,6 +861,28 @@ const exb = (r) => (r.expert_pick > 0 ? " " + xtag("pick", r.expert_pick, L("σ�
 const dol = (r) => (r.price_trend === "up"
   ? ` <span class="tag t-up" data-info="dollar" title="${L("πιθανή άνοδος price μετά το Round", "likely price rise after the Round")}${r.price_delta != null ? ` (~+${r.price_delta.toFixed(1)} cr)` : ""}">$▲</span>`
   : r.price_trend === "down" ? ` <span class="tag t-down" data-info="dollar" title="${L("πιθανή πτώση price", "likely price drop")}">$▼</span>` : "");
+// the price bar: the rise/drop thresholds (plain PIR) with ticks every 0.1 cr and the xPIR marker
+const PRICE_STEP = 2.5;   // PIR per 0.1 cr (elf/prices.py: 0.1 / k); price_model is stripped from the public file
+function priceBar(r) {
+  if (r.price == null || r.rise_at == null || r.fall_under == null || r.x_pir == null
+      || r.position === "Head Coach") return "";
+  const lo = Math.max(0, Math.min(r.fall_under, r.x_pir) - PRICE_STEP);
+  const hi = Math.max(r.rise_at, r.x_pir) + PRICE_STEP;
+  const span = (hi - lo) || 1;
+  const at = (v) => `${Math.max(0, Math.min(100, (v - lo) / span * 100))}%`;
+  const ticks = [];
+  for (let v = r.rise_at; v <= hi + 1e-6; v += PRICE_STEP) ticks.push(v);
+  for (let v = r.fall_under; v >= lo - 1e-6; v -= PRICE_STEP) ticks.push(v);
+  const fall = (r.fall_under - lo) / span * 100, rise = (r.rise_at - lo) / span * 100;
+  return `<div class="pbar-wrap"><div class="pbar">
+    <div class="pbar-thr down" style="left:${fall}%">${f1(r.fall_under)} ▼</div>
+    <div class="pbar-thr up" style="left:${rise}%">▲ ${f1(r.rise_at)}</div>
+    <div class="pbar-track" style="--fall:${fall}%;--rise:${rise}%"></div>
+    ${ticks.map((v) => `<div class="pbar-tick" style="left:${at(v)}"></div>`).join("")}
+    <div class="pbar-mark" style="left:${at(r.x_pir)}"></div>
+    <div class="pbar-xp" style="left:${at(r.x_pir)}">xPIR</div>
+  </div></div>`;
+}
 // club colours (a thin stripe on the player cards)
 const TEAMC = { OLY: "#c8102e", PAN: "#00843d", MAD: "#5b2d8e", BAR: "#a50044", IST: "#0b2d6b", ULK: "#f2c200",
   ZAL: "#00843d", MUN: "#dc052d", MIL: "#e2001a", TEL: "#f5c800", PAR: "#222", RED: "#d6001c", VIR: "#222",
@@ -954,6 +987,8 @@ const INFO = {
   ptot: L("Σύνολο: τα fantasy points του φέτος μέχρι τώρα (PIR, +10% στη νίκη· coach από τη διαφορά σκορ).", "Total: his fantasy points this season so far (PIR, +10% on a win; coach from the point margin)."),
   value: L("Value: xFPT3 ανά credit, πόσα points δίνει κάθε credit του price του.", "Value: xFPT3 per credit, how many points each credit of his price gives."),
   dollar: L("$▲: πιθανή άνοδος price μετά το Round. $▼: πιθανή πτώση.", "$▲: likely price rise after the Round. $▼: likely drop."),
+  pricebar: L("Το παιχνίδι αλλάζει το price ανάλογα με το πόσο PIR (χωρίς το μπόνους νίκης) έκανε ο παίκτης σε σχέση με το price του: ανεβαίνει αν φτάσει το πράσινο όριο, πέφτει κάτω από το κόκκινο, αλλιώς μένει ίδιο. Κάθε χαρακάκι = ένα σκαλί ±0,1 cr. Ο δείκτης δείχνει πού πέφτει το αναμενόμενο PIR μας (xPIR) αυτού του Round.",
+    "The game moves the price by how much PIR (without the win bonus) the player made versus his price: it rises if he reaches the green mark, drops below the red one, otherwise it holds. Each tick = one ±0.1 cr step. The marker shows where this Round's expected PIR (xPIR) falls."),
   pick: L("PICK: τον προτείνουν στήλες fantasy αυτό το Round (ο αριθμός: πόσες στήλες).", "PICK: fantasy columns recommend him this Round (the number: how many columns)."),
   cap: L("CAP: στήλη fantasy τον προτείνει για Captain αυτό το Round.", "CAP: a fantasy column recommends him as Captain this Round."),
   avoid: L("AVOID: στήλες fantasy προτείνουν να τον αποφύγεις αυτό το Round (ο αριθμός: πόσες στήλες).", "AVOID: fantasy columns recommend avoiding him this Round (the number: how many columns)."),
@@ -1165,7 +1200,7 @@ function chip(p, changed) {
   const pid = p.person_id ?? byFid(p.id ?? p.fantasy_id)?.person_id;
   return `<div class="${cls}" title="${esc(nm(p.name))}" data-pid="${esc(pid ?? "")}">
     <div class="ct"><span>${LET[p.position] || ""}</span>${p.turn ? `<span class="tb t${Math.min(p.turn, 3)}">T${p.turn}</span>` : ""}</div>
-    <div class="cn">${esc(surname(p.name))}${p.unregistered ? " " + ico("roster") : inj(p) ? " " + ico("medic") : ""}${p.price_trend === "up" ? " $" : ""}</div>
+    <div class="cn">${esc(surname(p.name))}${p.unregistered ? " " + ico("roster") : inj(p) ? " " + ico("medic") : ""}${p.price_trend === "up" ? " $▲" : p.price_trend === "down" ? " $▼" : ""}</div>
     <div class="cp${played ? " done" : ""}">${f1(pts)}</div>
     <div class="cs">${gameOf(p)}${p.price != null ? ` · ${f1(p.price)}` : ""}</div></div>`;
 }
@@ -1702,7 +1737,7 @@ async function playerParts(r) {
     ${coach ? "" : `<h3>${L("Στατιστικά (μ.ό. ανά αγώνα)", "Stats (avg per game)")}</h3>${stats}`}
     ${coach ? "" : `<h3>${L("Τελευταία 3 παιχνίδια", "Last 3 games")}</h3>${last}`}
     <h3>${L("Επόμενα 3 παιχνίδια", "Next 3 games")}</h3>${next}
-    ${r.price != null ? `<h3>Price</h3>${(d.prices || []).length >= 2
+    ${r.price != null ? `<h3>Price${ii("pricebar")}</h3>${priceBar(r)}${(d.prices || []).length >= 2
       ? `<div class="pchart-sum"><span>${L("Τώρα", "Now")} <b>${f1(r.price)} cr</b></span><span>${L("Από την αρχή", "Since the start")}${chg(r.price_chg) || " 0.0"}</span><span>${L("Τελευταία αλλαγή", "Last change")}${chg(r.price_last_chg) || " 0.0"}</span>${dol(r)}</div>${priceChart(d.prices)}`
       : `<p class="muted">${f1(r.price)} cr. ${L("Το γράφημα εμφανίζεται από το 2ο Round με prices.", "The chart appears from the 2nd Round with prices.")}</p>`}` : ""}`;
   return { head, body };

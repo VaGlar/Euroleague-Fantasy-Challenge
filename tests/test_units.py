@@ -112,21 +112,22 @@ def test_flash_models_skip_previews_and_interleave_lite(monkeypatch):
 
 # ------------------------------------------------------------------ prices
 
-def test_price_proxy_flags_cheap_overperformers(public):
-    rng = np.random.default_rng(0)
-    price = rng.uniform(4, 17, 60)
-    t = pd.DataFrame({"price": price, "x_now": price * 1.1, "position": "Guard",
-                      "avail_game": 1.0, "no_data": False})
-    t.loc[0, ["price", "x_now"]] = [5.0, 14.0]          # cheap and scoring big
-    t.loc[1, ["price", "x_now", "avail_game"]] = [5.0, 14.0, 0.0]   # same, but injured
-    t.loc[2, ["price", "x_now", "position"]] = [5.0, 14.0, "Head Coach"]
-    t.loc[3, ["price", "x_now"]] = [16.0, 5.0]          # expensive, scoring little
+def test_price_rule_flags_by_pir(public):
+    # the rule compares expected plain PIR (x_now with the win bonus removed) with the price:
+    # rises at price + PRICE_HOLD, drops below price - PRICE_HOLD. No margin -> x_now is the PIR.
+    t = pd.DataFrame({"price": [5.0, 5.0, 5.0, 16.0, 10.0],
+                      "x_now": [14.0, 14.0, 14.0, 5.0, 10.5],
+                      "position": ["Guard", "Guard", "Head Coach", "Guard", "Guard"],
+                      "avail_game": [1.0, 0.0, 1.0, 1.0, 1.0], "no_data": False})
     out, info = prices.annotate(t)
-    assert info["method"] == "proxy"
-    assert out.loc[0, "price_trend"] == "up"
-    assert out.loc[1, "price_trend"] != "up" and out.loc[2, "price_trend"] is None
-    assert out.loc[3, "price_trend"] == "down"
-    assert (out["price_trend"] == "up").sum() <= 3
+    assert info["method"] == "rule"
+    assert out.loc[0, "price_trend"] == "up"                       # 14 PIR, price 5 -> rises
+    assert out.loc[0, "rise_at"] == 6.2 and out.loc[0, "fall_under"] == 3.8
+    assert out.loc[0, "x_pir"] == 14.0
+    assert out.loc[1, "price_trend"] != "up"                       # same but injured: no rise
+    assert out.loc[2, "price_trend"] is None                       # coach: no price trend
+    assert out.loc[3, "price_trend"] == "down"                     # 5 PIR, price 16 -> drops
+    assert out.loc[4, "price_trend"] is None                       # 10.5 vs 10: inside the hold band
 
 
 def test_price_model_needs_two_matchdays(public):

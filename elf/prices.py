@@ -1,14 +1,17 @@
-"""Price-change forecast ($ = likely to rise after this round).
+"""Price-change forecast ($ = likely to rise / drop after this round).
 
-Official rule: the change depends on the round score and the starting price (for the
-same score a cheap player gains more). The exact formula is not published, so:
+The game's rule, found from the data (R&D 013, 2026-27 R1-14): after each round the
+price moves by how far the player's **plain PIR** (no win bonus) was from his price,
 
-  * once prices.csv holds 2+ matchdays, we fit it from data:
-        delta_price ~ b0 + b1 * points + b2 * price + b3 * points / price
-    (points = the round's fantasy points from the box scores) and predict the change
-    for this round from xFPT;
-  * before that, a proxy: xFPT minus the xFPT the market "prices in" (a price -> xFPT
-    line fitted across players). Well above the line = likely to rise.
+    delta_price = round( PRICE_K * (PIR - price) , 0.1 )
+
+so it holds while |PIR - price| < PRICE_HOLD and steps 0.1 cr every PRICE_STEP of PIR.
+We don't forecast the change (one game decides it); we show, per player, the PIR he
+needs to rise or to drop, and where this round's expected PIR falls between them.
+
+The expected PIR is x_now with the win bonus taken back out (x_now = PIR x (1 + win
+bonus); the price ignores the bonus). The slope is nearly flat across price, so a single
+k is used; direction (rise / hold / drop) is ~essentially deterministic outside the band.
 """
 from __future__ import annotations
 
@@ -17,12 +20,11 @@ import pandas as pd
 
 from . import history
 from .config import CURRENT_SEASON, PUBLIC, WIN_BONUS
+from .model import win_prob
 
-RISE_CR = 0.3        # fitted model: flag if predicted change >= +0.3 cr
-FALL_CR = -0.3
-RISE_RESID = 3.0     # proxy: flag if xFPT beats the price line by 3+ points ...
-RISE_REL = 0.30      # ... and by 30%+ of what the price implies (cheap players move more)
-FALL_RESID = -3.0
+PRICE_K = 0.0407     # cr per (PIR - price); plain PIR, no win bonus (fit on |PIR-price|>=3)
+PRICE_HOLD = 1.2     # |PIR - price| below this: the price holds (0.05 / k, rounded)
+PRICE_STEP = 2.5     # PIR per 0.1 cr step, for the bar's ticks (0.1 / k, rounded)
 
 
 def round_points(season: int = CURRENT_SEASON) -> pd.DataFrame:
@@ -68,33 +70,34 @@ def fit_price_model():
     return {"coef": coef.tolist(), "n": int(len(d)), "rmse": float(np.sqrt(np.mean(resid ** 2)))}
 
 
+def expected_pir(table: pd.DataFrame) -> pd.Series:
+    """This round's expected plain PIR: x_now (which carries the +win% bonus) with the
+    bonus taken back out, since the price rule ignores it. No margin known -> x_now as is."""
+    margin = pd.to_numeric(table.get("margin", pd.Series(np.nan, index=table.index)),
+                           errors="coerce")
+    factor = 1 + WIN_BONUS * margin.map(win_prob)       # NaN where there is no game
+    return table["x_now"] / factor.where(factor.notna(), 1.0)
+
+
 def annotate(table: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
-    """Add price_delta (credits, fitted model only), price_resid (proxy) and
-    price_trend ("up"/"down"/None). Returns (table, info about the method used)."""
+    """Add the price thresholds and trend from the game's rule:
+      x_pir       this round's expected plain PIR (where the marker sits),
+      rise_at     the PIR at/above which the price rises (price + PRICE_HOLD),
+      fall_under  the PIR at/below which it drops (price - PRICE_HOLD),
+      price_delta the expected change in credits (one game decides it: a hint, not a promise),
+      price_trend "up" / "down" / None.
+    Returns (table, info with the rule's constants, so the page draws the same bar)."""
     t = table.copy()
-    t["price_delta"] = np.nan
-    t["price_resid"] = np.nan
+    for c in ("x_pir", "rise_at", "fall_under", "price_delta"):
+        t[c] = np.nan
     t["price_trend"] = None
     ok = t["price"].notna() & t["x_now"].notna() & (t["position"] != "Head Coach")
     healthy = t.get("avail_game", pd.Series(1.0, index=t.index)).fillna(1.0) >= 1
-    model = fit_price_model()
-    if model:
-        b = np.array(model["coef"])
-        pr, x = t.loc[ok, "price"], t.loc[ok, "x_now"]
-        t.loc[ok, "price_delta"] = b[0] + b[1] * x + b[2] * pr + b[3] * x / pr
-        t.loc[ok & (t["price_delta"] >= RISE_CR) & healthy, "price_trend"] = "up"
-        t.loc[ok & (t["price_delta"] <= FALL_CR), "price_trend"] = "down"
-        return t, {"method": "fitted", **model}
-    # proxy: residual vs the market's price -> xFPT line (players with data only)
-    known = ok & ~t.get("no_data", pd.Series(False, index=t.index)).fillna(False) \
-        & (t["x_now"] > 0)
-    if known.sum() < 30:
-        return t, {"method": "none"}
-    slope, icpt = np.polyfit(t.loc[known, "price"], t.loc[known, "x_now"], 1)
-    implied = (slope * t.loc[ok, "price"] + icpt).clip(lower=1.0)
-    t.loc[ok, "price_resid"] = t.loc[ok, "x_now"] - implied
-    rel = t["price_resid"] / (slope * t["price"] + icpt).clip(lower=1.0)
-    t.loc[ok & (t["price_resid"] >= RISE_RESID) & (rel >= RISE_REL) & healthy
-          & (t["x_now"] >= 5), "price_trend"] = "up"
-    t.loc[ok & (t["price_resid"] <= FALL_RESID), "price_trend"] = "down"
-    return t, {"method": "proxy", "slope": float(slope), "intercept": float(icpt)}
+    t.loc[ok, "x_pir"] = expected_pir(t).loc[ok].clip(lower=0).round(1)
+    t.loc[ok, "rise_at"] = (t.loc[ok, "price"] + PRICE_HOLD).round(1)
+    t.loc[ok, "fall_under"] = (t.loc[ok, "price"] - PRICE_HOLD).round(1)
+    d = ok & t["x_pir"].notna()
+    t.loc[d, "price_delta"] = (PRICE_K * (t.loc[d, "x_pir"] - t.loc[d, "price"])).round(1)
+    t.loc[d & (t["x_pir"] >= t["rise_at"]) & healthy, "price_trend"] = "up"
+    t.loc[d & (t["x_pir"] <= t["fall_under"]), "price_trend"] = "down"
+    return t, {"method": "rule", "k": PRICE_K, "hold": PRICE_HOLD, "step": PRICE_STEP}

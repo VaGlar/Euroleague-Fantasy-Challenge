@@ -288,9 +288,10 @@ back to the roster's even when Gemini writes them in Greek (`news.resolve_names`
 - Every pick is written to `data/public/expert_log.csv` with the model's xFPT **before** the effect — after a few rounds we measure whether the columns predict better and tune the percentages.
 - Players without EuroLeague history get an estimate from their price (−20% for the uncertainty).
 
-### $ — price rise prediction
-- Until there are 2 rounds of prices: $ when the xFPT beats what the price «implies» by 3+ points **and** 30%+ (cheap players rise more easily).
-- After that: the system learns from `prices.csv` how the price moves with points and price, and $ means a predicted rise ≥ +0.3cr (↓$ a fall).
+### $ — price rise / drop, and the price bar
+- The game moves a price by the player's **plain PIR** (no win bonus) against his price: `Δcr ≈ 0.0407 × (PIR − price)`, rounded to 0.1 (R&D 013, found from `prices.csv`). So it holds while `|PIR − price| < 1.2` and steps 0.1cr every ~2.5 PIR.
+- `$▲` / `$▼` flag a player whose expected PIR this round (x_now with the win bonus removed) is above `price + 1.2` or below `price − 1.2`.
+- The player card's **price bar** shows the two thresholds in PIR, a tick per 0.1cr step, and an `xPIR` marker for where our expected PIR falls (`elf/prices.py`, `priceBar` in `web/index.html`).
 
 ### Preferences (`preferences.yaml`)
 `keep`: players you don't want to be told to sell (e.g. you know something the model doesn't).

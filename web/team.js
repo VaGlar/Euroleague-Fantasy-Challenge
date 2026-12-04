@@ -603,7 +603,7 @@
     const cap = t && t.captain === r.id;
     return `<div class="chip${cap ? " cap" : ""} ${extraCls}" data-fid="${r.id}" tabindex="0" role="button" aria-label="${esc(nm(r.name))}">
       <div class="ct"><span>${LETTER[r.position] || ""}</span>${r.turn ? `<span class="tb t${Math.min(r.turn, 3)}">T${r.turn}</span>` : ""}</div>
-      <div class="cn cnx"><span class="nm">${esc(sur(r.name))}</span>${r.unregistered ? `<span title="${L("εκτός ρόστερ EuroLeague", "not on the EuroLeague roster")}">${ico("roster")}</span>` : inj(r) ? `<span>${ico("medic")}</span>` : ""}${r.price_trend === "up" ? "<span>$</span>" : ""}${typeof fewGames === "function" && fewGames(r) ? `<span class="few" data-info="few" role="button" tabindex="0" aria-label="${L("Τι σημαίνει νέος", "What new means")}">NEW</span>`
+      <div class="cn cnx"><span class="nm">${esc(sur(r.name))}</span>${r.unregistered ? `<span title="${L("εκτός ρόστερ EuroLeague", "not on the EuroLeague roster")}">${ico("roster")}</span>` : inj(r) ? `<span>${ico("medic")}</span>` : ""}${r.price_trend === "up" ? "<span>$▲</span>" : r.price_trend === "down" ? "<span>$▼</span>" : ""}${typeof fewGames === "function" && fewGames(r) ? `<span class="few" data-info="few" role="button" tabindex="0" aria-label="${L("Τι σημαίνει νέος", "What new means")}">NEW</span>`
         : r.returning ? `<span class="few" data-info="back" role="button" tabindex="0" aria-label="${L("Τι σημαίνει επιστρέφει", "What returning means")}">↩</span>` : ""}</div>
       <div class="cp${isPlayed ? " done" : ""}">${f1(isPlayed ? pts(r) : r.x_now)}</div>
       <div class="cs">${gameOf(r)}${r.price != null ? ` · ${f1(r.price)}${arrow(dPrice(r))}` : ""}</div></div>`;
