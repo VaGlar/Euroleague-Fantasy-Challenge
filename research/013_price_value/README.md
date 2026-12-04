@@ -34,6 +34,11 @@ Should the trade optimizer prefer players with a predicted price rise, so the sq
 
 ## Decision
 - **No price weight in the optimizer.**
-- The «$» flag stays as it is (it is honest: it almost never fires). Its ⓘ could say so; a product choice for the owner.
-- A side finding: the expected change is small *on average* because rises come from one big game, so this question
-  is closed unless a minutes signal (010) arrives.
+- **Shipped (4/12) the exact rule instead of a forecast.** Found from `prices.csv` that the price moves on **plain PIR**
+  (no win bonus): `Δcr ≈ 0.0407 × (PIR − price)`, rounded to 0.1 (holds within ±1.2 PIR, steps every ~2.5 PIR; k found on
+  `|PIR−price| ≥ 3`; direction 91% 3-way, rise calls 95% right, drop 92%). This replaced the noisy regression in
+  `elf/prices.py`: the card now shows a bar with the rise/drop PIR thresholds and an `xPIR` marker, and `$▲/$▼` fire
+  from expected PIR vs price. A correction of our own code too: the old `$` fed fantasy points (with the +10% win bonus),
+  which fit the price rule worse (exact 63% vs 75% for plain PIR).
+- A side finding: the expected change is small *on average* because rises come from one big game, so forecasting the
+  change is closed unless a minutes signal (010) arrives — but the **threshold** (what PIR is needed) is exact and useful.
