@@ -595,6 +595,17 @@ def manual_team(table: pd.DataFrame) -> dict | None:
 
 # ---------------------------------------------------------------- report
 
+def recent_pir(season: int, n: int = 10) -> dict:
+    """{person_id: [last n PIR, oldest first]} this season, for the player card's form sparkline."""
+    box, games = history.load("players", season), history.load("games", season)
+    if box.empty or games.empty:
+        return {}
+    g = games[games["played"]][["gamecode", "utc"]].copy()
+    g["utc"] = pd.to_datetime(g["utc"], utc=True)
+    b = box.merge(g, on="gamecode").sort_values("utc")
+    return {pid: [int(round(v)) for v in d["pir"].tail(n)] for pid, d in b.groupby("person_id")}
+
+
 def season_fpt(table: pd.DataFrame) -> pd.Series:
     """Fantasy points scored this season so far (PIR, +10% on a win; a coach by his team's margins)."""
     box, games = history.load("players", CURRENT_SEASON), history.load("games", CURRENT_SEASON)
@@ -661,7 +672,7 @@ def _pct(m, a):
 def player_details(season: int, ctx: pd.DataFrame, fixtures: pd.DataFrame,
                    ids: set) -> dict:
     """Per player, for the dashboard popup: season stats (this and last season), the
-    last 3 games played and the next 3 with their xFPT. Keyed by person_id."""
+    last 10 games played and the next 3 with their xFPT. Keyed by person_id."""
     box, games = [], []
     for s in (season - 1, season):
         b, g = history.load("players", s), history.load("games", s)
@@ -698,7 +709,7 @@ def player_details(season: int, ctx: pd.DataFrame, fixtures: pd.DataFrame,
                 "opp": r.opp, "home": bool(r.team == r.home), "won": bool(r.won),
                 "score": f"{int(r.home_score)}-{int(r.away_score)}", "min": round(float(r.min)),
                 "pts": int(r.pts), "reb": int(r.reb), "ast": int(r.ast), "pir": int(r.pir),
-                "fp": round(float(r.fp), 1)} for r in d.head(3).itertuples()]
+                "fp": round(float(r.fp), 1)} for r in d.head(10).itertuples()]
     played = set(fixtures.loc[fixtures["played"], "gamecode"])
     nxt = ctx[ctx["person_id"].isin(ids) & ~ctx["gamecode"].isin(played)].copy()
     nxt["utc"] = pd.to_datetime(nxt["utc"], utc=True)
@@ -918,6 +929,7 @@ def build(offline: bool = False) -> dict:
     table["n3"] = table["person_id"].map(g3.size()).fillna(0)
     x3_first = table["person_id"].map(up.groupby("person_id")["xpir"].first()).fillna(0)
     table["fpt_total"] = season_fpt(table)
+    table["spark"] = table["person_id"].map(recent_pir(CURRENT_SEASON))   # last 10 PIR for the form sparkline
 
     # --- fantasy prices / my team
     my, best = None, None

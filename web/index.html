@@ -205,6 +205,19 @@ details.fbox > summary::-webkit-details-marker { display: none; }
 .pbar-thr.up { color: var(--good); } .pbar-thr.down { color: var(--critical); }
 .pbar-xp { position: absolute; top: 27px; transform: translateX(-50%); font-size: 11px; font-weight: 700; color: var(--text-secondary); }
 
+/* ---- form sparkline: last games' PIR as bars; the shape shows how steady or swingy a player is */
+.spark-sm { display: inline-flex; align-items: flex-end; gap: 1.5px; height: 18px; vertical-align: middle; }
+.spark-sm i { width: 4px; min-height: 2px; background: var(--series-1); border-radius: 1px; opacity: .8; }
+.spark-sm i.neg { background: var(--critical); }
+.spark-big { display: flex; align-items: flex-end; gap: 4px; height: 46px; margin: 2px 0 0; }
+.spark-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; flex: 1 1 0; min-width: 0; }
+.spark-bar { width: 100%; max-width: 16px; min-height: 3px; border: 0; padding: 0; background: var(--series-1); border-radius: 2px 2px 0 0;
+  opacity: .55; cursor: pointer; transition: opacity .12s; }
+.spark-bar.neg { background: var(--critical); }
+.spark-bar.on { opacity: 1; outline: 2px solid var(--text-primary); outline-offset: 1px; }
+.spark-n { font-size: 10px; color: var(--text-muted); font-variant-numeric: tabular-nums; margin-top: 2px; }
+.spark-game { display: none; margin-top: 8px; } .spark-game.on { display: block; }
+
 /* ---- my team: court */
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 10px; }
 .seg button { border: 0; background: none; color: var(--text-secondary); font: inherit; padding: 6px 12px; cursor: pointer; }
@@ -508,7 +521,7 @@ html body .pill .ic { vertical-align: -0.12em; }
 .tm-all > summary { cursor: pointer; padding: 8px 0; font-size: 14px; color: var(--text-muted); }
 .tm-tcount { white-space: nowrap; }
 /* «Παίκτες»: the simple view by default (xFPT, Points, total, opponent, matchup, price); «Περισσότερα στοιχεία» adds the rest */
-#players:not(.more) #ptable :is(.c-x3, .c-season_pir, .c-price_chg, .c-value),
+#players:not(.more) #ptable :is(.c-x3, .c-season_pir, .c-price_chg, .c-value, .c-spark),
 #players:not(.more) .pcard .more { display: none; }
 .fmore { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; margin-left: auto; margin-right: 8px; cursor: pointer; }
 .legend { display: grid; grid-template-columns: max-content 1fr; gap: 8px 12px; margin: 8px 0 0; align-items: baseline; }
@@ -862,6 +875,28 @@ const exb = (r) => (r.expert_pick > 0 ? " " + xtag("pick", r.expert_pick, L("σ�
 const dol = (r) => (r.price_trend === "up"
   ? ` <span class="tag t-up" data-info="dollar" title="${L("πιθανή άνοδος price μετά το Round", "likely price rise after the Round")}${r.price_delta != null ? ` (~+${r.price_delta.toFixed(1)} cr)` : ""}">$▲</span>`
   : r.price_trend === "down" ? ` <span class="tag t-down" data-info="dollar" title="${L("πιθανή πτώση price", "likely price drop")}">$▼</span>` : "");
+// a small, non-interactive form sparkline from a list of PIR (oldest first): the players table and compare
+function sparkSmall(pirs) {
+  if (!Array.isArray(pirs) || !pirs.length) return "";
+  const hi = Math.max(10, ...pirs.map((v) => Math.abs(v)));
+  return `<span class="spark-sm" aria-hidden="true">${pirs.map((v) =>
+    `<i class="${v < 0 ? "neg" : ""}" style="height:${Math.max(2, Math.round(Math.abs(v) / hi * 18))}px"></i>`).join("")}</span>`;
+}
+// the big, tappable form sparkline + one game's stat line under it (player card). Bars wired in bindPriceChart.
+function recentGames(d) {
+  const g = [...(d.last || [])].reverse();            // oldest -> newest, up to 10
+  if (!g.length) return `<p class="muted">${L("Κανένας αγώνας φέτος ακόμα.", "No games this season yet.")}</p>`;
+  const hi = Math.max(10, ...g.map((x) => Math.abs(x.pir)));
+  const last = g.length - 1;
+  const bars = g.map((x, i) => `<div class="spark-col"><button class="spark-bar${x.pir < 0 ? " neg" : ""}${i === last ? " on" : ""}" data-g="${i}"
+      style="height:${Math.max(3, Math.round(Math.abs(x.pir) / hi * 40))}px" aria-label="R${x.round}: PIR ${x.pir}"></button><span class="spark-n">${x.pir}</span></div>`).join("");
+  const line = (x) => `<div class="game">
+      <div>${x.home ? "vs" : "@"} <b>${esc(tc(x.opp))}</b> <span class="${x.won ? "W" : "L"}">${x.won ? L("Ν", "W") : L("Η", "L")}</span> ${esc(x.score)}</div>
+      <div class="gv"><b>${f1(x.fp)}</b><small>points</small></div>
+      <div class="gs">R${x.round} · ${esc(x.date || "")} · ${x.min}' · ${x.pts}${L("π", "p")} ${x.reb}${L("ρ", "r")} ${x.ast}${L("α", "a")} · PIR ${x.pir}</div></div>`;
+  return `<div class="spark-wrap"><div class="spark-big">${bars}</div>${g.map((x, i) =>
+    `<div class="spark-game${i === last ? " on" : ""}" data-gd="${i}">${line(x)}</div>`).join("")}</div>`;
+}
 // the price bar: the rise/drop thresholds (plain PIR) with ticks every 0.1 cr and the xPIR marker
 const PRICE_STEP = 2.5;   // PIR per 0.1 cr (elf/prices.py: 0.1 / k); price_model is stripped from the public file
 function priceBar(r) {
@@ -988,6 +1023,8 @@ const INFO = {
   ptot: L("Σύνολο: τα fantasy points του φέτος μέχρι τώρα (PIR, +10% στη νίκη· coach από τη διαφορά σκορ).", "Total: his fantasy points this season so far (PIR, +10% on a win; coach from the point margin)."),
   value: L("Value: xFPT3 ανά credit, πόσα points δίνει κάθε credit του price του.", "Value: xFPT3 per credit, how many points each credit of his price gives."),
   dollar: L("$▲: πιθανή άνοδος price μετά το Round. $▼: πιθανή πτώση.", "$▲: likely price rise after the Round. $▼: likely drop."),
+  spark: L("Κάθε μπάρα = το PIR ενός από τα τελευταία παιχνίδια (αριστερά τα παλιότερα). Ίσιες μπάρες = σταθερός παίκτης· πριονωτές = ασταθής, με καλές και κακές βραδιές. Πάτα μια μπάρα για τα στατιστικά εκείνου του αγώνα.",
+    "Each bar = the PIR of one of his last games (older on the left). Even bars = a steady player; jagged = swingy, with good and bad nights. Tap a bar for that game's stats."),
   pricebar: L("Το παιχνίδι αλλάζει το price ανάλογα με το πόσο PIR (χωρίς το μπόνους νίκης) έκανε ο παίκτης σε σχέση με το price του: ανεβαίνει αν φτάσει το πράσινο όριο, πέφτει κάτω από το κόκκινο, αλλιώς μένει ίδιο. Κάθε χαρακάκι = ένα σκαλί ±0,1 cr. Ο δείκτης δείχνει πού πέφτει το αναμενόμενο PIR μας (xPIR) αυτού του Round.",
     "The game moves the price by how much PIR (without the win bonus) the player made versus his price: it rises if he reaches the green mark, drops below the red one, otherwise it holds. Each tick = one ±0.1 cr step. The marker shows where this Round's expected PIR (xPIR) falls."),
   pick: L("PICK: τον προτείνουν στήλες fantasy αυτό το Round (ο αριθμός: πόσες στήλες).", "PICK: fantasy columns recommend him this Round (the number: how many columns)."),
@@ -1166,7 +1203,7 @@ function renderPlayers() {
   const anyPlayed = P.players.some((r) => r.actual != null);
   const cols = [["name", L("Παίκτης", "Player")], ["x_now", "xFPT" + ii("xpts"), 1]].concat(anyPlayed ? [["actual", "Points" + ii("pts"), 1]] : [])
     .concat([["fpt_total", L("Σύνολο", "Total") + ii("ptot"), 1], ["opp", L("Αντ.", "Opp.")], ["pos_dev", L("Ματσάρ.", "Matchup") + ii("matchup"), 1],
-    ["x3", "xFPT3" + ii("xpts3"), 1], ["season_pir", L("PIR φέτος", "Season PIR") + ii("pir"), 1]])
+    ["x3", "xFPT3" + ii("xpts3"), 1], ["season_pir", L("PIR φέτος", "Season PIR") + ii("pir"), 1], ["spark", L("Φόρμα", "Form") + ii("spark")]])
     .concat(hasPrice ? [["price", "Price", 1], ["price_chg", "Δ price" + ii("pchg"), 1], ["popularity", "POP" + ii("pop"), 1], ["value", "Value" + ii("value"), 1]] : []);
   $("#ptable").innerHTML = "<thead><tr>" + cols.map(([k, l, n]) =>
     `<th data-k="${k}" class="${n ? "num " : ""}c-${k}">${l}${sortKey === k ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("") + "</tr></thead><tbody>"
@@ -1177,15 +1214,18 @@ function renderPlayers() {
       <td class="num">${r.fpt_total == null ? "–" : f1(r.fpt_total)}</td>
       <td class="c-opp">${gameOf(r)}</td><td class="num c-pos_dev">${matchup(r.pos_dev)}</td>
       <td class="num c-x3">${f1(xf3(r))}</td><td class="num c-season_pir">${f1(r.season_pir)}</td>
+      <td class="c-spark">${sparkSmall(r.spark) || "–"}</td>
       ${hasPrice ? `<td class="num c-price">${f1(r.price)}</td><td class="num c-price_chg">${chg(r.price_chg) || "–"}</td><td class="num c-popularity">${pop(r) || "–"}</td><td class="num c-value">${r.value == null ? "–" : r.value.toFixed(2)}</td>` : ""}</tr>`).join("") + "</tbody>";
   $("#ptable").querySelectorAll("th").forEach((th) => th.onclick = () => {
-    const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers();
+    const k = th.dataset.k; if (k === "spark") return;   // the form sparkline isn't a sortable value
+    sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers();
   });
   $("#plist").innerHTML = rows.slice(0, 150).map((r) => `<div class="pcard" data-pid="${esc(r.person_id)}" style="${tcol(r.team)}">
     <div class="pn">${cbox(r)}${wstar(r)}${esc(nm(r.name))}${avb(r)}${newb(r)}${exb(r)}${dol(r)}</div>
     <div class="px"><b>${f1(r.x_now)}</b><small>xFPT${ii("xpts")}</small>${r.actual != null ? `<span class="h"><b class="${r.actual >= (r.x_now ?? 0) ? "up" : "down"}">${f1(r.actual)}</b> <small>points</small></span>` : ""}<span class="h more">${f1(xf3(r))} <small>xFPT3</small></span></div>
     <div class="pm">${esc(tc(r.team))} · ${esc((r.position || "")[0] || "")}${r.price != null ? ` · <b>${f1(r.price)}cr</b><span class="more">${chg(r.price_chg)}</span>` : ""}${pop(r) ? ` · POP ${pop(r)}` : ""}${r.fpt_total != null ? ` · ${L("Σύνολο", "Total")} <b>${f1(r.fpt_total)}</b>` : ""} · ${gameOf(r)} ${matchup(r.pos_dev)}</div>
     ${watch ? `<div class="pm">${wsince(r, "")}</div>` : ""}
+    ${Array.isArray(r.spark) && r.spark.length ? `<div class="pm more">${sparkSmall(r.spark)}</div>` : ""}
   </div>`).join("") + (rows.length > 150 ? `<p class="muted">${L(`…και ${rows.length - 150} ακόμα — στένεψε τα φίλτρα.`, `…and ${rows.length - 150} more — narrow the filters.`)}</p>` : "");
   $("#fsort").value = sortKey;
 }
@@ -1540,6 +1580,7 @@ async function compareTable(rows, removable = false) {
     ${line(L("Ματσάρισμα (επόμενος)", "Matchup (next)"), det.map((d) => d.next[0]?.pos_dev), "hi", (v) => `${v >= 0 ? "+" : ""}${Math.round(v * 100)}%`)}
     ${line(L("Πιθ. νίκης (επόμενος)", "Win prob. (next)"), det.map((d) => d.next[0]?.win), "hi", pct0)}
     ${sec(L("Φόρμα (PIR)", "Form (PIR)"))}
+    <tr><td>${L("Τελευταία παιχνίδια", "Recent games")}${ii("spark")}</td>${det.map((d) => `<td>${sparkSmall([...(d.last || [])].reverse().map((x) => x.pir)) || "–"}</td>`).join("")}</tr>
     ${line(L("Τελευταία 3", "Last 3"), det.map((d) => d.form?.last3_pir), "hi")}
     ${line(L("Σεζόν", "Season"), det.map((d) => d.form?.season_pir), "hi")}
     ${line(L("Πέρσι", "Last season"), det.map((d) => d.form?.prev_pir), "hi")}
@@ -1715,11 +1756,7 @@ async function playerParts(r) {
         <td class="num">${f1(s.blk)}</td><td class="num">${f1(s.tov)}</td>
         <td class="num">${pct(s.fg2)}</td><td class="num">${pct(s.fg3)}</td><td class="num">${pct(s.ft)}</td></tr>`).join("")}
       </tbody></table></div>` : `<p class="muted">${L("Χωρίς αγώνες EuroLeague στα δεδομένα", "No EuroLeague games in the data")}${r.prior ? L(" — εκτίμηση από το price του", " — estimate from his price") : ""}.</p>`;
-  const last = d.last.length ? `<div class="games">${d.last.map((g) => `<div class="game">
-      <div>${g.home ? "vs" : "@"} <b>${esc(tc(g.opp))}</b> <span class="${g.won ? "W" : "L"}">${g.won ? L("Ν", "W") : L("Η", "L")}</span> ${esc(g.score)}</div>
-      <div class="gv"><b>${f1(g.fp)}</b><small>points</small></div>
-      <div class="gs">R${g.round} · ${esc(g.date || "")} · ${g.min}' · ${g.pts}${L("π", "p")} ${g.reb}${L("ρ", "r")} ${g.ast}${L("α", "a")} · PIR ${g.pir}</div></div>`).join("")}</div>`
-    : `<p class="muted">${L("Κανένας αγώνας φέτος ακόμα.", "No games this season yet.")}</p>`;
+  const last = recentGames(d);
   const next = d.next.length ? `<div class="games">${d.next.map((g) => `<div class="game">
       <div>R${g.round} · ${g.home ? "vs" : "@"} <b>${esc(tc(g.opp))}</b></div>
       <div class="gv"><b>${f1(g.x)}</b><small>xFPT</small></div>
@@ -1736,7 +1773,7 @@ async function playerParts(r) {
   const body = `<h3>${done ? L("Αγώνας", "Game") : L("Επόμενος αγώνας", "Next game")}${g.label ? ` ${done ? "" : "· "}${g.label}` : ""}</h3>
     <ul class="why">${why.map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join("")}</ul>
     ${coach ? "" : `<h3>${L("Στατιστικά (μ.ό. ανά αγώνα)", "Stats (avg per game)")}</h3>${stats}`}
-    ${coach ? "" : `<h3>${L("Τελευταία 3 παιχνίδια", "Last 3 games")}</h3>${last}`}
+    ${coach ? "" : `<h3>${L("Τελευταία παιχνίδια", "Recent games")}${ii("spark")}</h3>${last}`}
     <h3>${L("Επόμενα 3 παιχνίδια", "Next 3 games")}</h3>${next}
     ${r.price != null ? `<h3>Price${ii("pricebar")}</h3>${priceBar(r)}${(d.prices || []).length >= 2
       ? `<div class="pchart-sum"><span>${L("Τώρα", "Now")} <b>${f1(r.price)} cr</b></span><span>${L("Από την αρχή", "Since the start")}${chg(r.price_chg) || " 0.0"}</span><span>${L("Τελευταία αλλαγή", "Last change")}${chg(r.price_last_chg) || " 0.0"}</span>${dol(r)}</div>${priceChart(d.prices)}`
@@ -1770,6 +1807,14 @@ function priceChart(h) {
     </svg><div class="ptip" hidden></div></div>`;
 }
 function bindPriceChart(root) {
+  // form sparkline: tap a bar to show that game's stat line (works with or without a price chart below)
+  root.querySelectorAll(".spark-wrap").forEach((w) => {
+    const bars = [...w.querySelectorAll(".spark-bar")], games = [...w.querySelectorAll(".spark-game")];
+    bars.forEach((b) => b.onclick = () => {
+      bars.forEach((x) => x.classList.toggle("on", x === b));
+      games.forEach((x) => x.classList.toggle("on", x.dataset.gd === b.dataset.g));
+    });
+  });
   const c = root.querySelector(".pchart");
   if (!c) return;
   const h = JSON.parse(c.dataset.h), g = JSON.parse(c.dataset.geo), tip = c.querySelector(".ptip"), svg = c.querySelector("svg");
