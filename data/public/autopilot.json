@@ -2245,12 +2245,15 @@
      "captain": 3766,
      "at": "2026-12-03T23:08+00:00"
     }
-   }
+   },
+   "pts": 131.6,
+   "raw": 118.5,
+   "avg_raw": 107.3
   },
   {
    "round": 16,
-   "trades": 1,
-   "bank": 0.5,
+   "trades": 3,
+   "bank": 0.0,
    "squad": [
     {
      "id": 3766,
@@ -2261,7 +2264,18 @@
      "team": "OLY",
      "role": "5άδα",
      "captain": false,
-     "x_now": 27.9
+     "x_now": 21.4
+    },
+    {
+     "id": 3791,
+     "price": 15.3,
+     "position": "Guard",
+     "person_id": "013369",
+     "name": "JONES, CARLIK",
+     "team": "PAR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 21.2
     },
     {
      "id": 7424,
@@ -2270,8 +2284,8 @@
      "person_id": "014108",
      "name": "DIARRA, ALIOU",
      "team": "VIR",
-     "role": "5άδα",
-     "captain": true,
+     "role": "πάγκος",
+     "captain": false,
      "x_now": 20.2
     },
     {
@@ -2282,41 +2296,8 @@
      "name": "HIFI, NADIR",
      "team": "PRS",
      "role": "5άδα",
-     "captain": false,
-     "x_now": 19.9
-    },
-    {
-     "id": 7221,
-     "price": 13.5,
-     "position": "Forward",
-     "person_id": "008192",
-     "name": "TUBELIS, AZUOLAS",
-     "team": "ZAL",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 17.1
-    },
-    {
-     "id": 4688,
-     "price": 11.9,
-     "position": "Guard",
-     "person_id": "013403",
-     "name": "WALKER IV, LONNIE",
-     "team": "BES",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 14.6
-    },
-    {
-     "id": 4094,
-     "price": 6.2,
-     "position": "Center",
-     "person_id": "008325",
-     "name": "KAMENJAS, KENAN",
-     "team": "BAS",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 11.9
+     "captain": true,
+     "x_now": 19.6
     },
     {
      "id": 3897,
@@ -2327,7 +2308,29 @@
      "team": "ULK",
      "role": "coach",
      "captain": false,
-     "x_now": 10.9
+     "x_now": 12.6
+    },
+    {
+     "id": 3777,
+     "price": 10.6,
+     "position": "Forward",
+     "person_id": "004888",
+     "name": "CLYBURN, WILL",
+     "team": "ULK",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 12.6
+    },
+    {
+     "id": 4094,
+     "price": 6.2,
+     "position": "Center",
+     "person_id": "008325",
+     "name": "KAMENJAS, KENAN",
+     "team": "BAS",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 9.6
     },
     {
      "id": 3936,
@@ -2338,7 +2341,7 @@
      "team": "PAN",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 5.0
+     "x_now": 5.2
     },
     {
      "id": 11541,
@@ -2349,18 +2352,7 @@
      "team": "PAM",
      "role": "5άδα",
      "captain": false,
-     "x_now": 4.3
-    },
-    {
-     "id": 4005,
-     "price": 4.1,
-     "position": "Forward",
-     "person_id": "000229",
-     "name": "JACKSON, EDWIN",
-     "team": "ASV",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 3.9
+     "x_now": 4.1
     },
     {
      "id": 3971,
@@ -2369,22 +2361,33 @@
      "person_id": "004761",
      "name": "MARINKOVIC, VANJA",
      "team": "PAR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 4.1
+    },
+    {
+     "id": 4005,
+     "price": 4.1,
+     "position": "Forward",
+     "person_id": "000229",
+     "name": "JACKSON, EDWIN",
+     "team": "ASV",
      "role": "6ος",
      "captain": false,
-     "x_now": 3.9
+     "x_now": 3.0
     }
    ],
-   "x_total": 141.2,
-   "decided_at": "2026-12-04T15:10+00:00"
+   "x_total": 132.7,
+   "decided_at": "2026-12-04T22:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
  "start_round": 1,
  "total": {
-  "rounds": 14,
-  "pts": 1887.1,
-  "raw": 1654.2,
-  "avg_raw": 1393.5
+  "rounds": 15,
+  "pts": 2018.7,
+  "raw": 1772.7,
+  "avg_raw": 1500.8
  },
- "generated": "2026-12-04T15:10:32.041518+00:00"
+ "generated": "2026-12-04T22:08:26.173163+00:00"
 }
