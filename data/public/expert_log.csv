@@ -492,8 +492,13 @@ round,source,stance,person_id,name,team,model_xpts
 14,Basketball Sphere – Fantasy,pick,006835,"HOARD, JAYLEN",TEL,11.57
 14,Basketball Sphere – Fantasy,pick,012710,"OSMANI, ERCAN",IST,4.83
 14,Basketball Sphere – Fantasy,pick,012618,"MASSA, BODIAN",ASV,5.43
-15,EuroLeague Fantasy Tips (official),pick,012878,"WRIGHT, MOSES",MIL,19.14
+15,EuroLeague Fantasy Tips (official),pick,012609,"MALCOLM, COLLIN",IST,14.2
+15,EuroLeague Fantasy Tips (official),pick,004888,"CLYBURN, WILL",ULK,13.06
 15,EuroLeague Fantasy Tips (official),pick,014108,"DIARRA, ALIOU",VIR,19.22
+15,EuroLeague Fantasy Tips (official),avoid,013384,"BROOKS, ARMONI",PAM,9.93
+15,EuroLeague Fantasy Tips (official),avoid,011052,"MADAR, YAM",TEL,10.51
+15,EuroLeague Fantasy Tips (official),avoid,003958,"THIEMANN, JOHANNES",MUN,11.54
+15,EuroLeague Fantasy Tips (official),pick,012878,"WRIGHT, MOSES",MIL,19.14
 15,EuroLeague Fantasy Tips (official),pick,010545,"SAKO, NEAL",PAM,10.94
 15,EuroLeague Fantasy Tips (official),pick,009733,"JEKIRI, TONYE",PAR,11.45
 15,EuroLeague Fantasy Tips (official),pick,008325,"KAMENJAS, KENAN",BAS,11.78
@@ -507,19 +512,16 @@ round,source,stance,person_id,name,team,model_xpts
 15,EuroLeague Fantasy Tips (official),pick,013403,"WALKER IV, LONNIE",BES,13.9
 15,EuroLeague Fantasy Tips (official),pick,013380,"FOURNIER, EVAN",OLY,12.94
 15,EuroLeague Fantasy Tips (official),pick,014741,"CARDENAS, ALVARO",PAM,4.09
-15,EuroLeague Fantasy Tips (official),avoid,003958,"THIEMANN, JOHANNES",MUN,11.54
 15,Basketball Sphere – Fantasy,pick,009846,"BRYANT, ELIJAH",HTA,20.83
-15,Basketball Sphere – Fantasy,pick,013369,"JONES, CARLIK",PAR,18.6
-15,Basketball Sphere – Fantasy,pick,007027,"MALEDON, THEO",MAD,17.0
 15,Basketball Sphere – Fantasy,pick,013699,"CLARK III, JIMMY",TEL,9.43
 15,Basketball Sphere – Fantasy,pick,004508,"OBST, ANDREAS",MUN,10.17
 15,Basketball Sphere – Fantasy,pick,011706,"SAINT-SUPERY, MARIO",PAM,1.81
-15,Basketball Sphere – Fantasy,pick,003469,"VEZENKOV, SASHA",OLY,25.83
+15,Basketball Sphere – Fantasy,captain,003469,"VEZENKOV, SASHA",OLY,25.83
 15,Basketball Sphere – Fantasy,pick,003112,"SARIC, DARIO",IST,15.4
 15,Basketball Sphere – Fantasy,pick,006835,"HOARD, JAYLEN",TEL,10.97
 15,Basketball Sphere – Fantasy,pick,011244,"DA SILVA, OSCAR",MUN,8.97
 15,Basketball Sphere – Fantasy,pick,015140,"NKAMHOUA, OLIVIER",BAR,5.4
 15,Basketball Sphere – Fantasy,pick,003091,"BIRSEN, METECAN",BES,2.15
 15,Basketball Sphere – Fantasy,pick,003842,"LESSORT, MATHIAS",PAN,14.15
-15,Basketball Sphere – Fantasy,pick,014108,"DIARRA, ALIOU",VIR,19.22
 15,Basketball Sphere – Fantasy,pick,012608,"SHORTS, TJ",PAM,17.23
+15,Basketball Sphere – Fantasy,pick,006661,"WILBEKIN, SCOTTIE",BES,10.71
