@@ -328,6 +328,8 @@
   const scored = (r) => r.actual != null || gameOver(r);
   const played = scored;
   const pts = (r) => r.actual ?? 0;
+  // the fantasy weight of a slot: captain x2, bench x0.5, so a chip's shown points sum to the total
+  const effMult = (r, t) => (((t.roles || {})[r.id] === "πάγκος" ? 0.5 : 1) * (t.captain === r.id ? 2 : 1));
   // price: today's (players are sold at it); buy: what the user paid (public edition), for the change only
   function rowsOf(t) {
     return t.players.map((x) => { const r = row(x.id); return r ? { ...r, id: x.id, price: r.price ?? x.price,
@@ -605,7 +607,7 @@
       <div class="ct"><span>${LETTER[r.position] || ""}</span>${r.turn ? `<span class="tb t${Math.min(r.turn, 3)}">T${r.turn}</span>` : ""}</div>
       <div class="cn cnx"><span class="nm">${esc(sur(r.name))}</span>${r.unregistered ? `<span title="${L("εκτός ρόστερ EuroLeague", "not on the EuroLeague roster")}">${ico("roster")}</span>` : inj(r) ? `<span>${ico("medic")}</span>` : ""}${r.price_trend === "up" ? "<span>$▲</span>" : r.price_trend === "down" ? "<span>$▼</span>" : ""}${typeof fewGames === "function" && fewGames(r) ? `<span class="few" data-info="few" role="button" tabindex="0" aria-label="${L("Τι σημαίνει νέος", "What new means")}">NEW</span>`
         : r.returning ? `<span class="few" data-info="back" role="button" tabindex="0" aria-label="${L("Τι σημαίνει επιστρέφει", "What returning means")}">↩</span>` : ""}</div>
-      <div class="cp${isPlayed ? " done" : ""}">${f1(isPlayed ? pts(r) : r.x_now)}</div>
+      <div class="cp${isPlayed ? " done" : ""}">${f1((isPlayed ? pts(r) : (r.x_now ?? 0)) * effMult(r, t))}${(() => { const m = effMult(r, t); return m === 2 ? `<small class="mx">×2</small>` : m === 0.5 ? `<small class="mx">½</small>` : ""; })()}</div>
       <div class="cs">${gameOf(r)}${r.price != null ? ` · ${f1(r.price)}${arrow(dPrice(r))}` : ""}</div></div>`;
   }
   function courtHtml(t, rows, pl) {
@@ -718,7 +720,7 @@
     sheet(`<div class="sh"><div><h2>${esc(nm(r.name))}</h2>
         <div class="muted">${esc(tc(r.team))} · ${NAME[r.position]} · ${L("τώρα", "now")} ${f1(r.price)} cr${r.buy != null ? ` · ${L("αγορά", "bought")} ${f1(r.buy)}${dPrice(r) ? ` (${dPrice(r) > 0 ? "+" : "−"}${f1(Math.abs(dPrice(r)))})` : ""}` : ""}${r.popularity != null ? ` · POP ${f1(r.popularity)} %` : ""}${r.turn ? ` · Turn ${r.turn}` : ""}${role && role !== "coach" ? ` · ${esc(ROLE_LABEL[role] || role)}` : ""}</div></div>
         <button class="x" aria-label="${L("Κλείσιμο", "Close")}" onclick="closePlayer()">×</button></div>
-      <div class="kpis"><div class="kpi"><b>${f1(scored(r) ? pts(r) : r.x_now)}</b><span>${scored(r) ? (r.actual == null ? L("δεν έπαιξε", "didn't play") : "points") : "xFPT"}</span></div>
+      <div class="kpis"><div class="kpi"><b>${f1((scored(r) ? pts(r) : r.x_now) * effMult(r, t))}</b><span>${scored(r) ? (r.actual == null ? L("δεν έπαιξε", "didn't play") : "points") : "xFPT"}${effMult(r, t) === 2 ? " ×2" : effMult(r, t) === 0.5 ? " ½" : ""}</span></div>
         <div class="kpi"><b>${f1(xf3(r))}</b><span>xFPT3</span></div><div class="kpi"><b>${r.value == null ? "–" : r.value.toFixed(2)}</b><span>xFPT3/cr</span></div></div>
       <div class="tm-acts">
         ${t.game ? "" : r.position !== "Head Coach" ? `<button class="tm-act" id="aCap" ${canCap ? "" : "disabled"}><span>★</span><div>Captain</div></button>
