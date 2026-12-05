@@ -2248,27 +2248,30 @@
    },
    "pts": 131.6,
    "raw": 118.5,
-   "avg_raw": 107.3
+   "avg_raw": 107.3,
+   "rank": 27507,
+   "teams": 488691,
+   "rank_final": true
   },
   {
    "round": 16,
-   "trades": 4,
-   "bank": 0.4,
+   "trades": 2,
+   "bank": 0.5,
    "squad": [
     {
-     "id": 3903,
-     "price": 17.0,
-     "position": "Guard",
-     "person_id": "009846",
-     "name": "BRYANT, ELIJAH",
-     "team": "HTA",
+     "id": 3766,
+     "price": 19.9,
+     "position": "Forward",
+     "person_id": "003469",
+     "name": "VEZENKOV, SASHA",
+     "team": "OLY",
      "role": "5άδα",
-     "captain": true,
-     "x_now": 22.1
+     "captain": false,
+     "x_now": 21.4
     },
     {
      "id": 3791,
-     "price": 15.3,
+     "price": 15.9,
      "position": "Guard",
      "person_id": "013369",
      "name": "JONES, CARLIK",
@@ -2279,51 +2282,40 @@
     },
     {
      "id": 7424,
-     "price": 12.1,
+     "price": 12.9,
      "position": "Center",
      "person_id": "014108",
      "name": "DIARRA, ALIOU",
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 21.1
+     "x_now": 20.2
     },
     {
      "id": 3834,
-     "price": 16.6,
+     "price": 16.8,
      "position": "Guard",
      "person_id": "012640",
      "name": "HIFI, NADIR",
      "team": "PRS",
      "role": "5άδα",
-     "captain": false,
+     "captain": true,
      "x_now": 19.6
     },
     {
      "id": 7221,
-     "price": 13.5,
+     "price": 13.1,
      "position": "Forward",
      "person_id": "008192",
      "name": "TUBELIS, AZUOLAS",
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 16.6
-    },
-    {
-     "id": 3897,
-     "price": 8.4,
-     "position": "Head Coach",
-     "person_id": "ADG",
-     "name": "JASIKEVICIUS, SARAS",
-     "team": "ULK",
-     "role": "coach",
-     "captain": false,
-     "x_now": 12.6
+     "x_now": 14.6
     },
     {
      "id": 4094,
-     "price": 6.2,
+     "price": 6.5,
      "position": "Center",
      "person_id": "008325",
      "name": "KAMENJAS, KENAN",
@@ -2331,6 +2323,17 @@
      "role": "5άδα",
      "captain": false,
      "x_now": 9.6
+    },
+    {
+     "id": 3964,
+     "price": 4.3,
+     "position": "Head Coach",
+     "person_id": "BFJ",
+     "name": "MUMBRU, ALEX",
+     "team": "VIR",
+     "role": "coach",
+     "captain": false,
+     "x_now": 8.5
     },
     {
      "id": 3936,
@@ -2355,19 +2358,19 @@
      "x_now": 4.1
     },
     {
-     "id": 4061,
-     "price": 4.1,
-     "position": "Forward",
-     "person_id": "008084",
-     "name": "MANTZOUKAS, ELEFTHERIOS",
-     "team": "PAN",
+     "id": 3971,
+     "price": 4.2,
+     "position": "Guard",
+     "person_id": "004761",
+     "name": "MARINKOVIC, VANJA",
+     "team": "PAR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.0
+     "x_now": 4.1
     },
     {
      "id": 4005,
-     "price": 4.1,
+     "price": 4.0,
      "position": "Forward",
      "person_id": "000229",
      "name": "JACKSON, EDWIN",
@@ -2377,8 +2380,8 @@
      "x_now": 3.0
     }
    ],
-   "x_total": 139.8,
-   "decided_at": "2026-12-05T05:07+00:00"
+   "x_total": 130.2,
+   "decided_at": "2026-12-05T07:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2389,5 +2392,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-05T05:07:53.682967+00:00"
+ "generated": "2026-12-05T07:08:33.874148+00:00"
 }
