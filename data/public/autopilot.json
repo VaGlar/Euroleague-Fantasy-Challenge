@@ -2252,19 +2252,19 @@
   },
   {
    "round": 16,
-   "trades": 3,
-   "bank": 0.0,
+   "trades": 4,
+   "bank": 0.4,
    "squad": [
     {
-     "id": 3766,
-     "price": 20.1,
-     "position": "Forward",
-     "person_id": "003469",
-     "name": "VEZENKOV, SASHA",
-     "team": "OLY",
+     "id": 3903,
+     "price": 17.0,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
      "role": "5άδα",
-     "captain": false,
-     "x_now": 21.4
+     "captain": true,
+     "x_now": 22.1
     },
     {
      "id": 3791,
@@ -2286,7 +2286,7 @@
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 20.2
+     "x_now": 21.1
     },
     {
      "id": 3834,
@@ -2296,8 +2296,19 @@
      "name": "HIFI, NADIR",
      "team": "PRS",
      "role": "5άδα",
-     "captain": true,
+     "captain": false,
      "x_now": 19.6
+    },
+    {
+     "id": 7221,
+     "price": 13.5,
+     "position": "Forward",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 16.6
     },
     {
      "id": 3897,
@@ -2307,17 +2318,6 @@
      "name": "JASIKEVICIUS, SARAS",
      "team": "ULK",
      "role": "coach",
-     "captain": false,
-     "x_now": 12.6
-    },
-    {
-     "id": 3777,
-     "price": 10.6,
-     "position": "Forward",
-     "person_id": "004888",
-     "name": "CLYBURN, WILL",
-     "team": "ULK",
-     "role": "5άδα",
      "captain": false,
      "x_now": 12.6
     },
@@ -2355,15 +2355,15 @@
      "x_now": 4.1
     },
     {
-     "id": 3971,
-     "price": 4.3,
-     "position": "Guard",
-     "person_id": "004761",
-     "name": "MARINKOVIC, VANJA",
-     "team": "PAR",
+     "id": 4061,
+     "price": 4.1,
+     "position": "Forward",
+     "person_id": "008084",
+     "name": "MANTZOUKAS, ELEFTHERIOS",
+     "team": "PAN",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.1
+     "x_now": 4.0
     },
     {
      "id": 4005,
@@ -2377,8 +2377,8 @@
      "x_now": 3.0
     }
    ],
-   "x_total": 132.7,
-   "decided_at": "2026-12-04T22:08+00:00"
+   "x_total": 139.8,
+   "decided_at": "2026-12-05T05:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2389,5 +2389,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-04T22:08:26.173163+00:00"
+ "generated": "2026-12-05T05:07:53.682967+00:00"
 }
