@@ -2255,30 +2255,19 @@
   },
   {
    "round": 16,
-   "trades": 2,
-   "bank": 0.5,
+   "trades": 4,
+   "bank": 0.1,
    "squad": [
     {
-     "id": 3766,
-     "price": 19.9,
-     "position": "Forward",
-     "person_id": "003469",
-     "name": "VEZENKOV, SASHA",
-     "team": "OLY",
+     "id": 3843,
+     "price": 15.5,
+     "position": "Center",
+     "person_id": "012878",
+     "name": "WRIGHT, MOSES",
+     "team": "MIL",
      "role": "5άδα",
-     "captain": false,
-     "x_now": 21.4
-    },
-    {
-     "id": 3791,
-     "price": 15.9,
-     "position": "Guard",
-     "person_id": "013369",
-     "name": "JONES, CARLIK",
-     "team": "PAR",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 21.2
+     "captain": true,
+     "x_now": 22.9
     },
     {
      "id": 7424,
@@ -2289,7 +2278,7 @@
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 20.2
+     "x_now": 21.1
     },
     {
      "id": 3834,
@@ -2299,7 +2288,7 @@
      "name": "HIFI, NADIR",
      "team": "PRS",
      "role": "5άδα",
-     "captain": true,
+     "captain": false,
      "x_now": 19.6
     },
     {
@@ -2311,29 +2300,40 @@
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 14.6
+     "x_now": 16.6
     },
     {
-     "id": 4094,
-     "price": 6.5,
-     "position": "Center",
-     "person_id": "008325",
-     "name": "KAMENJAS, KENAN",
-     "team": "BAS",
+     "id": 3775,
+     "price": 13.1,
+     "position": "Forward",
+     "person_id": "007831",
+     "name": "SHIELDS, SHAVON",
+     "team": "ULK",
      "role": "5άδα",
      "captain": false,
-     "x_now": 9.6
+     "x_now": 13.8
     },
     {
-     "id": 3964,
-     "price": 4.3,
+     "id": 3897,
+     "price": 8.4,
      "position": "Head Coach",
-     "person_id": "BFJ",
-     "name": "MUMBRU, ALEX",
-     "team": "VIR",
+     "person_id": "ADG",
+     "name": "JASIKEVICIUS, SARAS",
+     "team": "ULK",
      "role": "coach",
      "captain": false,
-     "x_now": 8.5
+     "x_now": 12.6
+    },
+    {
+     "id": 3851,
+     "price": 10.0,
+     "position": "Guard",
+     "person_id": "011247",
+     "name": "FELIZ, ANDRES",
+     "team": "MAD",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 12.4
     },
     {
      "id": 3936,
@@ -2353,7 +2353,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "5άδα",
+     "role": "6ος",
      "captain": false,
      "x_now": 4.1
     },
@@ -2375,13 +2375,13 @@
      "person_id": "000229",
      "name": "JACKSON, EDWIN",
      "team": "ASV",
-     "role": "6ος",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 3.0
     }
    ],
-   "x_total": 130.2,
-   "decided_at": "2026-12-05T07:08+00:00"
+   "x_total": 144.1,
+   "decided_at": "2026-12-06T05:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2392,5 +2392,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-05T07:08:33.874148+00:00"
+ "generated": "2026-12-06T05:07:45.277838+00:00"
 }
