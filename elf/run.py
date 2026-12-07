@@ -297,7 +297,8 @@ def fantasy_state(clubs: pd.DataFrame, roster: pd.DataFrame, season: int) -> dic
                     if ov:
                         out["overall"] = {"id": ov["id"], "teams": int(ov["num_fantasy_teams"]),
                                           "matchday_id": prev["id"], "round": int(prev["number"]),
-                                          "my_total": _num(p_info.get("total_pts")), "final": True}
+                                          "my_total": _num(p_info.get("total_pts")),
+                                          "my_position": _num(ov.get("position")), "final": True}
                 except Exception:  # noqa: BLE001 - an extra, never breaks the run
                     pass
             # the game keeps a finished round as «current» until hours before the next deadline
@@ -311,7 +312,8 @@ def fantasy_state(clubs: pd.DataFrame, roster: pd.DataFrame, season: int) -> dic
                     if ov:
                         out["overall_cur"] = {"id": ov["id"], "teams": int(ov["num_fantasy_teams"]),
                                               "matchday_id": md["id"], "round": int(md["number"]),
-                                              "my_total": _num(info.get("total_pts")), "final": False}
+                                              "my_total": _num(info.get("total_pts")),
+                                              "my_position": _num(ov.get("position")), "final": False}
                 except Exception:  # noqa: BLE001 - an extra, never breaks the run
                     pass
     except fantasy.TokenError as e:

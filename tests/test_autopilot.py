@@ -116,12 +116,51 @@ def fake_standings(monkeypatch, totals):
 
     def get(path, params=None, **k):
         calls.append((path, dict(params or {})))
-        assert path == "/tournaments/7/standings" and params["matchday"] == 55
+        assert path == "/tournaments/7/standings"
+        if params.get("matchday") != 55:            # only board 55 is the right one; others are empty
+            return []
         pos = json.loads(base64.b64decode(params["cursor"]))["tms.position"] if "cursor" in params else 0
         return [{"position": i + 1, "total_pts": totals[i], "name": "x", "user": {"first_name": "y"}}
                 for i in range(pos, min(pos + 25, len(totals)))]
     monkeypatch.setattr(autopilot.fantasy, "get", get)
     return calls
+
+
+def two_boards(monkeypatch, good_md, good, bad):
+    """The standings endpoint serving `good` totals for board `good_md` and `bad` for every other board
+    (matchday value or omitted). Lets a test check that calibration locks onto the owner's true board."""
+    import base64
+
+    def get(path, params=None, **k):
+        assert path == "/tournaments/7/standings"
+        totals = good if params.get("matchday") == good_md else bad
+        pos = json.loads(base64.b64decode(params["cursor"]))["tms.position"] if "cursor" in params else 0
+        return [{"position": i + 1, "total_pts": totals[i], "name": "x"}
+                for i in range(pos, min(pos + 25, len(totals)))]
+    monkeypatch.setattr(autopilot.fantasy, "get", get)
+
+
+def test_rank_calibrates_to_the_owners_real_position(monkeypatch):
+    # the default board (matchday_id 55) is wrong/compressed; the live board (no matchday) is the real one.
+    good = [1000.0 - i * 0.1 for i in range(300)]       # 985 -> 151st, 990 -> 101st
+    bad = [1000.0 - i * 1.0 for i in range(300)]        # 985 -> 16th (far too good)
+    two_boards(monkeypatch, None, good, bad)
+    done = [{"round": 5, "pts": 990.0}]
+    # the game reports the owner 151st for 985; only the live board reproduces that, so the model (990)
+    # is ranked there (101st), not on the wrong board that would say ~16th.
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 985.0, "my_position": 151}
+    autopilot._rank(done, ov)
+    assert done[0]["my_rank"] == 151 and done[0]["rank"] == 101
+
+
+def test_rank_is_hidden_when_no_board_matches(monkeypatch):
+    # every board puts the owner nowhere near the position the game reports -> don't show a wrong rank
+    totals = [1000.0 - i * 1.0 for i in range(300)]
+    two_boards(monkeypatch, 55, totals, totals)
+    done = [{"round": 5, "pts": 950.0}]
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 985.0, "my_position": 151}
+    autopilot._rank(done, ov)
+    assert done[0]["my_rank"] == 151 and done[0]["rank"] is None
 
 
 def test_rank_is_found_by_binary_search_over_the_cursor(monkeypatch):
@@ -137,11 +176,12 @@ def test_ranks_the_round_just_finished_once(monkeypatch):
     totals = [300.0 - i for i in range(300)]
     calls = fake_standings(monkeypatch, totals)
     done = [{"round": 1, "pts": 100.0}, {"round": 2, "pts": 150.5}]
-    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 2, "my_total": 280.0}
+    # the game says the owner sits 21st for 280.0; board 55 reproduces that, so the model is ranked there
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 2, "my_total": 280.0, "my_position": 21}
     autopilot._rank(done, ov)
     assert "rank" not in done[0]                                     # only the round just finished
     assert done[1]["rank"] == 51 and done[1]["teams"] == 300         # 250.5: 50 teams above (300..251)
-    assert done[1]["my_rank"] == 21
+    assert done[1]["my_rank"] == 21                                  # the game's own position, used as is
     n = len(calls)
     autopilot._rank(done, ov)
     assert len(calls) == n                                           # never ranked again
@@ -245,7 +285,8 @@ def test_update_makes_the_turn_2_changes_then_scores_and_ranks_the_round(pub, mo
     monkeypatch.setattr(autopilot.fantasy, "rank_of", lambda total, *a: 1234)
     s = autopilot.update(2026, rnd=4, trade_rnd=4, rows=rows, table=table, max_trades=4, min_gain=0.5,
                          my_points={"3": 150.0},
-                         overall={"id": 7, "teams": 5000, "matchday_id": 55, "round": 3, "my_total": 150.0})
+                         overall={"id": 7, "teams": 5000, "matchday_id": 55, "round": 3,
+                                  "my_total": 150.0, "my_position": 1234})
     r3 = next(e for e in s["rounds"] if e["round"] == 3)
     assert r3["pts"] > 0 and r3["my_pts"] == 150.0 and r3["rank"] == 1234 and r3["my_rank"] == 1234
     assert s["total"]["rounds"] == 1 and s["total"]["pts"] == r3["pts"]
