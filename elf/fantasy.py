@@ -111,25 +111,29 @@ def overall_tournament(fantasy_team_id: int) -> dict | None:
     return max(ts, key=lambda t: t["num_fantasy_teams"]) if ts else None
 
 
-def standings_after(tournament_id: int, position: int, matchday_id: int) -> list[tuple[int, float]]:
+def standings_after(tournament_id: int, position: int, matchday=None) -> list[tuple[int, float]]:
     """(position, total points) of the 25 teams after `position` in a tournament's standings at a matchday.
     The app pages with a cursor that is base64 JSON of the last position shown, so any position can be
     reached directly. Only numbers are kept (the rows also carry the managers' names)."""
     cur = base64.b64encode(json.dumps({"tms.position": int(position), "_pointsToNextItems": True},
                                       separators=(",", ":")).encode()).decode()
-    rows = get(f"/tournaments/{tournament_id}/standings",
-               {"matchday": matchday_id, **({"cursor": cur} if position > 0 else {})})
+    # matchday None -> the live overall standings (the board overall_tournament's position comes from);
+    # a matchday id/number -> that matchday's board. Which one the game wants is found at runtime by
+    # matching the owner's known position (autopilot._rank), so the model is ranked on the same board.
+    params = {**({"matchday": matchday} if matchday is not None else {}),
+              **({"cursor": cur} if position > 0 else {})}
+    rows = get(f"/tournaments/{tournament_id}/standings", params)
     return [(int(r["position"]), float(r["total_pts"])) for r in rows
             if r.get("position") is not None and r.get("total_pts") is not None]
 
 
-def rank_of(total: float, tournament_id: int, matchday_id: int, teams: int) -> int:
+def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int:
     """The position a team with `total` points would have: 1 + the teams with more points (binary search
-    on positions, ~20 requests)."""
+    on positions, ~20 requests). `matchday` is a matchday id/number, or None for the live board."""
     lo, hi = 0, max(int(teams), 1)                 # invariant: teams at positions <= lo have more points
     while hi - lo > 25:
         mid = (lo + hi) // 2
-        rows = standings_after(tournament_id, mid, matchday_id)
+        rows = standings_after(tournament_id, mid, matchday)
         if not rows:
             hi = mid
         elif rows[0][1] > total:
@@ -140,13 +144,33 @@ def rank_of(total: float, tournament_id: int, matchday_id: int, teams: int) -> i
     # answer doesn't depend on the page size (hi - lo can be up to 25) and ties keep their position
     pos = lo
     while True:
-        rows = standings_after(tournament_id, pos, matchday_id)
+        rows = standings_after(tournament_id, pos, matchday)
         for p, pts in rows:
             if pts <= total:
                 return p
         if not rows or rows[-1][0] <= pos:          # past the last team (or a page that doesn't move on)
             return (rows[-1][0] if rows else pos) + 1
         pos = rows[-1][0]
+
+
+def ranked_matchday(my_total: float, my_position: int, tournament_id: int, teams: int,
+                    candidates: list) -> tuple[bool, object]:
+    """Pick the standings board whose rank for the owner's own total matches the position the game
+    reports for the owner (my_position). That board is then the one to rank any other total on, so
+    the model's rank matches what the game would show. Returns (ok, matchday): ok False when no
+    candidate board lands near my_position (then the rank can't be trusted)."""
+    best = None
+    for md in candidates:
+        try:
+            r = rank_of(my_total, tournament_id, md, teams)
+        except Exception:  # noqa: BLE001 - a bad candidate is just skipped
+            continue
+        err = abs(r - int(my_position))
+        if best is None or err < best[1]:
+            best = (md, err)
+    if best is None:
+        return False, None
+    return best[1] <= max(50, 0.10 * int(my_position)), best[0]
 
 
 def roster(fantasy_team_id: int, matchday_id: int) -> dict:

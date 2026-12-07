@@ -189,12 +189,22 @@ def _rank(done: list[dict], overall: dict) -> None:
         if e["round"] != overall.get("round") or (e.get("rank") is not None and e.get("rank_final", True)):
             continue
         try:
-            e["rank"] = fantasy.rank_of(total, overall["id"], overall["matchday_id"], overall["teams"])
             e["teams"] = overall["teams"]
             e["rank_final"] = bool(overall.get("final", True))
-            if overall.get("my_total") is not None:
-                e["my_rank"] = fantasy.rank_of(overall["my_total"], overall["id"], overall["matchday_id"],
-                                               overall["teams"])
+            my_total, my_pos = overall.get("my_total"), overall.get("my_position")
+            if my_total is not None and my_pos is not None:
+                # the owner's real position (from the game) is the ground truth: find the standings board
+                # that reproduces it, then rank the model on that same board. If none matches, the board
+                # is off and the model's rank isn't shown rather than shown wrong.
+                e["my_rank"] = int(my_pos)
+                cands = []
+                for c in (overall.get("matchday_id"), overall.get("round"), None):
+                    if c not in cands:
+                        cands.append(c)
+                ok, md = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
+                e["rank"] = fantasy.rank_of(total, overall["id"], md, overall["teams"]) if ok else None
+            else:  # no owner anchor (shouldn't happen in the owner's run): best effort
+                e["rank"] = fantasy.rank_of(total, overall["id"], overall.get("matchday_id"), overall["teams"])
         except Exception:  # noqa: BLE001 - the rank is an extra; next run tries again
             e.pop("rank", None)
 
