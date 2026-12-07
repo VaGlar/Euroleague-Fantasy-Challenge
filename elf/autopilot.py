@@ -193,18 +193,21 @@ def _rank(done: list[dict], overall: dict) -> None:
             e["rank_final"] = bool(overall.get("final", True))
             e["rank_cal"] = True            # computed by the calibrated code: don't recompute once final
             my_total, my_pos = overall.get("my_total"), overall.get("my_position")
+            if my_pos is not None:
+                e["my_rank"] = int(my_pos)          # the game's own position for the owner, used as is
             if my_total is not None and my_pos is not None:
-                # the owner's real position (from the game) is the ground truth: find the standings board
-                # that reproduces it, then rank the model on that same board. If none matches, the board
-                # is off and the model's rank isn't shown rather than shown wrong.
-                e["my_rank"] = int(my_pos)
+                # the owner's real position is the ground truth: find the standings board that reproduces
+                # it, then rank the model on that same board. If none matches, the board is off and the
+                # model's rank isn't shown rather than shown wrong.
                 cands = []
                 for c in (overall.get("matchday_id"), overall.get("round"), None):
                     if c not in cands:
                         cands.append(c)
                 ok, md = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
                 e["rank"] = fantasy.rank_of(total, overall["id"], md, overall["teams"]) if ok else None
-            else:  # no owner anchor (shouldn't happen in the owner's run): best effort
+            elif my_pos is not None:
+                e["rank"] = None                     # have the position but not the total to place the model
+            else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
                 e["rank"] = fantasy.rank_of(total, overall["id"], overall.get("matchday_id"), overall["teams"])
         except Exception:  # noqa: BLE001 - the rank is an extra; next run tries again
             e.pop("rank", None)

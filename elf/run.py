@@ -286,21 +286,31 @@ def fantasy_state(clubs: pd.DataFrame, roster: pd.DataFrame, season: int) -> dic
             # the owner's points of the finished matchday (for the autopilot comparison; the game
             # gives no managers' average, checked: only this team's own numbers)
             prev = cfg.get("previous_matchday") or {}
+            # the general classification (id, the owner's position, team count): the rank's anchor. Read
+            # it on its own, so a hiccup on the per-matchday call below doesn't cost us the whole anchor.
             ov = None
-            if prev.get("id") and len(out["my_teams"]) == 1:
+            if len(out["my_teams"]) == 1:
+                try:
+                    ov = fantasy.overall_tournament(t["id"])
+                except Exception:  # noqa: BLE001 - an extra, never breaks the run
+                    ov = None
+            if ov and prev.get("id"):
+                my_total_prev = None
                 try:
                     p_info = fantasy.team_matchday(t["id"], prev["id"])
                     if _num(p_info.get("pts")) is not None:
                         out["my_points"] = {str(prev["number"]): _num(p_info["pts"])}
-                    # the general classification after that matchday: the autopilot's rank in it
-                    ov = fantasy.overall_tournament(t["id"])
-                    if ov:
-                        out["overall"] = {"id": ov["id"], "teams": int(ov["num_fantasy_teams"]),
-                                          "matchday_id": prev["id"], "round": int(prev["number"]),
-                                          "my_total": _num(p_info.get("total_pts")),
-                                          "my_position": _num(ov.get("position")), "final": True}
-                except Exception:  # noqa: BLE001 - an extra, never breaks the run
+                    my_total_prev = _num(p_info.get("total_pts"))
+                except Exception:  # noqa: BLE001 - the per-matchday read can hiccup; fall back below
                     pass
+                # if it failed, the live standings still reflect the finished round while the open round
+                # has no points yet (the owner's current total then equals the finished round's total)
+                if my_total_prev is None and not _num(info.get("pts")):
+                    my_total_prev = _num(info.get("total_pts"))
+                out["overall"] = {"id": ov["id"], "teams": int(ov["num_fantasy_teams"]),
+                                  "matchday_id": prev["id"], "round": int(prev["number"]),
+                                  "my_total": my_total_prev,
+                                  "my_position": _num(ov.get("position")), "final": True}
             # the game keeps a finished round as «current» until hours before the next deadline
             # (19/11: round 12 still current a day after its games): its points and standings too, used
             # by build() once our own results say that round is over; not final until the game moves on
