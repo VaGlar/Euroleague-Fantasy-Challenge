@@ -184,13 +184,14 @@ def _rank(done: list[dict], overall: dict) -> None:
     total = 0.0
     for e in done:
         total += e["pts"]
-        # ranked once from the game's previous matchday (final); from its current one (the round's games
-        # over, the game not moved on yet) again on every run until that final one comes
-        if e["round"] != overall.get("round") or (e.get("rank") is not None and e.get("rank_final", True)):
+        # only the round the standings are for; redone every run until final, then frozen — but a round
+        # ranked by the old (pre-calibration) code is recomputed once (no rank_cal marker yet)
+        if e["round"] != overall.get("round") or (e.get("rank_cal") and e.get("rank_final", True)):
             continue
         try:
             e["teams"] = overall["teams"]
             e["rank_final"] = bool(overall.get("final", True))
+            e["rank_cal"] = True            # computed by the calibrated code: don't recompute once final
             my_total, my_pos = overall.get("my_total"), overall.get("my_position")
             if my_total is not None and my_pos is not None:
                 # the owner's real position (from the game) is the ground truth: find the standings board
