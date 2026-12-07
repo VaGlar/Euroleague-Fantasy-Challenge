@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "title": "EuroLeague Fantasy Tips, Round 16: Centers",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fantasy-tips-round-16-centers-perrin/",
+   "date": "2026-12-07T13:04:42.178000+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
+   "title": "EuroLeague Fantasy Tips, Round 16: Forwards",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fantasy-tips-round-16-forwards-omoruyi/",
+   "date": "2026-12-07T12:58:00.146000+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Tips, Round 16: Guards",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fantasy-tips-round-16-guards-fournier/",
    "date": "2026-12-07T10:50:00+00:00",
@@ -25,6 +43,24 @@
    "source": "EuroLeague Fantasy Tips (official)",
    "weight": 2,
    "fantasy": true,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Αναμονή για τον Φαν Ντρόνγκελεν",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15274839/panathinaikos-anamoni-gia-ton-fan-ntrongkelen/",
+   "date": "2026-12-07T13:18:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Τα νεότερα για Φαν Ντρόνγκελεν, Σαλάχ-Εντίν και Κυριακόπουλο, οι επιστροφές στην προπόνηση",
+   "url": "https://www.gazzetta.gr/football/superleague/2593105/panathinaikos-ta-neotera-gia-fan-ntrongkelen-salah-entin-kai",
+   "date": "2026-12-07T15:10:38+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
    "report": false
   },
   {
@@ -199,24 +235,6 @@
    "report": false
   },
   {
-   "title": "Ζάλγκιρις Κάουνας: Ανησυχούν για τον Τουμπέλις οι Λιθουανοί",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2593043/zalgkiris-kaoynas-anisyhoyn-gia-ton-toympelis-oi-lithoyanoi",
-   "date": "2026-12-07T11:45:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Must win παιχνίδι με την Τσέλιε και το μεγάλο ντέρμπι με τον ΠΑΟ | Ολυμπιακός Q&A by Interwetten",
-   "url": "https://www.gazzetta.gr/basketball/europa-league/2593046/must-win-paihnidi-me-tin-tselie-kai-megalo-ntermpi-me-ton-pao",
-   "date": "2026-12-07T11:42:35+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Παναθηναϊκός: Οι «πράσινες» καλημέρες (pic)",
    "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15274691/panathinaikos-oi-prasines-kalimeres-pic/",
    "date": "2026-12-07T09:42:00+00:00",
@@ -337,15 +355,6 @@
    "title": "Στίβος: Μετάλλιο για την ομάδα 4Χ100 μ. των αγοριών στη Βραζιλία",
    "url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15274068/stivos-metallio-gia-tin-omada-4x100-m-ton-agorion-sti-vrazilia/",
    "date": "2026-12-06T22:46:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "LaLiga: Η ματσάρα της χρονιάς στη Μαδρίτη με επική ανατροπή της Μπέτις, «γκέλαρε» η Ρεάλ",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15274045/laliga-i-matsara-tis-xronias-sti-madriti-me-epiki-anatropi-tis-mpetis-gkelare-i-real/",
-   "date": "2026-12-06T22:06:24+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
