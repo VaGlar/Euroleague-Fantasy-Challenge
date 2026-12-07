@@ -2255,19 +2255,19 @@
   },
   {
    "round": 16,
-   "trades": 4,
-   "bank": 0.1,
+   "trades": 3,
+   "bank": 0.4,
    "squad": [
     {
-     "id": 3843,
-     "price": 15.5,
-     "position": "Center",
-     "person_id": "012878",
-     "name": "WRIGHT, MOSES",
-     "team": "MIL",
+     "id": 3903,
+     "price": 17.4,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 22.9
+     "x_now": 22.1
     },
     {
      "id": 7424,
@@ -2278,7 +2278,7 @@
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 21.1
+     "x_now": 20.2
     },
     {
      "id": 3834,
@@ -2292,6 +2292,17 @@
      "x_now": 19.6
     },
     {
+     "id": 7201,
+     "price": 14.4,
+     "position": "Forward",
+     "person_id": "011286",
+     "name": "BACON, DWAYNE",
+     "team": "DUB",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 17.2
+    },
+    {
      "id": 7221,
      "price": 13.1,
      "position": "Forward",
@@ -2300,18 +2311,7 @@
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 16.6
-    },
-    {
-     "id": 3775,
-     "price": 13.1,
-     "position": "Forward",
-     "person_id": "007831",
-     "name": "SHIELDS, SHAVON",
-     "team": "ULK",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 13.8
+     "x_now": 15.8
     },
     {
      "id": 3897,
@@ -2325,15 +2325,15 @@
      "x_now": 12.6
     },
     {
-     "id": 3851,
-     "price": 10.0,
-     "position": "Guard",
-     "person_id": "011247",
-     "name": "FELIZ, ANDRES",
-     "team": "MAD",
+     "id": 4094,
+     "price": 6.5,
+     "position": "Center",
+     "person_id": "008325",
+     "name": "KAMENJAS, KENAN",
+     "team": "BAS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 12.4
+     "x_now": 9.2
     },
     {
      "id": 3936,
@@ -2353,7 +2353,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "6ος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 4.1
     },
@@ -2375,13 +2375,13 @@
      "person_id": "000229",
      "name": "JACKSON, EDWIN",
      "team": "ASV",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 3.0
     }
    ],
-   "x_total": 144.1,
-   "decided_at": "2026-12-06T05:07+00:00"
+   "x_total": 135.4,
+   "decided_at": "2026-12-07T05:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2392,5 +2392,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-06T05:07:45.277838+00:00"
+ "generated": "2026-12-07T05:08:53.343172+00:00"
 }
