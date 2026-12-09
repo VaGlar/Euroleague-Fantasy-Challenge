@@ -200,7 +200,8 @@ def _rank(done: list[dict], overall: dict) -> None:
                 # it, then rank the model on that same board. If none matches, the board is off and the
                 # model's rank isn't shown rather than shown wrong.
                 cands = []
-                for c in (overall.get("matchday_id"), overall.get("round"), None):
+                for c in (overall.get("matchday_id"), overall.get("round"),
+                          overall.get("cur_matchday_id"), overall.get("cur_round"), None):
                     if c not in cands:
                         cands.append(c)
                 ok, md = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)

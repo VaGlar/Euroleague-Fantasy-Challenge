@@ -309,6 +309,7 @@ def fantasy_state(clubs: pd.DataFrame, roster: pd.DataFrame, season: int) -> dic
                     my_total_prev = _num(info.get("total_pts"))
                 out["overall"] = {"id": ov["id"], "teams": int(ov["num_fantasy_teams"]),
                                   "matchday_id": prev["id"], "round": int(prev["number"]),
+                                  "cur_matchday_id": md.get("id"), "cur_round": md.get("number"),
                                   "my_total": my_total_prev,
                                   "my_position": _num(ov.get("position")), "final": True}
             # the game keeps a finished round as «current» until hours before the next deadline
