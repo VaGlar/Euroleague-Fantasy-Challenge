@@ -2279,7 +2279,7 @@
      "team": "PRS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 19.6
+     "x_now": 20.6
     },
     {
      "id": 7424,
@@ -2293,6 +2293,17 @@
      "x_now": 19.2
     },
     {
+     "id": 7201,
+     "price": 14.4,
+     "position": "Forward",
+     "person_id": "011286",
+     "name": "BACON, DWAYNE",
+     "team": "DUB",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 18.1
+    },
+    {
      "id": 7221,
      "price": 13.1,
      "position": "Forward",
@@ -2301,18 +2312,7 @@
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 15.8
-    },
-    {
-     "id": 3775,
-     "price": 13.1,
-     "position": "Forward",
-     "person_id": "007831",
-     "name": "SHIELDS, SHAVON",
-     "team": "ULK",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 13.8
+     "x_now": 16.6
     },
     {
      "id": 3897,
@@ -2326,15 +2326,15 @@
      "x_now": 12.6
     },
     {
-     "id": 3851,
-     "price": 10.0,
+     "id": 3925,
+     "price": 8.7,
      "position": "Guard",
-     "person_id": "011247",
-     "name": "FELIZ, ANDRES",
-     "team": "MAD",
+     "person_id": "011205",
+     "name": "HALL, DEVON",
+     "team": "MIL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 12.4
+     "x_now": 10.7
     },
     {
      "id": 3936,
@@ -2354,7 +2354,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "6ος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 4.1
     },
@@ -2376,13 +2376,13 @@
      "person_id": "000229",
      "name": "JACKSON, EDWIN",
      "team": "ASV",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 3.0
     }
    ],
-   "x_total": 141.9,
-   "decided_at": "2026-12-09T05:08+00:00"
+   "x_total": 139.9,
+   "decided_at": "2026-12-09T12:19+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2393,5 +2393,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-09T05:08:47.786485+00:00"
+ "generated": "2026-12-09T12:19:32.676626+00:00"
 }
