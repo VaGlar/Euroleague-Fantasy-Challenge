@@ -2400,8 +2400,8 @@
   },
   {
    "round": 17,
-   "trades": 4,
-   "bank": 0.1,
+   "trades": 3,
+   "bank": 0.0,
    "squad": [
     {
      "id": 3834,
@@ -2459,37 +2459,37 @@
      "x_now": 16.5
     },
     {
+     "id": 3777,
+     "price": 11.5,
+     "position": "Forward",
+     "person_id": "004888",
+     "name": "CLYBURN, WILL",
+     "team": "ULK",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 13.3
+    },
+    {
+     "id": 3897,
+     "price": 8.4,
+     "position": "Head Coach",
+     "person_id": "ADG",
+     "name": "JASIKEVICIUS, SARAS",
+     "team": "ULK",
+     "role": "coach",
+     "captain": false,
+     "x_now": 12.9
+    },
+    {
      "id": 3925,
      "price": 8.7,
      "position": "Guard",
      "person_id": "011205",
      "name": "HALL, DEVON",
      "team": "MIL",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 11.9
-    },
-    {
-     "id": 3838,
-     "price": 10.8,
-     "position": "Forward",
-     "person_id": "012609",
-     "name": "MALCOLM, COLLIN",
-     "team": "IST",
      "role": "6ος",
      "captain": false,
-     "x_now": 11.0
-    },
-    {
-     "id": 3872,
-     "price": 9.2,
-     "position": "Head Coach",
-     "person_id": "CWX",
-     "name": "MARTINEZ, PEDRO",
-     "team": "MAD",
-     "role": "coach",
-     "captain": false,
-     "x_now": 7.0
+     "x_now": 11.9
     },
     {
      "id": 3936,
@@ -2503,15 +2503,15 @@
      "x_now": 5.2
     },
     {
-     "id": 3971,
-     "price": 4.2,
+     "id": 11541,
+     "price": 4.4,
      "position": "Guard",
-     "person_id": "004761",
-     "name": "MARINKOVIC, VANJA",
-     "team": "PAR",
+     "person_id": "014741",
+     "name": "CARDENAS, ALVARO",
+     "team": "PAM",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.1
+     "x_now": 4.4
     },
     {
      "id": 4005,
@@ -2525,8 +2525,8 @@
      "x_now": 2.9
     }
    ],
-   "x_total": 140.0,
-   "decided_at": "2026-12-11T05:07+00:00"
+   "x_total": 148.4,
+   "decided_at": "2026-12-11T13:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2537,5 +2537,5 @@
   "raw": 1772.7,
   "avg_raw": 1500.8
  },
- "generated": "2026-12-11T05:07:57.277911+00:00"
+ "generated": "2026-12-11T13:08:56.859302+00:00"
 }

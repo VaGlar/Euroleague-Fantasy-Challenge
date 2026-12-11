@@ -540,7 +540,6 @@ round,source,stance,person_id,name,team,model_xpts
 16,EuroLeague Fantasy Tips (official),pick,014010,"DOKOSSI, ALLAN",PRS,11.07
 16,EuroLeague Fantasy Tips (official),pick,013667,"FERNANDO, BRUNO",IST,9.91
 16,EuroLeague Fantasy Tips (official),pick,011579,"PERRIN, ZACHARIE",BAS,22.15
-16,EuroLeague Fantasy Tips (official),pick,003469,"VEZENKOV, SASHA",OLY,19.85
 16,EuroLeague Fantasy Tips (official),pick,015400,"FRANKS, ROBERT",PAR,6.86
 16,EuroLeague Fantasy Tips (official),pick,014134,"NORRIS, MILES",MUN,4.84
 16,EuroLeague Fantasy Tips (official),pick,014207,"OMORUYI, EUGENE",BES,8.96
@@ -549,6 +548,7 @@ round,source,stance,person_id,name,team,model_xpts
 16,EuroLeague Fantasy Tips (official),pick,012597,"BALDWIN, KAMAR",TEL,5.43
 16,EuroLeague Fantasy Tips (official),pick,013380,"FOURNIER, EVAN",OLY,12.49
 16,EuroLeague Fantasy Tips (official),pick,014152,"SIMMONS, KOBI",BAS,8.73
-16,EuroLeague Fantasy Tips (official),pick,001133,"SHENGELIA, TORNIKE",DUB,9.25
-16,EuroLeague Fantasy Tips (official),avoid,013403,"WALKER IV, LONNIE",BES,12.24
-16,EuroLeague Fantasy Tips (official),avoid,003842,"LESSORT, MATHIAS",PAN,12.75
+16,"EuroLeague Fantasy winners and losers, Round 15: Friday",pick,006760,"BONGA, ISAAC",PAN,8.14
+16,"EuroLeague Fantasy winners and losers, Round 15: Friday",pick,001133,"SHENGELIA, TORNIKE",DUB,9.25
+16,"EuroLeague Fantasy winners and losers, Round 15: Friday",avoid,013403,"WALKER IV, LONNIE",BES,12.24
+16,"EuroLeague Fantasy winners and losers, Round 15: Friday",avoid,003842,"LESSORT, MATHIAS",PAN,12.75
