@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "title": "Fantasy winners and losers: Perrin and Procida pay off",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-16-thursday-winners-and-losers/",
+   "date": "2026-12-10T23:35:00+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Round 16 Tips: Best Player Picks & Head Coaches",
    "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-16-best-picks/",
    "date": "2026-12-09T08:23:34+00:00",
@@ -46,12 +55,30 @@
    "report": false
   },
   {
-   "title": "EuroLeague Fantasy winners and losers, Round 15: Thursday",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-15-thursday-winners-losers/",
-   "date": "2026-12-04T00:21:13.496000+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
+   "title": "NBA Roundup: Giannis sparks Miami blowout, confronts Harden about flopping",
+   "url": "https://www.eurohoops.net/en/nba-news/2047703/giannis-antetokounmpo-nikola-jokic-nba-european-recap-2/",
+   "date": "2026-12-11T02:58:08+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Wemby questionable for NBA Cup Final: “I intend to play”",
+   "url": "https://www.eurohoops.net/en/nba-news/2047701/victor-wembanyama-talks-injury-status-cup-final-san-antonio-spurs-nba/",
+   "date": "2026-12-11T01:54:52+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Paris pushes past Real to make it nine straight",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/paris-basketball-real-madrid-round-16-recap/",
+   "date": "2026-12-10T23:00:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
    "report": false
   },
   {
@@ -613,15 +640,6 @@
    "report": false
   },
   {
-   "title": "Φράιμπουργκ - Παναθηναϊκός 2-1: Τα highlights της αναμέτρησης",
-   "url": "https://www.gazzetta.gr/football/europa-conference-league/2594118/fraimpoyrgk-panathinaikos-2-1-ta-highlights-tis",
-   "date": "2026-12-10T21:59:53+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "EuroLeague roundup: Fenerbahce wins Istanbul derby, Zvezda breaks scoring record, Paris makes it nine straight",
    "url": "https://www.eurohoops.net/en/euroleague/2047512/euroleague-roundup-fenerbahce-defeats-anadolu-efes-in-istanbul-derby/",
    "date": "2026-12-10T19:57:27+00:00",
@@ -1041,43 +1059,43 @@
    {
     "player": "VILDOZA, LUCA",
     "status": "out",
-    "note": "Κάταγμα στο χέρι, αναμένεται να μείνει εκτός για μήνες",
-    "note_en": "Broken bone in hand, expected to be sidelined for months",
-    "source": "Basketball Sphere – Fantasy"
+    "note": "Κάταγμα στο χέρι, εκτός για αρκετούς μήνες",
+    "note_en": "Broken bone in hand, out for several months",
+    "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "ABALDE, ALBERTO",
     "status": "out",
     "note": "Εκτός αγώνα",
-    "note_en": "Missing the game",
+    "note_en": "Out of the game",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "NEBO, JOSH",
     "status": "out",
-    "note": "Οριστικά μη διαθέσιμος",
-    "note_en": "Definitely unavailable",
+    "note": "Μη διαθέσιμος λόγω τραυματισμού",
+    "note_en": "Unavailable due to injury",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MAKOUNDOU, YOAN",
     "status": "out",
-    "note": "Οριστικά μη διαθέσιμος",
+    "note": "Σίγουρα μη διαθέσιμος",
     "note_en": "Definitely unavailable",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "BALCEROWSKI, OLEK",
     "status": "questionable",
-    "note": "Τραυματίστηκε στην ισπανική λίγκα, αμφίβολος",
-    "note_en": "Picked up an injury in Liga Endesa, questionable",
+    "note": "Αποκόμισε τραυματισμό, αμφίβολος",
+    "note_en": "Picked up an injury, questionable",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "BEAUCHAMP, MARJON",
     "status": "out",
-    "note": "Τραυματισμός στον αντίχειρα",
-    "note_en": "Thumb injury",
+    "note": "Εκτός λόγω τραυματισμού στον αντίχειρα",
+    "note_en": "Out with a thumb injury",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
@@ -1091,249 +1109,256 @@
     "player": "MADAR, YAM",
     "status": "questionable",
     "note": "Γύρισε τον αστράγαλό του στην προπόνηση",
-    "note_en": "Turned his ankle in practice",
+    "note_en": "Sprained his ankle in practice",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "FARIED, KENNETH",
     "status": "questionable",
-    "note": "Πιθανή επιστροφή αυτή την εβδομάδα",
-    "note_en": "Potentially returning this week",
+    "note": "Πιθανή επιστροφή",
+    "note_en": "Potentially returning",
     "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "MICIC, VASILIJE",
-    "status": "out",
-    "note": "Εκτός αποστολής με απόφαση προπονητή",
-    "note_en": "Left off the squad by coach's decision",
-    "source": "Eurohoops"
    },
    {
     "player": "MILLS, PATTY",
     "status": "out",
-    "note": "Πρόβλημα με τη βίζα στις ΗΠΑ",
-    "note_en": "Visa issue in the US",
+    "note": "Εκτός λόγω ζητήματος με τη βίζα στις ΗΠΑ",
+    "note_en": "Out due to a US visa issue",
     "source": "Novasports"
    },
    {
     "player": "CROWDER, JAE",
     "status": "out",
-    "note": "Τραυματίας",
-    "note_en": "Injured",
+    "note": "Εκτός λόγω τραυματισμού",
+    "note_en": "Out due to injury",
     "source": "Novasports"
    },
    {
-    "player": "WILLIAMS-GOSS, NIGEL",
-    "status": "available",
-    "note": "Επέστρεψε στη δράση μετά από απουσία δύο μηνών",
-    "note_en": "Returned to action after a two-month absence",
-    "source": "Eurohoops (GR)"
+    "player": "MICIC, VASILIJE",
+    "status": "out",
+    "note": "Εκτός αποστολής με απόφαση προπονητή",
+    "note_en": "Left out of the squad by coach decision",
+    "source": "Eurohoops"
+   },
+   {
+    "player": "GUDURIC, MARKO",
+    "status": "doubtful",
+    "note": "Τραυματίστηκε στον αριστερό αστράγαλο",
+    "note_en": "Injured his left ankle",
+    "source": "Novasports"
    }
   ],
   "expert": [
    {
     "player": "BRYANT, ELIJAH",
     "stance": "pick",
-    "note": "Ηγετικός ρόλος και εξαιρετική φόρμα απέναντι στην ASVEL",
-    "note_en": "Leading role and excellent form against ASVEL",
+    "note": "Εξαιρετική επιλογή, αναλαμβάνει ηγετικό ρόλο",
+    "note_en": "Great option, taking over a leadership role",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "HIFI, NADIR",
     "stance": "pick",
-    "note": "Παίζει σε επίπεδο MVP και ηγείται της επίθεσης της Paris Basketball",
-    "note_en": "Playing at MVP level and leading Paris Basketball's offense",
+    "note": "Σε φόρμα MVP σε παιχνίδι υψηλού ρυθμού",
+    "note_en": "MVP form in a fast-paced game",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "EDWARDS, CARSEN",
     "stance": "pick",
-    "note": "Εξαιρετική διαφορική επιλογή σε παιχνίδι υψηλού ρυθμού",
-    "note_en": "Great differential pick in a fast-paced game",
+    "note": "Ενδιαφέρον differential σε ματς υψηλού τέμπο",
+    "note_en": "Interesting differential in a high-tempo game",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MOORE, WENDELL",
     "stance": "pick",
-    "note": "Ευνοϊκό πρόγραμμα και αυξημένος ρόλος λόγω απουσιών",
-    "note_en": "Favorable schedule and increased role due to absences",
+    "note": "Ευνοϊκό πρόγραμμα και αυξημένος ρόλος",
+    "note_en": "Favorable schedule and increased role",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "ALLMAN, KYLE",
     "stance": "pick",
-    "note": "Σπουδαία φόρμα και αυξημένες ευκαιρίες λόγω τραυματισμού Vildoza",
-    "note_en": "Great form and increased opportunities due to Vildoza's injury",
+    "note": "Εξαιρετική φόρμα και απουσία Vildoza",
+    "note_en": "Great form and Vildoza's absence",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "FODZO DADA, MARC-OWEN",
     "stance": "pick",
-    "note": "Οικονομική λύση με σταθερά πάνω από 20 λεπτά συμμετοχής",
-    "note_en": "Budget pick with consistently over 20 minutes of action",
+    "note": "Οικονομική λύση με 20+ λεπτά συμμετοχής",
+    "note_en": "Budget option getting 20+ minutes",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "VEZENKOV, SASHA",
     "stance": "avoid",
-    "note": "Πολύ ακριβός σε δύσκολο ντέρμπι, καλή διαφορική κίνηση η αποφυγή του",
-    "note_en": "Too expensive in a tough derby, great differential move to fade him",
+    "note": "Πολύ ακριβός για το ντέρμπι στο ΟΑΚΑ",
+    "note_en": "Too expensive for the derby at OAKA",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "BACON, DWAYNE",
     "stance": "pick",
-    "note": "Αξιόπιστη και ασφαλής επιλογή στα φόργουορντ",
-    "note_en": "Reliable and safe option at forward",
+    "note": "Αξιόπιστη premium επιλογή στα forwards",
+    "note_en": "Reliable premium option at forward",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "TUBELIS, AZUOLAS",
     "stance": "pick",
-    "note": "Ηγέτης της Zalgiris Kaunas με εγγυημένο μεγάλο ρόλο",
-    "note_en": "Leader of Zalgiris Kaunas with a guaranteed major role",
+    "note": "Αναμένεται να αγωνιστεί και να ηγηθεί",
+    "note_en": "Expected to play and lead",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "LUWAWU-CABARROT, TIMOTHE",
     "stance": "pick",
-    "note": "Αυξημένος χρόνος συμμετοχής λόγω της απουσίας Abalde",
-    "note_en": "Increased playing time due to Abalde's absence",
+    "note": "Βελτιωμένος, κερδίζει λεπτά λόγω απουσίας Abalde",
+    "note_en": "Improving, gaining minutes due to Abalde's absence",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "NKAMHOUA, OLIVIER",
     "stance": "pick",
-    "note": "Εξαιρετική φθηνή επιλογή με πιθανά 30 λεπτά συμμετοχής",
-    "note_en": "Excellent budget option with potential for 30 minutes of action",
+    "note": "Εξαιρετική αξία λόγω απουσιών στους ψηλούς",
+    "note_en": "Excellent value due to frontcourt absences",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "JOKSIMOVIC, STEFAN",
     "stance": "pick",
-    "note": "Εξαιρετικές εμφανίσεις και απόλυτη εμπιστοσύνη από τον προπονητή",
-    "note_en": "Phenomenal performances and full trust from the coach",
+    "note": "Φθηνή επιλογή με 20+ λεπτά και κέρδος credits",
+    "note_en": "Cheap option with 20+ minutes generating credits",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Σε τρομερή φόρμα απέναντι στην αδύναμη άμυνα της FC Bayern Munich",
-    "note_en": "In tremendous form against FC Bayern Munich's weak frontline defense",
+    "note": "Σε τρομερή φόρμα απέναντι στην αδύναμη άμυνα της Bayern",
+    "note_en": "In tremendous form against Bayern's weak defense",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "DIOUF, MOUHAMET",
     "stance": "pick",
-    "note": "Σταθερή παραγωγή σε χαμηλή τιμή κόντρα στη Maccabi Rapyd Tel Aviv",
-    "note_en": "Solid production at a discount price against Maccabi Rapyd Tel Aviv",
+    "note": "Σταθερή παραγωγή σε χαμηλή τιμή",
+    "note_en": "Consistent production at a discount price",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "DOKOSSI, ALLAN",
     "stance": "pick",
-    "note": "Εξαιρετικά νούμερα και αθλητικότητα στο σερί νικών της ομάδας του",
-    "note_en": "Strong numbers and athleticism during his team's winning streak",
+    "note": "Δυνατά νούμερα στο σερί της Paris",
+    "note_en": "Strong numbers during Paris's streak",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "FERNANDO, BRUNO",
     "stance": "pick",
-    "note": "Επέστρεψε από τραυματισμό, δελεαστική τιμή για το τουρκικό ντέρμπι",
-    "note_en": "Returned from injury, enticing price ahead of the Turkish derby",
+    "note": "Επέστρεψε από τραυματισμό, δελεαστική τιμή",
+    "note_en": "Returned from injury, attractive price",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PERRIN, ZACHARIE",
     "stance": "pick",
-    "note": "Εντυπωσιακό PIR στα πρώτα του ματς, εξαιρετική αξία",
-    "note_en": "Impressive PIR in his first games, outstanding value",
+    "note": "Εξαιρετικά παραγωγικός στα πρώτα του παιχνίδια",
+    "note_en": "Highly productive in his initial games",
+    "source": "EuroLeague Fantasy Tips (official)"
+   },
+   {
+    "player": "VEZENKOV, SASHA",
+    "stance": "pick",
+    "note": "Ο κορυφαίος forward στο παιχνίδι",
+    "note_en": "The best forward in the game",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "FRANKS, ROBERT",
     "stance": "pick",
-    "note": "Φθηνή λύση με προοπτική σε ριμπάουντ και τρίποντα απέναντι στην FC Barcelona",
-    "note_en": "Cheap option with upside in rebounds and threes against FC Barcelona",
+    "note": "Ευνοϊκό ματσάρισμα απέναντι στην πληγωμένη Barcelona",
+    "note_en": "Favorable matchup against battered Barcelona",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "NORRIS, MILES",
     "stance": "pick",
-    "note": "Κερδίζει σημαντικά λεπτά λόγω του τραυματισμού Beauchamp",
-    "note_en": "Gains significant minutes due to Beauchamp's injury",
+    "note": "Κερδίζει χρόνο μετά τον τραυματισμό Beauchamp",
+    "note_en": "Gains playing time after Beauchamp's injury",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "OMORUYI, EUGENE",
     "stance": "pick",
-    "note": "Γεμίζει τη στατιστική καλύπτοντας την απουσία Gabriel",
-    "note_en": "Fills the stat sheet covering for Gabriel's absence",
+    "note": "Γεμίζει τη στατιστική καλύπτοντας τον Gabriel",
+    "note_en": "Fills the stat sheet stepping up for Gabriel",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PARRA, JOEL",
     "stance": "pick",
-    "note": "Μεγάλη παραγωγή όταν παίζει αυξημένα λεπτά λόγω απουσιών στους ψηλούς",
-    "note_en": "Huge production when playing big minutes due to frontline absences",
+    "note": "Υψηλή αξία με μεγάλο χρόνο στο rotation",
+    "note_en": "High value with big minutes in the rotation",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PROCIDA, GABRIELE",
     "stance": "pick",
-    "note": "Χαμηλό ρίσκο και υψηλό ταβάνι λόγω της απουσίας Abalde",
-    "note_en": "Low risk and high ceiling due to Abalde being sidelined",
+    "note": "Χαμηλό ρίσκο και αυξημένος ρόλος χωρίς τον Abalde",
+    "note_en": "Low risk and increased role without Abalde",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "BALDWIN, KAMAR",
     "stance": "pick",
-    "note": "Η αξία του εκτοξεύεται αν επιβεβαιωθεί η απουσία του Madar",
-    "note_en": "His value skyrockets if Madar is ruled out",
+    "note": "Ανεβαίνει η αξία του αν λείψει ο Madar",
+    "note_en": "Value skyrockets if Madar is out",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "FOURNIER, EVAN",
     "stance": "pick",
-    "note": "Ο ρόλος του ως δημιουργός με πολλές ασίστ ανεβάζει το fantasy floor του",
-    "note_en": "His playmaking role with high assist numbers elevates his fantasy floor",
+    "note": "Κάνει τα πάντα στο παρκέ με πολλές ασίστ",
+    "note_en": "Doing everything on court with many assists",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SIMMONS, KOBI",
     "stance": "pick",
-    "note": "Συνεχόμενα διψήφια PIR μετά την αλλαγή προπονητή",
-    "note_en": "Consecutive double-digit PIRs following the coaching change",
+    "note": "Ευνοημένος από την άφιξη του Perasovic",
+    "note_en": "Benefiting from Perasovic's arrival",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SHENGELIA, TORNIKE",
     "stance": "pick",
-    "note": "Επέστρεψε σε εμφανίσεις υψηλής αποτελεσματικότητας",
-    "note_en": "Returned to high-efficiency performances",
+    "note": "Επέστρεψε στην αποτελεσματικότητα",
+    "note_en": "Back to his efficient self",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WALKER IV, LONNIE",
     "stance": "avoid",
-    "note": "Χαμηλό fantasy floor και αστάθεια, υπάρχουν πιο ασφαλείς επιλογές",
-    "note_en": "Low fantasy floor and inconsistency, safer options exist",
+    "note": "Χαμηλό πάτωμα και έλλειψη σταθερότητας",
+    "note_en": "Low floor and lack of consistency",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "LESSORT, MATHIAS",
     "stance": "avoid",
-    "note": "Πολύ ακριβός για την πρόσφατη χαμηλή παραγωγή του",
-    "note_en": "Too expensive for his recent low production",
+    "note": "Πολύ ακριβός με καλύτερες εναλλακτικές στους centers",
+    "note_en": "Too expensive with better center alternatives",
     "source": "EuroLeague Fantasy Tips (official)"
    }
   ],
   "round": 16,
-  "summary_el": "• Ο Moses Wright παραμένει η κορυφαία επιλογή στους σέντερ για την Round 16 μετά από συνεχόμενες κυρίαρχες εμφανίσεις με την Armani Olimpia Milan.\n• Στην περιφέρεια, οι Kyle Allman, Nadir Hifi και Evan Fournier προτείνονται ως ιδανικές επιλογές λόγω εξαιρετικής φόρμας και αυξημένων ρόλων.\n• Οι ειδικοί προτείνουν την αποφυγή του Sasha Vezenkov ως διαφορική στρατηγική λόγω υψηλής τιμής στο ντέρμπι με τον Panathinaikos AKTOR Athens, καθώς και των Mathias Lessort και Lonnie Walker IV λόγω αστάθειας.\n• Εξαιρετικές ευκαιρίες χαμηλού κόστους παρουσιάζονται στους Miles Norris, Joel Parra, Olivier Nkamhoua και Gabriele Procida λόγω τραυματισμών βασικών παικτών στις ομάδες τους.\n• Οι νεαροί Zacharie Perrin και Stefan Joksimovic της Kosner Baskonia Vitoria-Gasteiz συνεχίζουν να προσφέρουν τεράστια αξία σε αναλογία κόστους-απόδοσης.\n• Σημαντικές απουσίες καταγράφονται για τους Luca Vildoza, Alberto Abalde, Josh Nebo, Yoan Makoundou, MarJon Beauchamp και Wenyen Gabriel, ενώ οι Olek Balcerowski, Kenneth Faried και Yam Madar είναι αμφίβολοι.",
-  "summary_en": "• Moses Wright remains the premier center target for Round 16 following consecutive dominant performances with Armani Olimpia Milan.\n• In the backcourt, Kyle Allman, Nadir Hifi, and Evan Fournier are highlighted as top options due to exceptional form and expanded playmaking duties.\n• Fantasy analysts advise fading Sasha Vezenkov as a differential strategy due to his premium price in the derby against Panathinaikos AKTOR Athens, alongside Mathias Lessort and Lonnie Walker IV due to inconsistency.\n• High-value budget opportunities emerge with Miles Norris, Joel Parra, Olivier Nkamhoua, and Gabriele Procida benefiting from injuries to key teammates.\n• Kosner Baskonia Vitoria-Gasteiz youngsters Zacharie Perrin and Stefan Joksimovic continue to provide immense value relative to their price tags.\n• Key absences include Luca Vildoza, Alberto Abalde, Josh Nebo, Yoan Makoundou, MarJon Beauchamp, and Wenyen Gabriel, while Olek Balcerowski, Kenneth Faried, and Yam Madar remain questionable.",
+  "summary_el": "• Στις προτάσεις του Fantasy για τη 16η αγωνιστική ξεχωρίζουν οι Moses Wright, Nadir Hifi, Elijah Bryant και Zacharie Perrin ως ιδανικές επιλογές.\n• Η Paris Basketball έφτασε τις εννέα σερί νίκες στην EuroLeague επικρατώντας της Real Madrid με 80-75 χάρη σε 25 πόντους του Nadir Hifi.\n• Ο Crvena Zvezda Meridianbet Belgrade πέτυχε ιστορικό ρεκόρ συλλόγου σκοράροντας 117 πόντους με 18 τρίποντα στο θρίαμβο επί της Valencia Basket (104-117).\n• Η Armani Olimpia Milan πανηγύρισε την πέμπτη σερί νίκη της απέναντι στην FC Bayern Munich (81-66) με κυρίαρχο τον Moses Wright (20 πόντοι, 5 τάπες), αλλά ο Marko Guduric αποχώρησε τραυματίας.\n• Η Hapoel IBI Tel Aviv συνέτριψε με 110-81 την LDLC ASVEL Villeurbanne, αγωνιζόμενη χωρίς τον Vasilije Micic κατόπιν απόφασης προπονητή, ενώ οι φιλοξενούμενοι παρατάχθηκαν χωρίς τους Patty Mills και Jae Crowder.\n• Η Kosner Baskonia Vitoria-Gasteiz επικράτησε εκτός έδρας της Zalgiris Kaunas με 93-107, με κορυφαίο τον Zacharie Perrin που σημείωσε 22 πόντους και 8 ριμπάουντ.\n• Σημαντικά προβλήματα τραυματισμών καταγράφονται στους ψηλούς της FC Barcelona, με τους Josh Nebo και Yoan Makoundou εκτός και τον Olek Balcerowski αμφίβολο, δίνοντας ευκαιρίες στους Joel Parra και Olivier Nkamhoua.",
+  "summary_en": "• EuroLeague Fantasy recommendations for Round 16 highlight Moses Wright, Nadir Hifi, Elijah Bryant, and Zacharie Perrin as top picks.\n• Paris Basketball extended its winning run to nine games by defeating Real Madrid 80-75 behind 25 points from Nadir Hifi.\n• Crvena Zvezda Meridianbet Belgrade set a club scoring record with 117 points and 18 three-pointers in a 104-117 road victory over Valencia Basket.\n• Armani Olimpia Milan secured its fifth straight win by beating FC Bayern Munich 81-66 led by Moses Wright (20 points, 5 blocks), though Marko Guduric left injured.\n• Hapoel IBI Tel Aviv blew out LDLC ASVEL Villeurbanne 110-81 without Vasilije Micic due to coach's decision, while the visitors missed Patty Mills and Jae Crowder.\n• Kosner Baskonia Vitoria-Gasteiz captured a 93-107 road win at Zalgiris Kaunas, led by Zacharie Perrin's 22 points and 8 rebounds.\n• Significant frontcourt injury problems hit FC Barcelona, with Josh Nebo and Yoan Makoundou out and Olek Balcerowski questionable, opening doors for Joel Parra and Olivier Nkamhoua.",
   "_model": "gemini-3.8-flash",
-  "_seconds": 92.7
+  "_seconds": 98.3
  },
- "digest_at": "2026-12-10T23:07:46.002315+00:00",
+ "digest_at": "2026-12-11T05:07:55.679376+00:00",
  "failed": []
 }
