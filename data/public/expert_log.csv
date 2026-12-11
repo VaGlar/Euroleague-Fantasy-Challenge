@@ -529,7 +529,7 @@ round,source,stance,person_id,name,team,model_xpts
 16,Basketball Sphere – Fantasy,pick,014737,"MOORE, WENDELL",VIR,10.46
 16,Basketball Sphere – Fantasy,pick,011924,"ALLMAN, KYLE",PAR,9.19
 16,Basketball Sphere – Fantasy,pick,015161,"FODZO DADA, MARC-OWEN",ASV,4.81
-16,Basketball Sphere – Fantasy,avoid,003469,"VEZENKOV, SASHA",OLY,19.85
+16,Basketball Sphere – Fantasy,avoid,003469,"VEZENKOV, SASHA",OLY,0.0
 16,Basketball Sphere – Fantasy,pick,011286,"BACON, DWAYNE",DUB,17.21
 16,Basketball Sphere – Fantasy,pick,008192,"TUBELIS, AZUOLAS",ZAL,15.98
 16,Basketball Sphere – Fantasy,pick,012080,"LUWAWU-CABARROT, TIMOTHE",MAD,8.92
@@ -548,7 +548,3 @@ round,source,stance,person_id,name,team,model_xpts
 16,EuroLeague Fantasy Tips (official),pick,012597,"BALDWIN, KAMAR",TEL,5.43
 16,EuroLeague Fantasy Tips (official),pick,013380,"FOURNIER, EVAN",OLY,12.49
 16,EuroLeague Fantasy Tips (official),pick,014152,"SIMMONS, KOBI",BAS,8.73
-16,"EuroLeague Fantasy winners and losers, Round 15: Friday",pick,006760,"BONGA, ISAAC",PAN,8.14
-16,"EuroLeague Fantasy winners and losers, Round 15: Friday",pick,001133,"SHENGELIA, TORNIKE",DUB,9.25
-16,"EuroLeague Fantasy winners and losers, Round 15: Friday",avoid,013403,"WALKER IV, LONNIE",BES,12.24
-16,"EuroLeague Fantasy winners and losers, Round 15: Friday",avoid,003842,"LESSORT, MATHIAS",PAN,12.75
