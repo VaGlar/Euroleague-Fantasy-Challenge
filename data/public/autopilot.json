@@ -2403,7 +2403,7 @@
   },
   {
    "round": 17,
-   "trades": 3,
+   "trades": 4,
    "bank": 0.4,
    "squad": [
     {
@@ -2416,6 +2416,17 @@
      "role": "5άδα",
      "captain": true,
      "x_now": 22.0
+    },
+    {
+     "id": 3791,
+     "price": 15.9,
+     "position": "Guard",
+     "person_id": "013369",
+     "name": "JONES, CARLIK",
+     "team": "PAR",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 20.5
     },
     {
      "id": 7346,
@@ -2440,17 +2451,6 @@
      "x_now": 19.8
     },
     {
-     "id": 3850,
-     "price": 13.8,
-     "position": "Guard",
-     "person_id": "007027",
-     "name": "MALEDON, THEO",
-     "team": "MAD",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 17.6
-    },
-    {
      "id": 7201,
      "price": 14.4,
      "position": "Forward",
@@ -2462,15 +2462,15 @@
      "x_now": 16.8
     },
     {
-     "id": 7221,
-     "price": 13.1,
-     "position": "Forward",
-     "person_id": "008192",
-     "name": "TUBELIS, AZUOLAS",
-     "team": "ZAL",
+     "id": 4360,
+     "price": 11.2,
+     "position": "Guard",
+     "person_id": "013380",
+     "name": "FOURNIER, EVAN",
+     "team": "OLY",
      "role": "5άδα",
      "captain": false,
-     "x_now": 15.9
+     "x_now": 14.5
     },
     {
      "id": 3897,
@@ -2517,19 +2517,19 @@
      "x_now": 4.5
     },
     {
-     "id": 3971,
-     "price": 4.2,
-     "position": "Guard",
-     "person_id": "004761",
-     "name": "MARINKOVIC, VANJA",
-     "team": "PAR",
+     "id": 4005,
+     "price": 4.0,
+     "position": "Forward",
+     "person_id": "000229",
+     "name": "JACKSON, EDWIN",
+     "team": "ASV",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 3.5
+     "x_now": 3.1
     }
    ],
-   "x_total": 149.7,
-   "decided_at": "2026-12-11T23:07+00:00"
+   "x_total": 151.0,
+   "decided_at": "2026-12-12T05:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2540,5 +2540,5 @@
   "raw": 1941.7,
   "avg_raw": 1612.8
  },
- "generated": "2026-12-11T23:07:15.837926+00:00"
+ "generated": "2026-12-12T05:08:42.113453+00:00"
 }
