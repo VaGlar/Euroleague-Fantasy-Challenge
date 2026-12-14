@@ -258,6 +258,17 @@ def test_nonce_names_this_exact_proposal(monkeypatch, public):
     assert g.saved == []
 
 
+def test_a_real_score_counts_as_played_even_if_match_played_lags(monkeypatch, public):
+    # the live roster has his points, but match_played hasn't flipped and our results (done) are stale:
+    # he must still count as played with his real points, not the xFPT (else he gets benched wrongly)
+    g = game(monkeypatch, public, GOOD, captain=1, played={5: 25})
+    for p in g.state["players"]:
+        if p["id"] == 5:
+            p["match_played"] = False          # only the score shows he played
+    sq = {p["id"]: p for p in lineup_cmd.load_state()["squad"]}
+    assert sq[5]["played"] and sq[5]["x_now"] == 25.0
+
+
 def test_load_state_reads_the_game_and_the_predictions(monkeypatch, public):
     game(monkeypatch, public, BAD, captain=10, played={1: 33})
     sq = {p["id"]: p for p in lineup_cmd.load_state()["squad"]}

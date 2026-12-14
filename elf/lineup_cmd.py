@@ -91,7 +91,9 @@ def load_state():
 
     squad = []
     for p in players:
-        played = bool(p.get("match_played")) or team_of.get(p["id"]) in done
+        # a real score on the live roster means he played, even if match_played lags or our results
+        # (done) haven't caught up yet — so a played player is valued at his actual points, not xFPT
+        played = bool(p.get("match_played")) or bool(p.get("pts")) or team_of.get(p["id"]) in done
         pos = p["position"]["name"]
         squad.append({
             "id": p["id"], "position": pos if pos in POS else "Head Coach", "price": 0.0,
