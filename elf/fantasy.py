@@ -154,23 +154,26 @@ def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int:
 
 
 def ranked_matchday(my_total: float, my_position: int, tournament_id: int, teams: int,
-                    candidates: list) -> tuple[bool, object]:
+                    candidates: list) -> tuple[bool, object, dict]:
     """Pick the standings board whose rank for the owner's own total matches the position the game
     reports for the owner (my_position). That board is then the one to rank any other total on, so
-    the model's rank matches what the game would show. Returns (ok, matchday): ok False when no
-    candidate board lands near my_position (then the rank can't be trusted)."""
-    best = None
+    the model's rank matches what the game would show. Returns (ok, matchday, probe): ok False when no
+    candidate board lands near my_position (then the rank can't be trusted). probe maps each candidate
+    board to the rank it gave for the owner's own total — a diagnostic to find the right board."""
+    best, probe = None, {}
     for md in candidates:
         try:
             r = rank_of(my_total, tournament_id, md, teams)
-        except Exception:  # noqa: BLE001 - a bad candidate is just skipped
+        except Exception as e:  # noqa: BLE001 - a bad candidate is just skipped
+            probe[str(md)] = f"err:{type(e).__name__}"
             continue
+        probe[str(md)] = r
         err = abs(r - int(my_position))
         if best is None or err < best[1]:
             best = (md, err)
     if best is None:
-        return False, None
-    return best[1] <= max(50, 0.10 * int(my_position)), best[0]
+        return False, None, probe
+    return best[1] <= max(50, 0.10 * int(my_position)), best[0], probe
 
 
 def roster(fantasy_team_id: int, matchday_id: int) -> dict:

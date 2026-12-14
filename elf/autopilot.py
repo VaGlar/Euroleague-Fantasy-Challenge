@@ -204,8 +204,11 @@ def _rank(done: list[dict], overall: dict) -> None:
                           overall.get("cur_matchday_id"), overall.get("cur_round"), None):
                     if c not in cands:
                         cands.append(c)
-                ok, md = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
+                ok, md, probe = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
                 e["rank"] = fantasy.rank_of(total, overall["id"], md, overall["teams"]) if ok else None
+                # diagnostic (numbers only): the owner's own total/position and the rank each board gave,
+                # so the right board can be found without reading the live standings by hand
+                e["rank_probe"] = {"my_total": my_total, "my_pos": int(my_pos), "boards": probe}
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
