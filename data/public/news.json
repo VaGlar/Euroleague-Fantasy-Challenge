@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "title": "EuroLeague Fantasy Podcast LIVE: Episode 13 preps a double round",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-podcast-live-episode-13-preps-a-double-round/",
+   "date": "2026-12-15T12:30:00+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Round 17 Tips: Best Player Picks & Head Coaches",
    "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-17-best-player-picks-head-coaches/",
    "date": "2026-12-14T11:01:05+00:00",
@@ -64,19 +73,622 @@
    "report": false
   },
   {
-   "title": "EuroLeague official injury report for Round 17 with key roster changes",
-   "url": "https://www.eurohoops.net/en/euroleague/2049866/injury-report-round-17-vezenkov-stevens-carr-back-available/",
-   "date": "2026-12-15T03:59:58+00:00",
+   "title": "Injury report, Round 17: Stevens, Carr back available; Micic out; Vezenkov uncertain",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/injury-report-round-17-el2627/",
+   "date": "2026-12-15T14:03:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Τι πρέπει να προσέξει κόντρα στην ασταμάτητη Παρί του Ιφί",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595384/olympiakos-ti-prepei-na-prosexei-kontra-stin-astamatiti-pari-toy-ifi",
+   "date": "2026-12-15T16:00:00+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Euroleague Fantasy: Ποντάρουμε (και πάλι) στον Κέντρικ Ναν και στον κόουτς Μουμπρού",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2050063/euroleague-fantasy-pontaroume-ke-pali-ston-kentrik-nan-ke-ston-koouts-moumprou/",
+   "date": "2026-12-15T13:59:14+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Γκρέι: «Ξέρουμε τι ομάδα είμαστε, δεν σκύβουμε το κεφάλι ύστερα από μία ήττα»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15290668/gkrei-kseroume-ti-omada-eimaste-den-skyvoume-to-kefali-ystera-apo-mia-itta/",
+   "date": "2026-12-15T13:49:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ιφί: Ανάρτηση με οιωνό νίκης για την Παρί κόντρα στον Ολυμπιακό με… χωριάτικη σαλάτα (photo)",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290663/ifi-anartisi-me-oiono-nikis-gia-tin-pari-kontra-ston-olympiako-me-xoriatiki-salata-photo/",
+   "date": "2026-12-15T13:41:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τρινκιέρι για Ευρωλίγκα: “Έχω απόλυτη εμπιστοσύνη στον κ. Μυστακίδη” – Τι είπε για τη Λιετκαμπέλις",
+   "url": "https://www.eurohoops.net/el/eurocup-el/2050082/trinkieri-gia-evroligka-echo-apoliti-empistosini-ston-k-mistakidi-ti-ipe-gia-ti-lietkampelis/",
+   "date": "2026-12-15T13:30:26+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τρινκιέρι για EuroLeague: «Έχω απόλυτη εμπιστοσύνη στον κ. Μυστακίδη, το έχει αναλάβει προσωπικά»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15290651/trinkieri-gia-euroleague-exo-apolyti-empistosyni-ston-k-mystakidi-to-exei-analavei-prosopika/",
+   "date": "2026-12-15T13:28:25+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Superbet x Ολυμπιακός: «Να το πάμε λίγο αλλιώς;»",
+   "url": "https://www.novasports.gr/category/every-day-bet/article/15290637/superbet-x-olympiakos-na-to-pame-ligo-allios-2/",
+   "date": "2026-12-15T13:23:13+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τρινκιέρι για Euroleague: «Έχω απόλυτη εμπιστοσύνη στον κ. Μυστακίδη»",
+   "url": "https://www.gazzetta.gr/basketball/eurocup/2595390/trinkieri-gia-euroleague-eho-apolyti-empistosyni-ston-k-mystakidi",
+   "date": "2026-12-15T15:13:08+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Olympiacos takes cautious approach with Sasha Vezenkov for Paris game",
+   "url": "https://www.eurohoops.net/en/euroleague/2050065/sasha-vezenkov-out-olympiacos-at-paris-euroleague/",
+   "date": "2026-12-15T13:12:34+00:00",
    "source": "Eurohoops",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "WTA Awards: Κορυφαία παίκτρια της χρονιάς για το 2026 η Ριμπάκινα",
-   "url": "https://www.novasports.gr/sport/tenis/event/diethneis-wta-tennis/article/15289917/wta-awards-koryfaia-paiktria-tis-xronias-gia-to-2026-i-rimpakina/",
-   "date": "2026-12-14T22:21:00+00:00",
+   "title": "Άρης: «Ματιές» στον Τριφούνοβιτς της Παρτίζαν!",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290633/aris-maties-ston-trifounovits-tis-partizan/",
+   "date": "2026-12-15T13:11:00+00:00",
    "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Πολύ δύσκολα ο Βεζένκοφ με Παρί",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2050059/olimpiakos-exeretika-amfivoli-i-simmetochi-tou-vezenkof/",
+   "date": "2026-12-15T13:05:34+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ιφί: Το ελληνικό και αινιγματικό μήνυμα πριν την αναμέτρηση του Ολυμπιακού με την Παρί",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595386/ifi-elliniko-kai-ainigmatiko-minyma-prin-tin-anametrisi-toy",
+   "date": "2026-12-15T15:03:16+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Στίβος: Άνοιξε η σεζόν του κλειστού στίβου στην Παιανία με την πρώτη ημερίδα για παιδιά Κ14",
+   "url": "https://www.novasports.gr/roi-enimerosis/article/15290567/stivos-anoikse-i-sezon-tou-kleistou-stivou-stin-paiania-me-tin-proti-imerida-gia-paidia-k14/",
+   "date": "2026-12-15T13:00:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Ο Χάρης Δούκας βρέθηκε στα έργα του Βοτανικού και μίλησε για τις εξελίξεις του έργου",
+   "url": "https://www.gazzetta.gr/football/2595381/panathinaikos-o-haris-doykas-brethike-sta-erga-toy-botanikoy-kai-milise-gia-tis",
+   "date": "2026-12-15T14:47:27+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Η επετειακή συλλογή για τα 30 χρόνια από το Παρίσι (photos)",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290587/panathinaikos-i-epeteiaki-syllogi-gia-ta-30-xronia-apo-to-parisi-photos/",
+   "date": "2026-12-15T12:47:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Χωρίς Βεζένκοφ με Παρί",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290611/olympiakos-xoris-vezenkof-me-pari/",
+   "date": "2026-12-15T12:46:03+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Χάαλαντ: Η Μπαρτσελόνα ετοιμάζεται για το μεγάλο «μπαμ»",
+   "url": "https://www.gazzetta.gr/football/premier-league/2595380/haalant-i-mpartselona-etoimazetai-gia-na-kanei-mpam",
+   "date": "2026-12-15T14:45:45+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Άρης: Οι Σέρβοι τον έβαλαν στο «κόλπο» για Τριφούνοβιτς",
+   "url": "https://www.gazzetta.gr/football/superleague/2595379/aris-oi-serboi-ton-ebalan-sto-kolpo-gia-trifoynobits",
+   "date": "2026-12-15T14:45:39+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Αμφίβολος Βεζένκοβ κόντρα στην Παρί",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595378/olympiakos-amfibolos-bezenkob-kontra-stin-pari",
+   "date": "2026-12-15T14:38:51+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τρεις εμπλεκόμενοι στη δολοφονία Λυγγερίδη συνελήφθησαν για ληστεία με οπαδικό κίνητρο",
+   "url": "https://www.novasports.gr/category/epikairotita/article/15290600/treis-emplekomenoi-sti-dolofonia-lyggeridi-synelifthisan-gia-listeia-me-opadiko-kinitro/",
+   "date": "2026-12-15T12:34:13+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Barcelona bolsters frontcourt with big man Dain Dainja",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/barcelona-bolsters-frontcourt-with-big-man-dain-dainja/",
+   "date": "2026-12-15T12:27:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Pregame quotes, Round 17: 'Real Madrid is a title contender this year'",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/pregame-quotes-round-17-el2627/",
+   "date": "2026-12-15T12:15:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Super League: Κλήση σε απολογία για ΑΕΚ, Ολυμπιακό και ΠΑΟΚ",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290576/super-league-klisi-se-apologia-gia-aek-olympiako-kai-paok/",
+   "date": "2026-12-15T12:14:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ντέινια: Μπαρτσελόνα - Επίσημα παίκτης των «Μπλαουγκράνα»",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595376/nteinia-mpartselona-episima-paiktis-ton-mplaoygkrana",
+   "date": "2026-12-15T14:08:18+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παριζιάνικη βραδιά με καυτό Eβάν και Super Ενισχυμένες Αποδόσεις* έως 4.00!",
+   "url": "https://www.novasports.gr/category/every-day-bet/article/15290570/parizianiki-vradia-me-kayto-evan-kai-super-enisxymenes-apodoseis-eos-4-00/",
+   "date": "2026-12-15T12:06:53+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Barcelona officially welcomes Dain Dainja to the EuroLeague",
+   "url": "https://www.eurohoops.net/en/euroleague/2050034/dain-dainja-to-barcelona-euroleague-2/",
+   "date": "2026-12-15T11:54:30+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ντόμπριτς: «Όλοι ξέρουμε τι ομάδα είναι ο Παναθηναϊκός – Καθοριστικό ρόλο θα παίξουν η συγκέντρωση και η ενέργεια μας»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290561/ntomprits-oloi-kseroume-ti-omada-einai-o-panathinaikos-kathoristiko-rolo-tha-paiksoun-i-sygkentrosi-kai-i-energeia-mas/",
+   "date": "2026-12-15T11:53:53+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ναβάρο: «Εκτός οι Μπάτλερ και Οτζελέγε – Διεκδικητής της EuroLeague ο Παναθηναϊκός»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290549/navaro-ektos-oi-mpatler-kai-otzelege-diekdikitis-tis-euroleague-o-panathinaikos/",
+   "date": "2026-12-15T11:42:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "F1: Αποκαλύψεις για το παρασκήνιο της αποχώρησης Βασέρ από τη Ferrari",
+   "url": "https://www.gazzetta.gr/gmotion/2595367/f1-apokalypseis-gia-paraskinio-tis-apohorisis-baser-apo-ti-ferrari",
+   "date": "2026-12-15T13:39:46+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παρί – Ολυμπιακός: Στάση για το Παριζιάνικο τρένο",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2050084/pari-olimpiakos-stasi-gia-to-parizianiko-treno/",
+   "date": "2026-12-15T11:27:17+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Who is Yohan Bassoumba, ASVEL's 16-year-old on the rise?",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/yohan-bassoumba-asvel-teenager-rising-star/",
+   "date": "2026-12-15T11:15:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ερυθρός Αστέρας: «Παίκτης του συλλόγου ο Κρις Τζόουνς – Σε διαπραγματεύσεις με Χάποελ για Μπάτλερ»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290529/erythros-asteras-paiktis-tou-syllogou-o-kris-tzoouns-se-diapragmateyseis-me-xapoel-gia-mpatler/",
+   "date": "2026-12-15T11:08:45+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Αιώνιο Podcast: Κόκκινο Plan-B μετά το “μπλόκο” για Κρις Τζόουνς και πώς άλλαξε ο Φρανσίσκο",
+   "url": "https://www.eurohoops.net/el/trademarks-el/2049993/eonio-podcast-live-ti-ginete-me-kris-tzoouns-ke-pos-allaxe-o-fransisko/",
+   "date": "2026-12-15T11:08:18+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ερυθρός Αστέρας: Χωρίς Οτζελέγεϊ & Μπάτλερ στο ΟΑΚΑ – Οι δηλώσεις του Ναβάρο",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049985/erithros-asteras-choris-otzelegei-batler-sto-oaka-i-dilosis-tou-navaro/",
+   "date": "2026-12-15T11:05:12+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ναβάρο: «Δύσκολο να φανταστεί κανείς μεγαλύτερη πρόκληση» - Τι είπε για Μπάτλερ",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595366/nabaro-dyskolo-na-fantastei-kaneis-megalyteri-proklisi-ti-eipe-gia",
+   "date": "2026-12-15T13:03:39+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Δύο ανανεώσεις με φόντο το μέλλον!",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290515/panathinaikos-dyo-ananeoseis-me-fonto-to-mellon/",
+   "date": "2026-12-15T10:59:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ερυθρός Αστέρας: Χωρίς Οτζελέγιε κόντρα στον Παναθηναϊκό",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595362/erythros-asteras-horis-otzelegie-kontra-ston-panathinaiko",
+   "date": "2026-12-15T12:47:33+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ερ. Αστέρας: “Δεν υπάρχει πλάνο αποχώρησης του Κρις Τζόουνς” – Τι γίνεται με Μπάτλερ & Χάποελ",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049979/er-asteras-den-iparchi-plano-apochorisis-tou-kris-tzoouns-ti-ginete-me-batler-chapoel/",
+   "date": "2026-12-15T10:46:14+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Crvena Zvezda confirms Jared Butler talks, dismisses Chris Jones exit",
+   "url": "https://www.eurohoops.net/en/euroleague/2049980/jared-butler-chris-jones-official-update-crvena-zvezda-hapoel-euroleague/",
+   "date": "2026-12-15T10:39:25+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός - Μπράιτον: Σέρβικη σφυρίχτρα για τη μάχη του «τριφυλλιού»",
+   "url": "https://www.gazzetta.gr/football/europa-conference-league/2595360/o-milanobits-diaititis-stin-anametrisi-toy-panathinaikoy",
+   "date": "2026-12-15T12:37:50+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Αθηναϊκός: Τέλος στη συνεργασία με τον Ηλία Ζούρο",
+   "url": "https://www.eurohoops.net/el/ellada/2049975/athinaikos-telos-sti-sinergasia-me-ton-ilia-zouro/",
+   "date": "2026-12-15T10:35:55+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Nova TV: Super League με εξ’ αναβολής Ατρόμητος – ΑΕΚ & Άρης – ΑΕΚ, Asteras AKTOR – ΠΑΟΚ, Άρσεναλ – Μάντεστερ Γ. στα Novasport!",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15290496/nova-tv-super-league-me-eks-anavolis-atromitos-aek-amp-aris-aek-asteras-aktor-paok-arsenal-mantester-g-sta-novasport/",
+   "date": "2026-12-15T10:30:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Γιαμπουσέλε για το ντέρμπι με τον Ολυμπιακό: «Ήταν εκπληκτικό»",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595358/giampoysele-gia-ntermpi-me-ton-olympiako-itan-ekpliktiko",
+   "date": "2026-12-15T12:27:44+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Επέκτειναν τα συμβόλαιά τους οι Νεμπής και Λάβδας",
+   "url": "https://www.gazzetta.gr/football/superleague/2595355/panathinaikos-epekteinan-ta-symbolaia-toys-oi-nempis-kai-labdas",
+   "date": "2026-12-15T12:14:55+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Μπαπέ: Νέα διάκριση από την ισπανική «AS» για τον Γάλλο σταρ",
+   "url": "https://www.gazzetta.gr/football/la-liga/2595353/mpape-nea-diakrisi-apo-tin-ispaniki-gia-ton-gallo-star",
+   "date": "2026-12-15T12:10:03+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Juwan Morgan gives Buducnost more ways to play",
+   "url": "https://www.eurohoops.net/en/trademarks/2049905/juwan-morgan-gives-buducnost-more-ways-to-play/",
+   "date": "2026-12-15T10:00:54+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Σφυρίχτρα από Σερβία στο Παναθηναϊκός – Μπράιτον",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-conference-league/article/15290474/sfyrixtra-apo-servia-sto-panathinaikos-mpraiton/",
+   "date": "2026-12-15T09:59:27+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Euroleague: Το ιατρικό δελτίο της Τρίτης",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595350/euroleague-iatriko-deltio-tis-tritis",
+   "date": "2026-12-15T11:55:42+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: «Σενάριο» για Βάργκας που απασχόλησε έντονα τον Ολυμπιακό!",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290463/panathinaikos-senario-gia-vargkas-pou-apasxolise-entona-ton-olympiako/",
+   "date": "2026-12-15T09:47:01+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Banking again on Kendrick Nunn, Alex Mumbru in EuroLeague Fantasy",
+   "url": "https://www.eurohoops.net/en/trademarks/2049960/sasha-vezenkov-chima-moneke-gabriele-procida-euroleague-fantasy-tips/",
+   "date": "2026-12-15T09:41:00+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Δοκιμασία υψηλού επιπέδου στο Παρίσι!",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595275/dokimasia-ypsiloy-epipedoy-sto-parisi",
+   "date": "2026-12-15T11:30:00+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Super post Game για τη super μάχη του Ολυμπιακού στο Παρίσι | Gazz Floor by Novibet",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2595330/super-post-game-gia-ti-super-mahi-toy-olympiakoy-sto-parisi-gazz",
+   "date": "2026-12-15T11:15:00+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "«Αβέβαιο το μέλλον του ΠΑΟΚ στη EuroLeague, διεκδικεί wild card ο Άρης»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290428/avevaio-to-mellon-tou-paok-sti-euroleague-diekdikei-wild-card-o-aris/",
+   "date": "2026-12-15T09:08:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Barkas Breakdown: Dubai and the challenge of stepping up",
+   "url": "https://www.eurohoops.net/en/voices/2049903/barkas-breakdown-dubai-and-the-challenge-of-stepping-up/",
+   "date": "2026-12-15T09:00:26+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Barkas Breakdown: Dubai and the challenge of stepping up",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/barkas-breakdown-dubai-valencia-road-test/",
+   "date": "2026-12-15T09:00:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός – Ερυθρός Αστέρας: Οι «σφυρίχτρες» της αναμέτρησης",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290422/panathinaikos-erythros-asteras-oi-sfyrixtres-tis-anametrisis/",
+   "date": "2026-12-15T08:57:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Με Παρί – Ολυμπιακός, Ντερτόνα – Άρης και Σαλόν Βίλπας – ΑΕΚ οι μεταδόσεις της ημέρας",
+   "url": "https://www.novasports.gr/sport/mpasket/event/basketball-champions-league/article/15289788/me-pari-olympiakos-ntertona-aris-kai-salon-vilpas-aek-oi-metadoseis-tis-imeras/",
+   "date": "2026-12-15T08:47:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Τα αποκαλυπτήρια της επετειακής εμφάνισης – «Η ιστορία κρύβεται στις λεπτομέρειες» (photos)",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290416/panathinaikos-ta-apokalyptiria-tis-epeteiakis-emfanisis-i-istoria-kryvetai-stis-leptomereies-photos/",
+   "date": "2026-12-15T08:38:16+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Εξελίξεις προανήγγειλε ο Δούκας για Βοτανικό (video)",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290411/panathinaikos-ekselikseis-proaniggeile-o-doukas-gia-votaniko-video/",
+   "date": "2026-12-15T08:30:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Αποκαλύφθηκε η επετειακή φανέλα (pics)",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049926/panathinaikos-apokalifthike-i-epetiaki-fanela-pics/",
+   "date": "2026-12-15T08:25:25+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Αυλαία στο Conference League και διπλή αγωνιστική στη Euroleague με αμέτρητες αγορές από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+   "url": "https://www.novasports.gr/category/every-day-bet/article/15289509/aylaia-sto-conference-league-kai-dipli-agonistiki-sti-euroleague-me-ametrites-agores-apo-to-pame-stoixima/",
+   "date": "2026-12-15T08:00:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ρογκαβόπουλος: «Ίσως είναι… κανόνας να μη βρίσκομαι στην Εθνική – Ενοχλεί η ηλικία μου ή η προσωπικότητα μου»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290392/rogkavopoulos-isos-einai-kanonas-na-mi-vriskomai-stin-ethniki-enoxlei-i-ilikia-mou-i-i-prosopikotita-mou/",
+   "date": "2026-12-15T07:49:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Στη Γαλλία κόντρα στην Παρί των εννιά σερί νικών",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049902/olimpiakos-sti-gallia-kontra-stin-pari-ton-ennia-seri-nikon/",
+   "date": "2026-12-15T07:25:25+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ευρωλίγκα: Το νέο φορμάτ με περιφέρειες α λα NBA & η βασική διαφορά",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049833/evroligka-analitika-to-neo-format-ke-i-vasiki-diafora-me-to-nba/",
+   "date": "2026-12-15T07:11:59+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Χωρίς ταξί σήμερα η Αττική",
+   "url": "https://www.novasports.gr/category/epikairotita/article/15290368/xoris-taksi-simera-i-attiki/",
+   "date": "2026-12-15T07:06:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παρί – Ολυμπιακός: Δύσκολη αποστολή στο Παρίσι",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290364/pari-olympiakos-dyskoli-apostoli-sto-parisi/",
+   "date": "2026-12-15T06:56:56+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ρογκαβόπουλος για Εθνική: “Ίσως ενοχλεί η προσωπικότητά μου” – Τι είπε για Σπανούλη, Ζοτς & Αταμάν",
+   "url": "https://www.eurohoops.net/el/ellada/2049899/rogkavopoulos-gia-ethniki-isos-enochli-i-prosopikotita-mou-ti-ipe-gia-spanouli-zots-ataman/",
+   "date": "2026-12-15T06:50:43+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "EuroLeague official injury report for Round 17 with key roster changes",
+   "url": "https://www.eurohoops.net/en/euroleague/2049866/injury-report-round-17-vezenkov-stevens-carr-back-available/",
+   "date": "2026-12-15T03:59:58+00:00",
+   "source": "Eurohoops",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -91,217 +703,10 @@
    "report": false
   },
   {
-   "title": "Injury report, Round 17: Vezenkov, Stevens, Carr back available",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/injury-report-round-17-el2627/",
-   "date": "2026-12-14T21:41:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Τόνι Φρουκ: Ο τραυματισμός στη Φιορεντίνα και η απογείωση στη Ριέκα",
-   "url": "https://www.gazzetta.gr/football/superleague/2595180/toni-froyk-o-traymatismos-sti-fiorentina-kai-i-apogeiosi-sti-rieka",
-   "date": "2026-12-14T23:35:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Euroleague: Τα δεδομένα με τα τηλεοπτικά και οι δυο προτάσεις πολλών εκατομμυρίων",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595233/euroleague-ta-dedomena-me-ta-tileoptika-kai-oi-dyo-protaseis-pollon",
-   "date": "2026-12-14T23:31:23+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: «Ξανά για Μέλε!»",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/2-bundesliga/article/15289948/olympiakos-ksana-gia-mele/",
-   "date": "2026-12-14T21:28:12+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Χάποελ Τελ Αβίβ: Η απάντηση του Οφέρ Γιανάι στις μεταγραφικές φήμες",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289900/xapoel-tel-aviv-i-apantisi-tou-ofer-gianai-stis-metagrafikes-fimes/",
-   "date": "2026-12-14T21:25:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Dominique Wilkins returns to Athens for Panathinaikos’ 1996 title celebration",
    "url": "https://www.eurohoops.net/en/euroleague/2049795/dominique-wilkins-returns-to-athens-for-panathinaikos-1996-title-celebration/",
    "date": "2026-12-14T21:13:32+00:00",
    "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "«Βασιλιάς του κιτς» ο Κάρολος: Ο Guardian αποδομεί τις υδατογραφίες του – Ανάμεσά τους και μία από το Άγιο Όρος",
-   "url": "https://www.gazzetta.gr/plus/2595226/basilias-toy-kits-o-karolos-o-guardian-apodomei-tis-ydatografies-toy-anamesa-toys-kai",
-   "date": "2026-12-14T23:01:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Ο Ντομινίκ Ουίλκινς επέστρεψε στην Αθήνα (pics & video)",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049782/panathinaikos-o-ntominik-ouilkins-epestrepse-stin-ellada-photos/",
-   "date": "2026-12-14T20:56:42+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Golden Boy 2026: O Κουμπαρσί στην κορυφή!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/diethneis-pagkosmio-podosfairo/article/15289868/golden-boy-2026-o-koumparsi-stin-koryfi/",
-   "date": "2026-12-14T20:32:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Στην Αθήνα ο Ντομινίκ Γουίλκινς",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595225/panathinaikos-stin-athina-o-ntominik-goyilkins",
-   "date": "2026-12-14T22:28:21+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Στην Αθήνα ο Ντομινίκ Ουίλκινς (video)",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289857/panathinaikos-stin-athina-o-ntominik-ouilkins-video/",
-   "date": "2026-12-14T20:27:10+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός - Μπράιτον: Ο Νίστρουπ έχει παρελθόν με αγγλικούς συλλόγους",
-   "url": "https://www.gazzetta.gr/football/europa-conference-league/2595152/panathinaikos-mpraiton-o-nistroyp-ehei-parelthon-me",
-   "date": "2026-12-14T22:14:46+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Οι αντιδράσεις για τη νίκη στην Τούμπα",
-   "url": "https://www.gazzetta.gr/football/superleague/2595222/panathinaikos-oi-antidraseis-gia-ti-niki-stin-toympa",
-   "date": "2026-12-14T22:12:45+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ερυθρός Αστέρας-Χάποελ: Ψήνεται ανταλλαγή Μπάτλερ-Τζέρμαν!",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595219/erythros-asteras-hapoel-psinetai-antallagi-mpatler-tzerman",
-   "date": "2026-12-14T22:05:48+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "ΠΑΟΚ: Έκανε πρόταση σε 31χρονο γκολκίπερ – Η απάντησή του!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289818/paok-ekane-protasi-se-31xrono-gkolkiper-i-apantisi-tou/",
-   "date": "2026-12-14T19:52:56+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Τα 40 «εκτελεσμένα» τρίποντα στο ντέρμπι με τον Ολυμπιακό είχαν εξήγηση",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595202/panathinaikos-ta-40-ektelesmena-triponta-toy-panathinaikoy-sto",
-   "date": "2026-12-14T21:30:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Νίκος Αθανασίου: Στο πρώτο ψαχνόμασταν, στο δεύτερο ξυπνήσαμε»",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289735/nikos-athanasiou-sto-proto-psaxnomastan-sto-deytero-ksypnisame/",
-   "date": "2026-12-14T19:16:12+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ευρωλίγκα: Εγκρίθηκε το νέο φορμάτ με 24 ομάδες σε 2 περιφέρειες, σύντομα η τελική απόφαση για τα franchises",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049752/evroligka-egkrithike-to-neo-format-me-24-omades-se-2-periferies-sintoma-i-teliki-apofasi-gia-ta-franchises/",
-   "date": "2026-12-14T19:11:51+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Με Αγγελόπουλους στο Παρίσι ο Ολυμπιακός",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289704/me-aggelopoulous-sto-parisi-o-olympiakos/",
-   "date": "2026-12-14T19:07:52+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Η γροθιά του Νίστρουπ και οι πανηγυρισμοί! (video)",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289740/panathinaikos-i-grothia-tou-nistroup-kai-oi-panigyrismoi-video/",
-   "date": "2026-12-14T19:06:25+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "EuroLeague: Εγκρίθηκε το νέο φορμάτ με 24 ομάδες για το 2027-28 – Όλες οι αλλαγές",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289717/euroleague-egkrithike-to-neo-format-me-24-omades-gia-to-2027-28-oles-oi-allages/",
-   "date": "2026-12-14T19:03:54+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ευρωλίγκα: Επιστροφή στο Ισραήλ για ματς μετά τις 15/1/2027",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049748/evroligka-epistrofi-sto-israil-gia-mats-meta-tis-15-1-2027/",
-   "date": "2026-12-14T19:02:43+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Euroleague: Εγκρίθηκε η αύξηση των 24 ομάδων, ποιο το νέο format",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595198/euroleague-egkrithike-i-ayxisi-ton-24-omadon-poio-neo-format",
-   "date": "2026-12-14T20:52:54+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: «Αθόρυβα» πρώτος σε ασίστ μπακ ο Πέντερσεν",
-   "url": "https://www.gazzetta.gr/football/superleague/2595176/olympiakos-athoryba-protos-stoys-akraioys-mpak-se-asist-o-pentersen",
-   "date": "2026-12-14T20:52:28+02:00",
-   "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -316,118 +721,10 @@
    "report": false
   },
   {
-   "title": "Γιανάι για Μπάτλερ και πιθανή συμφωνία με Χάποελ: “Τον λατρεύω”",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049731/gianai-gia-batler-ke-pithani-simfonia-me-chapoel-ton-latrevo/",
-   "date": "2026-12-14T18:44:38+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ηρακλής: Επιστροφή στις προπονήσεις με φόντο τον Παναθηναϊκό",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289663/iraklis-epistrofi-stis-proponiseis-me-fonto-ton-panathinaiko/",
-   "date": "2026-12-14T18:39:09+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Χάποελ Τελ Αβίβ: Η απάντηση του Γιανάι στις μεταγραφικές φήμες",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595193/hapoel-tel-abib-i-apantisi-toy-gianai-stis-metagrafikes-fimes",
-   "date": "2026-12-14T20:37:56+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Επιστρέφουν στο Ισραήλ οι αγώνες της EuroLeague και του EuroCup",
-   "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15289655/epistrefoun-sto-israil-oi-agones-tis-euroleague-kai-tou-eurocup/",
-   "date": "2026-12-14T18:37:43+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Κωστούλας: Το μήνυμα μετά την κατάκτηση του Golden Boy Web Award – «Τεράστια τιμή»",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15289664/kostoulas-to-minyma-meta-tin-kataktisi-tou-golden-boy-web-award-terastia-timi/",
-   "date": "2026-12-14T18:37:17+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "ECA Board approves 2027-28 competition format, nears final call on franchises and expansion",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/eca-board-approves-2027-28-competition-format-nears-final-call-on-franchises-and-expansion/",
    "date": "2026-12-14T18:35:00+00:00",
    "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Χάνει ματς λόγω καρτών ο Καμαρά",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289649/panathinaikos-xanei-mats-logo-karton-o-kamara/",
-   "date": "2026-12-14T18:32:45+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Το ματς που δήλωσε ο Νίστρουπ να εκτίσει ο Καμαρά",
-   "url": "https://www.gazzetta.gr/football/superleague/2595190/panathinaikos-mats-poy-dilose-o-nistroyp-na-ektisei-o-kamara",
-   "date": "2026-12-14T20:29:28+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Πρόεδρος Κόμο: «Θέλουμε να μοιάσουμε στην Μπαρτσελόνα στη φιλοσοφία»",
-   "url": "https://www.gazzetta.gr/football/serie/2595189/proedros-komo-theloyme-na-moiasoyme-stin-mpartselona-sti-filosofia",
-   "date": "2026-12-14T20:27:33+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παρί Σεν Ζερμέν: «Τζίρος» 802,1 εκατ. ευρώ!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/ligue-1/article/15289638/pari-sen-zermen-tziros-802-1-ekat-eyro/",
-   "date": "2026-12-14T18:19:15+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μίτσιτς: Γιατί δεν παίζει με τη Φενέρμπαχτσε και πιθανότατα ούτε με τη Ζάλγκιρις",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2595188/mitsits-giati-den-paizei-me-ti-fenermpahtse-kai-pithanotata-oyte-me",
-   "date": "2026-12-14T20:19:13+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "ΠΑΟΚ και Παρτιζάν ενώνουν τις δυνάμεις τους για το Μπάριτς",
-   "url": "https://www.gazzetta.gr/football/superleague/2595187/paok-kai-partizan-enonoyn-tis-dynameis-toys-gia-mparits",
-   "date": "2026-12-14T20:18:54+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Στη δεκάδα των σκόρερ όλων των εποχών στους Πειραιώτες ο Φορτούνης",
-   "url": "https://www.gazzetta.gr/football/superleague/2595186/olympiakos-sti-dekada-ton-skorer-olon-ton-epohon-stoys-peiraiotes-o",
-   "date": "2026-12-14T20:17:13+02:00",
-   "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -451,163 +748,10 @@
    "report": false
   },
   {
-   "title": "Τέλος στην κίνηση με ιπτάμενα ταξί; Το Ντουμπάι δοκίμασε αεροσκάφος που καλύπτει 32 χιλιόμετρα σε 10 λεπτά (vid)",
-   "url": "https://www.gazzetta.gr/plus/2595184/telos-stin-kinisi-me-iptamena-taxi-ntoympai-dokimase-aeroskafos-poy-kalyptei-32",
-   "date": "2026-12-14T19:56:14+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "ΑΕΚ: Πριμ από Ηλιόπουλο μετά τη νίκη επί του Ολυμπιακού",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289609/aek-prim-apo-iliopoulo-meta-ti-niki-epi-tou-olympiakou/",
-   "date": "2026-12-14T17:46:53+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μάντσεστερ Σίτι: Ο Χάαλαντ εξετάζει την αποχώρηση – Σενάρια για Ρεάλ και Μπαρτσελόνα",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15289581/mantsester-siti-o-xaalant-eksetazei-tin-apoxorisi-senaria-gia-real-kai-mpartselona/",
-   "date": "2026-12-14T17:24:24+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπάγερν: Ανακοίνωσε “sold out” για τα ματς με Παναθηναϊκό και Ολυμπιακό",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049705/bagern-anakinose-sold-out-gia-ta-mats-me-panathinaiko-ke-olimpiako/",
-   "date": "2026-12-14T17:23:21+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "EuroLeague: Ενός λεπτού σιγή στα παιχνίδια της Παρτιζάν και του Ερυθρού Αστέρα",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289564/euroleague-enos-leptou-sigi-sta-paixnidia-tis-partizan-kai-tou-erythrou-astera/",
-   "date": "2026-12-14T17:12:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "European Golden Boy Awards 2026: Δείτε live την τελετή απονομής με τη βράβευση του Κωστούλα!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/diethneis-pagkosmio-podosfairo/article/15289558/european-golden-boy-awards-2026-deite-live-tin-teleti-aponomis-me-ti-vraveysi-tou-kostoula/",
-   "date": "2026-12-14T17:01:45+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Sold out το Μπάγερν – Ολυμπιακός",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289555/sold-out-to-mpagern-olympiakos/",
-   "date": "2026-12-14T16:59:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Με επετειακή εμφάνιση του 1996 κόντρα στον Ερυθρό Αστέρα",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049691/panathinaikos-me-epetiaki-emfanisi-tou-1996-kontra-ston-erithro-astera/",
-   "date": "2026-12-14T16:52:12+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Πήρε το ντέρμπι και την πρόκριση επί του Ολυμπιακού η ΑΕΚ!",
-   "url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15289548/pire-to-ntermpi-kai-tin-prokrisi-epi-tou-olympiakou-i-aek/",
-   "date": "2026-12-14T16:48:08+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπέριλ: Το «unfinished business» και η ατάκα για τη φανέλα δίπλα σε Σπανούλη και Πρίντεζη!",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289536/mperil-to-unfinished-business-kai-i-ataka-gia-ti-fanela-dipla-se-spanouli-kai-printezi/",
-   "date": "2026-12-14T16:36:52+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "«Μεγάλη πρόταση της Χάποελ Τελ Αβίβ για τον Μπάτλερ – Προ των πυλών η συμφωνία με τον Ερυθρό Αστέρα»",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289532/megali-protasi-tis-xapoel-tel-aviv-gia-ton-mpatler-pro-ton-pylon-i-symfonia-me-ton-erythro-astera/",
-   "date": "2026-12-14T16:35:05+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παρτίζαν: Δύο επιστροφές ενόψει Εφές και Ολυμπιακού",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289490/partizan-dyo-epistrofes-enopsei-efes-kai-olympiakou/",
-   "date": "2026-12-14T16:30:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "«Σε διαπραγματεύσεις με τη Χάποελ Τελ Αβίβ ο Μπάτλερ – Το buyout που ζητά ο Ερυθρός Αστέρας»",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289513/se-diapragmateyseis-me-ti-xapoel-tel-aviv-o-mpatler-to-buyout-pou-zita-o-erythros-asteras/",
-   "date": "2026-12-14T16:18:22+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μίλερ-ΜακΙντάιρ: Σε δημοπρασία η φανέλα του από τον Ερυθρό Αστέρα για την τραγωδία στη Σερβία",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049669/miler-makintair-se-dimoprasia-i-fanela-tou-gia-tin-tragodia-sti-servia/",
-   "date": "2026-12-14T15:43:17+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "The making of a EuroLeague force: Aliou Diarra’s rise from the BAL",
    "url": "https://www.eurohoops.net/en/trademarks/2049660/the-making-of-a-euroleague-force-aliou-diarras-rise-from-the-bal/",
    "date": "2026-12-14T15:25:19+00:00",
    "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπαρτσελόνα: Ντέιντζα ο αντι-Νίμπο",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049615/bartselona-nteintza-o-anti-nimpo/",
-   "date": "2026-12-14T14:30:43+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Εντζάι για Παρί: “Και τον Χίφι να σταματήσεις δεν έχεις ιδέα ποιος από τους άλλους θα βγει μπροστά”",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049588/entzai-gia-pari-ke-ton-chifi-na-stamatisis-den-echis-idea-pios-apo-tous-allous-tha-vgi-brosta/",
-   "date": "2026-12-14T14:21:40+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπαρτζώκας για Παρί: “Πολύ ισχυρός διεκδικητής για το Final Four”",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049578/bartzokas-gia-pari-poli-ischiros-diekdikitis-tou-final-four/",
-   "date": "2026-12-14T14:01:47+00:00",
-   "source": "Eurohoops (GR)",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -649,73 +793,10 @@
    "report": false
   },
   {
-   "title": "Ολυμπιακός: Με Βεζένκοφ στο Παρίσι, ξανά εκτός ο Ντόρσεϊ",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049540/olimpiakos-me-vezenkof-sto-parisi-xana-ektos-o-ntorsei/",
-   "date": "2026-12-14T12:59:10+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Pregame quotes, Round 17: 'Real Madrid is a title contender this year'",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/pregame-quotes-round-17-el2627/",
-   "date": "2026-12-14T12:40:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός – Ολυμπιακός: Το ντέρμπι “αιωνίων”… αλλιώς (video)",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049527/panathinaikos-olimpiakos-to-ntermpi-eonion-allios-video/",
-   "date": "2026-12-14T12:20:25+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Φασούλας: “Η διοίκηση της ΕΟΚ έδειξε το εκδικητικό της πρόσωπο”",
-   "url": "https://www.eurohoops.net/el/ellada/2049510/fasoulas-i-diikisi-tis-eok-edixe-to-ekdikitiko-tis-prosopo/",
-   "date": "2026-12-14T12:02:39+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μάνος Παπαδόπουλος για εκλογές ΕΟΚ: “Να αφήσω έργο, όχι εξυπηρετήσεις, βολέματα & δημόσιες σχέσεις”",
-   "url": "https://www.eurohoops.net/el/ellada/2049492/manos-papadopoulos-gia-ekloges-eok-na-afiso-ergo-ochi-exipiretisis-volemata-dimosies-schesis/",
-   "date": "2026-12-14T11:31:20+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Olympiacos frontrunners for Chris Jones, Hapoel and PAOK in the race",
    "url": "https://www.eurohoops.net/en/euroleague/2049465/chris-jones-transfer-update-olympiacos-hapoel-paok-euroleague/",
    "date": "2026-12-14T10:52:34+00:00",
    "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Προβάδισμα για Κρις Τζόουνς, στην κούρσα ΠΑΟΚ & Χάποελ Τελ Αβίβ",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049464/olimpiakos-provadisma-gia-kris-tzoouns-stin-koursa-paok-chapoel-tel-aviv/",
-   "date": "2026-12-14T10:41:08+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Χέιζ-Ντέιβις: “Ταξίδεψε” με Βέρτη και λουλουδοπόλεμο (video)",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2049451/cheiz-nteivis-taxidepse-me-verti-ke-louloudopolemo-video/",
-   "date": "2026-12-14T10:28:13+00:00",
-   "source": "Eurohoops (GR)",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -743,33 +824,6 @@
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fc-barcelona-justin-minaya-soleus-injury-three-weeks/",
    "date": "2026-12-13T21:00:00+00:00",
    "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Paris Basketball hit 20 threes against LDLC ASVEL for 12th straight win",
-   "url": "https://www.eurohoops.net/en/proa/2049284/paris-hit-20-threes-against-asvel-for-12th-straight-win/",
-   "date": "2026-12-13T20:05:47+00:00",
-   "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Banchi sees no immediate need to replace the injured Guduric",
-   "url": "https://www.eurohoops.net/en/euroleague/2049244/banchi-sees-no-immediate-need-to-replace-the-injured-guduric/",
-   "date": "2026-12-13T18:09:24+00:00",
-   "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Barcelona’s Justin Minaya out for around three weeks with calf injury",
-   "url": "https://www.eurohoops.net/en/euroleague/2049227/barcelonas-justin-minaya-out-for-around-three-weeks-with-calf-injury/",
-   "date": "2026-12-13T17:52:32+00:00",
-   "source": "Eurohoops",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -868,69 +922,6 @@
    "title": "Injury report, Round 16: Vezenkov will miss the Greek derby",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/injury-report-round-16-el2627/",
    "date": "2026-12-11T14:21:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Collin Malcolm out 4-6 weeks with hamstring tear",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/collin-malcolm-hamstring-tear-anadolu-efes/",
-   "date": "2026-12-11T13:45:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Showtime in Paris: How Paris Basketball won over the capital",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/paris-basketball-feature-real-madrid-adidas-arena-fans/",
-   "date": "2026-12-11T12:43:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Tomas Masiulis steps down as Zalgiris head coach",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/tomas-masiulis-steps-down-head-coach-zalgiris/",
-   "date": "2026-12-11T10:48:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Virtus Bologna turns the page with Unipol Hall move",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/virtus-bologna-turns-the-page-with-unipol-hall-move/",
-   "date": "2026-12-11T10:17:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Zeljko Obradovic renews rivalry with old foe as Greens target Reds' throne",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/zeljko-obradovic-panathinaikos-olympiacos-greek-derby-preview/",
-   "date": "2026-12-11T09:43:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Pregame quotes, Round 16: 'This game is even bigger than El Clásico'",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/pregame-quotes-round-16-el2627/",
-   "date": "2026-12-11T09:15:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "7 years of waiting: The record night when Panathinaikos last beat Olympiacos at home",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/panathinaikos-olympiacos-last-home-win-tyrese-rice/",
-   "date": "2026-12-11T08:35:00+00:00",
    "source": "EuroLeague (official)",
    "weight": 1,
    "fantasy": false,
