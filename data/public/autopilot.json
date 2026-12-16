@@ -2545,24 +2545,16 @@
      "captain": null,
      "at": "2026-12-15T23:08+00:00"
     }
-   }
+   },
+   "pts": 162.2,
+   "raw": 147.8,
+   "avg_raw": 110.6
   },
   {
    "round": 18,
-   "trades": 3,
-   "bank": 0.4,
+   "trades": 4,
+   "bank": 0.0,
    "squad": [
-    {
-     "id": 7424,
-     "price": 13.2,
-     "position": "Center",
-     "person_id": "014108",
-     "name": "DIARRA, ALIOU",
-     "team": "VIR",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 21.5
-    },
     {
      "id": 7346,
      "price": 9.9,
@@ -2570,9 +2562,20 @@
      "person_id": "011579",
      "name": "PERRIN, ZACHARIE",
      "team": "BAS",
-     "role": "πάγκος",
+     "role": "5άδα",
      "captain": false,
-     "x_now": 20.9
+     "x_now": 21.8
+    },
+    {
+     "id": 3903,
+     "price": 17.3,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
+     "role": "5άδα",
+     "captain": true,
+     "x_now": 20.1
     },
     {
      "id": 3850,
@@ -2583,7 +2586,7 @@
      "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 20.8
+     "x_now": 19.6
     },
     {
      "id": 3834,
@@ -2594,29 +2597,7 @@
      "team": "PRS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.7
-    },
-    {
-     "id": 3903,
-     "price": 17.3,
-     "position": "Guard",
-     "person_id": "009846",
-     "name": "BRYANT, ELIJAH",
-     "team": "HTA",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 16.0
-    },
-    {
-     "id": 3777,
-     "price": 11.8,
-     "position": "Forward",
-     "person_id": "004888",
-     "name": "CLYBURN, WILL",
-     "team": "ULK",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 14.2
+     "x_now": 18.9
     },
     {
      "id": 3897,
@@ -2627,7 +2608,40 @@
      "team": "ULK",
      "role": "coach",
      "captain": false,
-     "x_now": 10.9
+     "x_now": 16.8
+    },
+    {
+     "id": 7221,
+     "price": 13.3,
+     "position": "Forward",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 14.7
+    },
+    {
+     "id": 11511,
+     "price": 9.9,
+     "position": "Guard",
+     "person_id": "014735",
+     "name": "DUARTE, CHRIS",
+     "team": "BAS",
+     "role": "6ος",
+     "captain": false,
+     "x_now": 14.3
+    },
+    {
+     "id": 4094,
+     "price": 6.7,
+     "position": "Center",
+     "person_id": "008325",
+     "name": "KAMENJAS, KENAN",
+     "team": "BAS",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 12.5
     },
     {
      "id": 7230,
@@ -2636,9 +2650,9 @@
      "person_id": "003527",
      "name": "ABASS, AWUDU",
      "team": "VIR",
-     "role": "6ος",
+     "role": "πάγκος",
      "captain": false,
-     "x_now": 7.0
+     "x_now": 5.9
     },
     {
      "id": 3936,
@@ -2649,42 +2663,31 @@
      "team": "PAN",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 5.6
+     "x_now": 4.2
     },
     {
-     "id": 11541,
-     "price": 4.5,
-     "position": "Guard",
-     "person_id": "014741",
-     "name": "CARDENAS, ALVARO",
-     "team": "PAM",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 5.3
-    },
-    {
-     "id": 4005,
+     "id": 4061,
      "price": 4.0,
      "position": "Forward",
-     "person_id": "000229",
-     "name": "JACKSON, EDWIN",
-     "team": "ASV",
+     "person_id": "008084",
+     "name": "MANTZOUKAS, ELEFTHERIOS",
+     "team": "PAN",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 2.9
+     "x_now": 3.8
     }
    ],
-   "x_total": 150.1,
-   "decided_at": "2026-12-16T14:11+00:00"
+   "x_total": 160.0,
+   "decided_at": "2026-12-16T22:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
  "start_round": 1,
  "total": {
-  "rounds": 16,
-  "pts": 2218.9,
-  "raw": 1941.7,
-  "avg_raw": 1612.8
+  "rounds": 17,
+  "pts": 2381.1,
+  "raw": 2089.5,
+  "avg_raw": 1723.4
  },
- "generated": "2026-12-16T14:12:14.959170+00:00"
+ "generated": "2026-12-16T22:08:38.565144+00:00"
 }
