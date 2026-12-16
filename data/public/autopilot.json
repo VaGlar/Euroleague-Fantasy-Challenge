@@ -2594,7 +2594,7 @@
      "team": "PRS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 19.6
+     "x_now": 18.7
     },
     {
      "id": 3903,
@@ -2605,7 +2605,7 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": false,
-     "x_now": 16.8
+     "x_now": 16.0
     },
     {
      "id": 3777,
@@ -2663,19 +2663,19 @@
      "x_now": 5.3
     },
     {
-     "id": 4061,
+     "id": 4005,
      "price": 4.0,
      "position": "Forward",
-     "person_id": "008084",
-     "name": "MANTZOUKAS, ELEFTHERIOS",
-     "team": "PAN",
+     "person_id": "000229",
+     "name": "JACKSON, EDWIN",
+     "team": "ASV",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.3
+     "x_now": 2.9
     }
    ],
-   "x_total": 152.5,
-   "decided_at": "2026-12-16T10:34+00:00"
+   "x_total": 150.1,
+   "decided_at": "2026-12-16T12:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2686,5 +2686,5 @@
   "raw": 1941.7,
   "avg_raw": 1612.8
  },
- "generated": "2026-12-16T10:34:42.028993+00:00"
+ "generated": "2026-12-16T12:07:58.665437+00:00"
 }
