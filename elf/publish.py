@@ -52,9 +52,10 @@ PUBLIC_FILES = {
     "clubs.json": None,
     "tracking.json": lambda d: {**d, "lineups": []},
     # the autopilot is public; the owner's own points are not
-    "autopilot.json": lambda d: {**d, "rounds": [{k: v for k, v in r.items()
-                                                  if k not in ("my_pts", "my_rank", "rank_probe")}
-                                                 for r in d.get("rounds", [])]},
+    "autopilot.json": lambda d: {**{k: v for k, v in d.items() if k != "rank_probe"},
+                                 "rounds": [{k: v for k, v in r.items()
+                                             if k not in ("my_pts", "my_rank", "rank_probe")}
+                                            for r in d.get("rounds", [])]},
 }
 # the report in text is shown only in the personal edition («Round», PR 65): the public site gets none
 RENAME: dict[str, str] = {}

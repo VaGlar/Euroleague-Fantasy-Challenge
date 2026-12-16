@@ -264,6 +264,18 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
+        # diagnostic (temporary): every run, record what rank each candidate board gives for the owner's
+        # own total vs the position the game reports, to find the board that reproduces it
+        mt, mp = overall.get("my_total"), overall.get("my_position")
+        if mt is not None and mp is not None:
+            cands, seen = [], set()
+            for c in (overall.get("matchday_id"), overall.get("round"),
+                      overall.get("cur_matchday_id"), overall.get("cur_round"), None):
+                if c not in seen:
+                    seen.add(c); cands.append(c)
+            _ok, _md, probe = fantasy.ranked_matchday(mt, mp, overall["id"], overall["teams"], cands)
+            state["rank_probe"] = {"my_total": mt, "my_pos": int(mp), "teams": overall["teams"],
+                                   "boards": probe}
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
