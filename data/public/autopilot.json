@@ -2556,20 +2556,9 @@
   },
   {
    "round": 18,
-   "trades": 3,
-   "bank": 0.2,
+   "trades": 4,
+   "bank": 1.0,
    "squad": [
-    {
-     "id": 7346,
-     "price": 9.8,
-     "position": "Center",
-     "person_id": "011579",
-     "name": "PERRIN, ZACHARIE",
-     "team": "BAS",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 21.7
-    },
     {
      "id": 3903,
      "price": 17.1,
@@ -2579,7 +2568,18 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 20.1
+     "x_now": 21.1
+    },
+    {
+     "id": 7346,
+     "price": 9.8,
+     "position": "Center",
+     "person_id": "011579",
+     "name": "PERRIN, ZACHARIE",
+     "team": "BAS",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 20.8
     },
     {
      "id": 3850,
@@ -2590,7 +2590,7 @@
      "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 19.6
+     "x_now": 20.5
     },
     {
      "id": 3834,
@@ -2601,7 +2601,18 @@
      "team": "PRS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.9
+     "x_now": 20.5
+    },
+    {
+     "id": 3793,
+     "price": 14.0,
+     "position": "Forward",
+     "person_id": "013363",
+     "name": "NWORA, JORDAN",
+     "team": "RED",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 17.1
     },
     {
      "id": 3897,
@@ -2615,37 +2626,26 @@
      "x_now": 16.8
     },
     {
-     "id": 7424,
-     "price": 13.5,
+     "id": 4094,
+     "price": 7.2,
      "position": "Center",
-     "person_id": "014108",
-     "name": "DIARRA, ALIOU",
-     "team": "VIR",
+     "person_id": "008325",
+     "name": "KAMENJAS, KENAN",
+     "team": "BAS",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 16.7
+     "x_now": 13.2
     },
     {
-     "id": 3777,
-     "price": 11.9,
+     "id": 3973,
+     "price": 8.4,
      "position": "Forward",
-     "person_id": "004888",
-     "name": "CLYBURN, WILL",
-     "team": "ULK",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 15.0
-    },
-    {
-     "id": 7230,
-     "price": 5.0,
-     "position": "Forward",
-     "person_id": "003527",
-     "name": "ABASS, AWUDU",
-     "team": "VIR",
+     "person_id": "007464",
+     "name": "PARRA, JOEL",
+     "team": "BAR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 6.0
+     "x_now": 11.5
     },
     {
      "id": 11541,
@@ -2681,8 +2681,8 @@
      "x_now": 3.8
     }
    ],
-   "x_total": 153.3,
-   "decided_at": "2026-12-17T07:09+00:00"
+   "x_total": 159.7,
+   "decided_at": "2026-12-17T15:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2693,5 +2693,5 @@
   "raw": 2089.5,
   "avg_raw": 1723.4
  },
- "generated": "2026-12-17T07:10:41.765969+00:00"
+ "generated": "2026-12-17T15:08:06.345207+00:00"
 }
