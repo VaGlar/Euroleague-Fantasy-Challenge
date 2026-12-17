@@ -2632,7 +2632,7 @@
      "person_id": "008325",
      "name": "KAMENJAS, KENAN",
      "team": "BAS",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 13.2
     },
@@ -2654,7 +2654,7 @@
      "person_id": "014741",
      "name": "CARDENAS, ALVARO",
      "team": "PAM",
-     "role": "6ος",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 4.7
     },
@@ -2682,7 +2682,149 @@
     }
    ],
    "x_total": 159.7,
-   "decided_at": "2026-12-17T15:07+00:00"
+   "decided_at": "2026-12-17T15:07+00:00",
+   "moves": {
+    "2": {
+     "in": [
+      4094
+     ],
+     "out": [
+      11541
+     ],
+     "captain": null,
+     "at": "2026-12-17T23:08+00:00"
+    }
+   }
+  },
+  {
+   "round": 19,
+   "trades": 4,
+   "bank": 0.0,
+   "squad": [
+    {
+     "id": 3850,
+     "price": 14.9,
+     "position": "Guard",
+     "person_id": "007027",
+     "name": "MALEDON, THEO",
+     "team": "MAD",
+     "role": "5άδα",
+     "captain": true,
+     "x_now": 20.9
+    },
+    {
+     "id": 3903,
+     "price": 17.1,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 20.8
+    },
+    {
+     "id": 7346,
+     "price": 9.8,
+     "position": "Center",
+     "person_id": "011579",
+     "name": "PERRIN, ZACHARIE",
+     "team": "BAS",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 20.8
+    },
+    {
+     "id": 3843,
+     "price": 17.1,
+     "position": "Center",
+     "person_id": "012878",
+     "name": "WRIGHT, MOSES",
+     "team": "MIL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 20.0
+    },
+    {
+     "id": 3793,
+     "price": 14.0,
+     "position": "Forward",
+     "person_id": "013363",
+     "name": "NWORA, JORDAN",
+     "team": "RED",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 17.1
+    },
+    {
+     "id": 7221,
+     "price": 13.6,
+     "position": "Forward",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 14.9
+    },
+    {
+     "id": 3938,
+     "price": 6.6,
+     "position": "Head Coach",
+     "person_id": "000019",
+     "name": "NAVARRO, IBON",
+     "team": "RED",
+     "role": "coach",
+     "captain": false,
+     "x_now": 11.0
+    },
+    {
+     "id": 3936,
+     "price": 4.5,
+     "position": "Forward",
+     "person_id": "011085",
+     "name": "ROGKAVOPOULOS, NIKOLAOS",
+     "team": "PAN",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 4.2
+    },
+    {
+     "id": 11541,
+     "price": 4.8,
+     "position": "Guard",
+     "person_id": "014741",
+     "name": "CARDENAS, ALVARO",
+     "team": "PAM",
+     "role": "6ος",
+     "captain": false,
+     "x_now": 4.1
+    },
+    {
+     "id": 4061,
+     "price": 4.0,
+     "position": "Forward",
+     "person_id": "008084",
+     "name": "MANTZOUKAS, ELEFTHERIOS",
+     "team": "PAN",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 3.8
+    },
+    {
+     "id": 3971,
+     "price": 4.5,
+     "position": "Guard",
+     "person_id": "004761",
+     "name": "MARINKOVIC, VANJA",
+     "team": "PAR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 3.8
+    }
+   ],
+   "x_total": 148.8,
+   "decided_at": "2026-12-17T23:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2693,5 +2835,5 @@
   "raw": 2089.5,
   "avg_raw": 1723.4
  },
- "generated": "2026-12-17T15:08:06.345207+00:00"
+ "generated": "2026-12-17T23:09:05.486175+00:00"
 }
