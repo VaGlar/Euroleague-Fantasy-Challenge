@@ -207,11 +207,8 @@ def _rank(done: list[dict], overall: dict) -> None:
                           overall.get("cur_matchday_id"), overall.get("cur_round"), None):
                     if c not in cands:
                         cands.append(c)
-                ok, md, probe = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
+                ok, md, _probe = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
                 e["rank"] = fantasy.rank_of(total, overall["id"], md, overall["teams"]) if ok else None
-                # diagnostic (numbers only): the owner's own total/position and the rank each board gave,
-                # so the right board can be found without reading the live standings by hand
-                e["rank_probe"] = {"my_total": my_total, "my_pos": int(my_pos), "boards": probe}
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
@@ -267,18 +264,6 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
-        # diagnostic (temporary): every run, record what rank each candidate board gives for the owner's
-        # own total vs the position the game reports, to find the board that reproduces it
-        mt, mp = overall.get("my_total"), overall.get("my_position")
-        if mt is not None and mp is not None:
-            cands, seen = [], set()
-            for c in (overall.get("matchday_id"), overall.get("round"),
-                      overall.get("cur_matchday_id"), overall.get("cur_round"), None):
-                if c not in seen:
-                    seen.add(c); cands.append(c)
-            _ok, _md, probe = fantasy.ranked_matchday(mt, mp, overall["id"], overall["teams"], cands)
-            state["rank_probe"] = {"my_total": mt, "my_pos": int(mp), "teams": overall["teams"],
-                                   "boards": probe}
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
