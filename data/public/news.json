@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "title": "Fantasy winners and losers: Brooks goes boom; Bacon goes bust",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-18-thursday-winners-losers/",
+   "date": "2026-12-17T22:59:00+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
+   "title": "EuroLeague Fantasy Preview: Difficulty Rating From Round 19 To Round 23",
+   "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-difficulty-rating-from-round-19-to-round-23/",
+   "date": "2026-12-17T12:50:02+00:00",
+   "source": "Basketball Sphere – Fantasy",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Tips, Round 18: Guards",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-tips-round-18-guards/",
    "date": "2026-12-17T10:15:00+00:00",
@@ -28,6 +46,15 @@
    "report": false
   },
   {
+   "title": "EuroLeague Fantasy Round 18 Tips: Best Player Picks & Head Coaches",
+   "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-18-best-player-picks-head-coaches/",
+   "date": "2026-12-17T09:13:15+00:00",
+   "source": "Basketball Sphere – Fantasy",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "Wednesday's fantasy winners and losers: Wilbekin delivers; Bonga, Diop fade",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/wednesdays-fantasy-winners-and-losers-wilbekin-delivers-bonga-diop-fade/",
    "date": "2026-12-16T23:00:00+00:00",
@@ -50,6 +77,15 @@
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-podcast-live-episode-13-preps-a-double-round/",
    "date": "2026-12-15T12:30:00+00:00",
    "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
+   "title": "EuroLeague Fantasy Round 17 Tips: Best Player Picks & Head Coaches",
+   "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-17-best-player-picks-head-coaches/",
+   "date": "2026-12-14T11:01:05+00:00",
+   "source": "Basketball Sphere – Fantasy",
    "weight": 2,
    "fantasy": true,
    "report": false
@@ -91,12 +127,84 @@
    "report": false
   },
   {
-   "title": "Fantasy winners and losers: Perrin and Procida pay off",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-16-thursday-winners-and-losers/",
-   "date": "2026-12-10T23:35:00+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
+   "title": "NBA returns to Macao with Blazers, Pacers set for action",
+   "url": "https://www.eurohoops.net/en/nba-news/2051613/indiana-pacers-portland-trail-blazers-nba-china-games-2027/",
+   "date": "2026-12-18T04:37:41+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Luka Doncic status uncertain as injuries hit European talent pool",
+   "url": "https://www.eurohoops.net/en/nba-news/2051611/luka-doncic-update-nba-european-injury-report/",
+   "date": "2026-12-18T04:31:19+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Pedro Martínez on his Valencia Basket departure: “I am convinced I made the right decision”",
+   "url": "https://www.eurohoops.net/en/euroleague/2051591/pedro-martinez-on-his-valencia-basket-departure-i-am-convinced-i-made-the-right-decision/",
+   "date": "2026-12-17T23:53:39+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Marcelinho Huertas turns back the clock with 12 assists",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/marcelinho-huertas-dubai-ldlc-asvel-euroleague-12-assists/",
+   "date": "2026-12-17T23:30:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παρελθόν ο Ιτούδης από τη Χάποελ Τελ Αβίβ!",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2596134/parelthon-o-itoydis-apo-ti-hapoel-tel-abib",
+   "date": "2026-12-18T01:25:35+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Αγωνία για Λιβάι, θα κάνει μαγνητική το Σάββατο",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-conference-league/article/15295258/panathinaikos-agonia-gia-livai-tha-kanei-magnitiki-to-savvato/",
+   "date": "2026-12-17T23:22:53+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "«Ο Παναθηναϊκός μπαίνει σφήνα στην Μπόκα για τον Παλάσιος»",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15295214/o-panathinaikos-mpainei-sfina-stin-mpoka-gia-ton-palasios/",
+   "date": "2026-12-17T23:18:35+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "«Ο Παναθηναϊκός μπαίνει σφήνα στην Μπόκα για τον Παλάσιος»",
+   "url": "https://www.gazzetta.gr/football/superleague/2596132/o-panathinaikos-mpainei-sfina-stin-mpoka-gia-ton-palasios",
+   "date": "2026-12-18T01:08:55+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Έντρικ: «Θέλω να φύγω από τη Ρεάλ Μαδρίτης»",
+   "url": "https://www.gazzetta.gr/football/copa-del-rey/2596130/entrik-thelo-na-fygo-apo-ti-real-madritis",
+   "date": "2026-12-18T01:06:29+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
    "report": false
   },
   {
@@ -496,15 +604,6 @@
    "report": false
   },
   {
-   "title": "Χάποελ Τελ Αβίβ: Σκαριόλο έρχεται, Ιτούδης φεύγει",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2051500/chapoel-tel-aviv-skariolo-erchete-itoudis-fevgi/",
-   "date": "2026-12-17T21:06:25+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Το σύνθημα των οπαδών της Μπράιτον μετά το γκολ του Κωστούλα: «Ο Μπάμπης βάζει κέτσαπ στον γύρο»",
    "url": "https://www.gazzetta.gr/football/europa-conference-league/2596096/synthima-ton-opadon-tis-mpraiton-meta-gkol-toy-kostoyla-o",
    "date": "2026-12-17T23:05:52+02:00",
@@ -541,6 +640,15 @@
    "report": false
   },
   {
+   "title": "Χάποελ Τελ Αβίβ: Ιτούδης έφυγε, Σκαριόλο έρχεται…",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2051500/chapoel-tel-aviv-skariolo-erchete-itoudis-fevgi/",
+   "date": "2026-12-17T21:02:25+00:00",
+   "source": "Eurohoops (GR)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
    "title": "Βιλερμπάν - Ντουμπάι BC 85-101: Έκανε «παρέλαση» στη Γαλλία η ομάδα του Πασκουάλ",
    "url": "https://www.gazzetta.gr/basketball/euroleague/2596094/bilermpan-ntoympai-bc-85-98-ekane-parelasi-sti-gallia-i-omada-toy",
    "date": "2026-12-17T22:52:12+02:00",
@@ -559,7 +667,7 @@
    "report": false
   },
   {
-   "title": "Dimitris Itoudis e",
+   "title": "Dimitris Itoudis ends his tenure in Hapoel Tel Aviv, Sergio Scariolo takes over",
    "url": "https://www.eurohoops.net/en/euroleague/2051489/itoudis-on-his-future-i-have-nothing-official-to-say/",
    "date": "2026-12-17T20:41:54+00:00",
    "source": "Eurohoops",
@@ -676,19 +784,10 @@
    "report": false
   },
   {
-   "title": "Χάποελ – Ζαλγκίρις 109-110: “Διπλό” με clutch Έντουαρντς και… καυτούς Γκριγκόνις & Έβανς",
+   "title": "Χάποελ – Ζαλγκίρις 109-110: Χορταστικό “διπλό” με clutch Έντουαρντς",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2051478/chapoel-zalgkiris-109-110-diplo-me-clutch-entouarnts-ke-kaftous-gkrigkonis-evans/",
    "date": "2026-12-17T20:13:32+00:00",
    "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός - Μπράιτον: Οι αποδοκιμασίες στον Κωστούλα",
-   "url": "https://www.gazzetta.gr/football/europa-conference-league/2596080/panathinaikos-mpraiton-oi-apodokimasies-ston-kostoyla",
-   "date": "2026-12-17T22:09:07+02:00",
-   "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -703,15 +802,6 @@
    "report": false
   },
   {
-   "title": "Χάποελ Τελ Αβίβ - Ζάλγκιρις 109-110: Νέα ήττα για την ομάδα του Ιτούδη",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2596077/hapoel-tel-abib-zalgkiris-109-110-nea-itta-gia-tin-omada-toy-itoydi",
-   "date": "2026-12-17T22:00:20+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Φενέρμπαχτσε: Διαψεύδει κατηγορηματικά τους ισχυρισμούς περί «μαγείας» στο γήπεδό της",
    "url": "https://www.novasports.gr/sport/podosfairo/event/super-lig/article/15294605/fenermpaxtse-diapseydei-katigorimatika-tous-isxyrismous-peri-mageias-sto-gipedo-tis/",
    "date": "2026-12-17T19:59:00+00:00",
@@ -721,28 +811,10 @@
    "report": false
   },
   {
-   "title": "UTE – ΑΟ Θήρας 3-0: Ήττα στη Βουδαπέστη για τη νησιώτικη ομάδα",
-   "url": "https://www.gazzetta.gr/volleyball/challenge-cup/2596076/ute-ao-thiras-3-0-itta-sti-boydapesti-gia-ti-nisiotiki-omada",
-   "date": "2026-12-17T21:48:01+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Χάποελ Τελ Αβίβ – Ζάλγκιρις: Ιστορικό πρώτο ημίχρονο (video)",
    "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294653/xapoel-tel-aviv-zalgkiris-istoriko-proto-imixrono-video/",
    "date": "2026-12-17T19:43:55+00:00",
    "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Χάποελ Τελ Αβίβ: Στο προσκήνιο ο Γκαρούμπα για τον Σκαριόλο",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2596075/hapoel-tel-abib-sto-proskinio-o-gkaroympa-gia-ton-skariolo",
-   "date": "2026-12-17T21:40:55+02:00",
-   "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -869,33 +941,6 @@
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2051427/proedros-pari-gia-chifi-echi-simvoleo-eos-to-2028-den-iparchi-ritra-apodesmefsis-ektos-nba/",
    "date": "2026-12-17T16:47:26+00:00",
    "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός – Μπράιτον: Ο πλήρης οδηγός για το ΟΑΚΑ – Ώρα εισόδου, προέλεγχοι ανά θύρα και κανόνες!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-conference-league/article/15294468/panathinaikos-mpraiton-o-pliris-odigos-gia-to-oaka-ora-eisodou-proelegxoi-ana-thyra-kai-kanones/",
-   "date": "2026-12-17T16:42:51+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Γκαβέλ: «Εξαιρετικό ρόστερ ο Παναθηναϊκός, πρέπει να δώσουμε μάχη»",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294427/gkavel-eksairetiko-roster-o-panathinaikos-prepei-na-dosoume-maxi/",
-   "date": "2026-12-17T16:35:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός – Μπράιτον: Οι εμφανίσεις των δύο ομάδων!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-conference-league/article/15294453/panathinaikos-mpraiton-oi-emfaniseis-ton-dyo-omadon/",
-   "date": "2026-12-17T16:32:20+00:00",
-   "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -1034,192 +1079,243 @@
    "weight": 1,
    "fantasy": false,
    "report": false
-  },
-  {
-   "title": "Μπαρτζώκας: “Η μεταγραφή ΜακΚίσικ είχε το μικρότερο ρίσκο. Εφησυχασμός ο μεγαλύτερος εχθρός”",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2051325/bartzokas-i-metagrafi-makkisik-iche-to-mikrotero-risko-efisichasmos-o-megaliteros-echthros/",
-   "date": "2026-12-17T12:10:51+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Injury report, Round 18: Hayes-Davis, Micic, TLC ruled out; Vezenkov returns",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/injury-report-round-18-el2627/",
-   "date": "2026-12-17T12:00:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Chris Jones is clear about his future: “I’m a player of Zvezda, and that’s the most important”",
-   "url": "https://www.eurohoops.net/en/euroleague/2051314/chris-jones-is-clear-about-his-future-im-a-player-of-zvezda-and-thats-the-most-important/",
-   "date": "2026-12-17T11:44:00+00:00",
-   "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Moses Wright collects his fourth EuroLeague MVP award in last five rounds",
-   "url": "https://www.eurohoops.net/en/euroleague/2051303/moses-wright-collects-his-fourth-euroleague-mvp-award-in-last-five-rounds/",
-   "date": "2026-12-17T11:06:56+00:00",
-   "source": "Eurohoops",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Round 17 MVP: Moses Wright, Armani Olimpia Milan",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/round-17-mvp-moses-wright-armani-olimpia-milan/",
-   "date": "2026-12-17T11:00:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
   }
  ],
  "digest": {
   "availability": [
    {
-    "player": "BALDWIN IV, WADE",
-    "status": "out",
-    "note": "Επέστρεψε απρόοπτα στην Πόλη λόγω οικογενειακού προβλήματος.",
-    "note_en": "Unexpectedly returned to Istanbul due to a family issue.",
-    "source": "Novasports"
-   },
-   {
     "player": "HAYES-DAVIS, NIGEL",
-    "note": "Έμεινε στην Αθήνα λόγω ενοχλήσεων στη μέση και χάνει το ματς με την FC Bayern Munich.",
-    "note_en": "Stayed in Athens due to lower back discomfort and will miss the game against FC Bayern Munich.",
     "status": "out",
+    "note": "Εκτός αναμέτρησης λόγω ενοχλήσεων στη μέση",
+    "note_en": "Out of the game due to lower back discomfort",
     "source": "Eurohoops"
    },
    {
     "player": "FRANCISCO, SYLVAIN",
     "status": "questionable",
-    "note": "Πήρε άδεια για προσωπικό θέμα και η συμμετοχή του είναι αβέβαιη.",
-    "note_en": "Granted leave for a personal matter and his availability is uncertain.",
+    "note": "Αμφίβολος λόγω άδειας για προσωπικό ζήτημα",
+    "note_en": "Questionable due to leave granted for a personal matter",
     "source": "Eurohoops"
+   },
+   {
+    "player": "BALDWIN IV, WADE",
+    "status": "out",
+    "note": "Εκτός αναμέτρησης λόγω οικογενειακού προβλήματος",
+    "note_en": "Out of the game due to a family issue",
+    "source": "Eurohoops (GR)"
    }
   ],
   "expert": [
    {
+    "player": "BRYANT, ELIJAH",
+    "stance": "pick",
+    "note": "Ηγέτης της περιφέρειας εν τη απουσία του Vasilije Micic",
+    "note_en": "Backcourt leader in the absence of Vasilije Micic",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "HIFI, NADIR",
+    "stance": "captain",
+    "note": "Κερδίζει πολλά φάουλ και είναι εξαιρετική επιλογή αρχηγού σε γρήγορο τέμπο",
+    "note_en": "Draws many fouls and serves as an excellent captaincy pick in a fast tempo",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "MALEDON, THEO",
+    "stance": "pick",
+    "note": "Επέστρεψε δυναμικά και αποτελεί απαραίτητη προσθήκη",
+    "note_en": "Returned strongly and represents a must-have addition",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "SIMMONS, KOBI",
+    "stance": "pick",
+    "note": "Σε εξαιρετική κατάσταση ενόψει αγώνα υψηλού ρυθμού",
+    "note_en": "In great form ahead of a high-tempo matchup",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "HALL, DEVON",
+    "stance": "pick",
+    "note": "Αυξημένες αρμοδιότητες και σταθερός χρόνος λόγω τραυματισμών",
+    "note_en": "Increased responsibilities and consistent minutes due to injuries",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "SAINT-SUPERY, MARIO",
+    "stance": "pick",
+    "note": "Σταθερά λεπτά συμμετοχής και αξιόπιστη οικονομική λύση",
+    "note_en": "Consistent playing time and a reliable budget option",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "BACON, DWAYNE",
+    "stance": "pick",
+    "note": "Επιθετικός ρόλος και ευνοϊκή αναμέτρηση",
+    "note_en": "Aggressive scoring role and a favorable matchup",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "SARIC, DARIO",
+    "stance": "pick",
+    "note": "Ηγετικός ρόλος εν μέσω απουσιών στην ομάδα",
+    "note_en": "Leadership role amid team absences",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "SHIELDS, SHAVON",
+    "stance": "pick",
+    "note": "Βρίσκει ξανά ρυθμό απέναντι σε αδύναμη αντίπαλο",
+    "note_en": "Regaining form against a weak opponent",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "WARD, TYSON",
+    "stance": "pick",
+    "note": "Πολλά λεπτά συμμετοχής και πολυδιάστατη συνεισφορά",
+    "note_en": "Heavy minutes and all-around statistical contribution",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "PARRA, JOEL",
+    "stance": "pick",
+    "note": "Ευκαιρία για καλή εμφάνιση σε αναμέτρηση υψηλού ρυθμού",
+    "note_en": "Good opportunity to produce in a fast-paced game",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "ABASS, AWUDU",
+    "stance": "pick",
+    "note": "Εξαιρετικά χαμηλό κόστος για τον ρόλο του στην ομάδα",
+    "note_en": "Extremely low price for his role on the team",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "VALANCIUNAS, JONAS",
+    "stance": "pick",
+    "note": "Αυξημένος χρόνος και ρόλος μετά την αλλαγή προπονητή",
+    "note_en": "Increased minutes and role following the coaching change",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "KABENGELE, MFIONDU",
+    "stance": "pick",
+    "note": "Ευνοϊκό ματσάρισμα στη θέση των σέντερ",
+    "note_en": "Favorable matchup at the center position",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
     "player": "DUARTE, CHRIS",
     "stance": "pick",
-    "note": "Είναι σε εξαιρετική φόρμα και η αυτοπεποίθησή του είναι στα ύψη.",
-    "note_en": "He has been on fire lately and his self-confidence is off the charts.",
+    "note": "Σε εξαιρετική φόρμα και γεμάτος αυτοπεποίθηση",
+    "note_en": "In outstanding form and full of confidence",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MALEDON, THEO",
-    "stance": "captain",
-    "note": "Πέτυχε τη μεγαλύτερη επίδοση φαντασίας στην 16η αγωνιστική και αποτελεί επιλογή για αρχηγό.",
-    "note_en": "Had the highest fantasy score in Round 16 and is a must-have guard.",
+    "stance": "pick",
+    "note": "Κορυφαίο σκορ στην προηγούμενη αγωνιστική, απαραίτητος στα γκαρντ",
+    "note_en": "Highest fantasy score in the previous round, must-have guard",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HUERTAS, MARCELINHO",
     "stance": "pick",
-    "note": "Προσφέρει εξαιρετική αξία σε χαμηλή τιμή.",
-    "note_en": "There are not many cheap guards able to give you that value, so Huertas should be in most teams.",
+    "note": "Φθηνή λύση με υψηλή παραγωγικότητα σε ασίστ",
+    "note_en": "Cheap option with high assist output",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MOORE, WENDELL",
     "stance": "pick",
-    "note": "Επέστρεψε δυναμικά στο προσκήνιο του φαντασίας με συνεχείς καλές εμφανίσεις.",
-    "note_en": "All of a sudden, Wendell Moore is back on the fantasy radar after a couple of good performances.",
+    "note": "Συνεχόμενες δυνατές εμφανίσεις με πολυδιάστατο παιχνίδι",
+    "note_en": "Strong consecutive performances with an all-around game",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WILBEKIN, SCOTTIE",
     "stance": "pick",
-    "note": "Αν η Besiktas παραμείνει χωρίς τον Lonnie Walker, ο Wilbekin παίρνει περισσότερο χρόνο και ευθύνες.",
-    "note_en": "If Walker remains sidelined, Wilbekin should be considered.",
+    "note": "Αυξημένος χρόνος και πρωτοβουλίες λόγω απουσιών",
+    "note_en": "Increased minutes and usage due to absences",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "GRIGONIS, MARIUS",
     "stance": "pick",
-    "note": "Αποτελεί μια φθηνή και αξιόπιστη επιλογή στα φόργουορντ.",
-    "note_en": "He is a cheap, reliable option.",
+    "note": "Οικονομική και αξιόπιστη επιλογή με υψηλή ευστοχία",
+    "note_en": "Budget-friendly and reliable pick with high efficiency",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MORGAN, CONOR",
     "stance": "pick",
-    "note": "Παίρνει περισσότερα λεπτά στη θέση του σέντερ λόγω της απουσίας του Ante Zizic.",
-    "note_en": "Conor Morgan is seeing more minutes at center due to Ante Zizic's absence.",
+    "note": "Αγωνίζεται ως σέντερ παίρνοντας περισσότερα λεπτά",
+    "note_en": "Seeing extended minutes at the center spot",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "NWORA, JORDAN",
     "stance": "pick",
-    "note": "Αντιμετωπίζει μια ταλαιπωρημένη από τραυματισμούς Besiktas, οπότε είναι ευκαιρία για μεγάλη εμφάνιση.",
-    "note_en": "Zvezda faces an injury-plagued Besiktas, so it is a good opportunity for all of its star players.",
+    "note": "Εξαιρετική ευκαιρία για μεγάλη εμφάνιση κόντρα σε αποδεκατισμένη αντίπαλο",
+    "note_en": "Great spot for a monster performance against a shorthanded rival",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PARRA, JOEL",
     "stance": "pick",
-    "note": "Έδειξε χαρακτήρα και χρειάζεται να βγει μπροστά για την FC Barcelona.",
-    "note_en": "Joel Parra showed a lot of character and needs to step up for Barca.",
+    "note": "Έδειξε χαρακτήρα και αναλαμβάνει μεγαλύτερες ευθύνες",
+    "note_en": "Showed character and is taking on greater responsibility",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "ABASS, AWUDU",
     "stance": "pick",
-    "note": "Παραμένει σημαντικά υποτιμημένος και παίρνει χρόνο συμμετοχής στη Virtus Bologna.",
-    "note_en": "Abass remains heavily undervalued and sees significant playing time.",
+    "note": "Ιδιαίτερα υποτιμημένος φόργουορντ με σταθερό ρόλο",
+    "note_en": "Heavily undervalued forward with a consistent role",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Είναι ασταμάτητος τελευταία και πρέπει να βρίσκεται σε κάθε ομάδα.",
-    "note_en": "Moses Wright has been unstoppable lately and should be in every team.",
+    "note": "Ασταμάτητος τις τελευταίες αγωνιστικές, επιβεβλημένη επιλογή",
+    "note_en": "Unstoppable in recent rounds, essential selection",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "KAMENJAS, KENAN",
     "stance": "pick",
-    "note": "Αναμένεται να πάρει αυξημένο χρόνο συμμετοχής λόγω του τραυματισμού του Zacharie Perrin.",
-    "note_en": "Kamenjas will probably see extended playing time due to Zacharie Perrin's injury.",
+    "note": "Αυξημένος χρόνος συμμετοχής λόγω απουσίας συμπαίκτη",
+    "note_en": "Increased playing time due to a teammate's injury",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MILUTINOV, NIKOLA",
     "stance": "pick",
-    "note": "Προέρχεται από το καλύτερο φετινό του παιχνίδι και αξίζει προσοχής.",
-    "note_en": "Comes off his best game of the season and is worth keeping an eye on.",
+    "note": "Προέρχεται από την καλύτερη φετινή του εμφάνιση με πάνω από 30 λεπτά",
+    "note_en": "Coming off his best game of the season with over 30 minutes played",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "FERNANDO, BRUNO",
     "stance": "pick",
-    "note": "Συνεχίζει τις εξαιρετικές εμφανίσεις μετά το παιχνίδι κόντρα στην Partizan Mozzart Bet Belgrade.",
-    "note_en": "Has an opportunity to keep going following strong performances.",
+    "note": "Σε ανοδική πορεία με ευνοϊκό πρόγραμμα αγώνων",
+    "note_en": "Trending upwards with a favorable schedule ahead",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SILVA, CHRIS",
     "stance": "pick",
-    "note": "Προσφέρει μεγάλη αξία σε εξαιρετικά χαμηλή τιμή.",
-    "note_en": "Despite his very low price, Chris Silva delivered.",
+    "note": "Πολύ φθηνή επιλογή που εκμεταλλεύεται τον χρόνο του",
+    "note_en": "Very cheap option making the most of his playing time",
     "source": "EuroLeague Fantasy Tips (official)"
    }
   ],
   "round": 18,
-  "summary_el": "• Η Zalgiris Kaunas επικράτησε της Hapoel IBI Tel Aviv με 110-109 σε δραματικό αγώνα στη Σόφια.\n• Η Dubai Basketball πέρασε νικηφόρα από την έδρα της LDLC ASVEL Villeurbanne με 101-85.\n• Η Fenerbahce Tarfin Istanbul νίκησε τη Maccabi Rapyd Tel Aviv με 98-85 στο Μόναχο.\n• Η Real Madrid λύγισε τη Valencia Basket με 107-101 σε ισπανικό ντέρμπι.\n• Ο Dimitris Itoudis αποχωρεί από τον πάγκο της Hapoel IBI Tel Aviv με διάδοχο τον Sergio Scariolo.\n• Ο Nigel Hayes-Davis μένει εκτός για τον Panathinaikos AKTOR Athens απέναντι στην FC Bayern Munich λόγω ενοχλήσεων στη μέση.",
-  "summary_en": "• Zalgiris Kaunas edged Hapoel IBI Tel Aviv 110-109 in a thriller in Sofia.\n• Dubai Basketball defeated LDLC ASVEL Villeurbanne 101-85 on the road.\n• Fenerbahce Tarfin Istanbul beat Maccabi Rapyd Tel Aviv 98-85 in Munich.\n• Real Madrid held off Valencia Basket 107-101 in a Spanish derby.\n• Dimitris Itoudis is set to leave Hapoel IBI Tel Aviv, with Sergio Scariolo expected to take over.\n• Nigel Hayes-Davis will miss Panathinaikos AKTOR Athens's game against FC Bayern Munich due to lower back discomfort.",
-  "_model": "gemini-3.5-flash-lite",
-  "_seconds": 5.5
+  "summary_el": "• Ο Nigel Hayes-Davis της Panathinaikos AKTOR Athens τέθηκε εκτός για την αναμέτρηση της Round 18 κόντρα στην FC Bayern Munich λόγω ενοχλήσεων στη μέση, ενώ ο Sylvain Francisco παραμένει αμφίβολος λόγω προσωπικού ζητήματος.\n• Ο Dimitris Itoudis αποχώρησε από την τεχνική ηγεσία της Hapoel IBI Tel Aviv μετά την ήττα με 110-109 από την Zalgiris Kaunas, με τον Sergio Scariolo να αποτελεί τον επικρατέστερο διάδοχό του.\n• Στις fantasy προτάσεις για τη Round 18, ο Theo Maledon της Real Madrid θεωρείται απαραίτητη προσθήκη, ενώ ο Nadir Hifi της Paris Basketball ξεχωρίζει ως κορυφαία επιλογή αρχηγού.\n• Στις θέσεις των φόργουορντ, οι οικονομικοί Awudu Abass της Virtus Bologna και Joel Parra της FC Barcelona συστήνονται ευρέως ως εξαιρετικές ευκαιρίες ποιότητας-τιμής.\n• Στη θέση του σέντερ, ο Moses Wright της Armani Olimpia Milan παραμένει πρώτη επιλογή λόγω εξαιρετικής φόρμας, ενώ οι Jonas Valanciunas της Zalgiris Kaunas και Kenan Kamenjas της Kosner Baskonia Vitoria-Gasteiz κερδίζουν αναβαθμισμένο ρόλο.\n• Στους αγώνες που άνοιξαν τη Round 18, η Real Madrid νίκησε τη Valencia Basket με 107-101 χάρη στον Andres Feliz, η Fenerbahce Tarfin Istanbul επιβλήθηκε της Maccabi Rapyd Tel Aviv με 98-85 με πρωταγωνιστή τον Talen Horton Tucker, και η Dubai Basketball επικράτησε της LDLC ASVEL Villeurbanne με 101-85 με κορυφαίους τους Filip Petrusev και Marcelinho Huertas.\n• Η ανάλυση δυσκολίας προγράμματος για τις Rounds 19 έως 23 αναδεικνύει την Crvena Zvezda Meridianbet Belgrade και την FC Barcelona ως τις ομάδες με τις πιο ευνοϊκές αναμετρήσεις, εν αντιθέσει με τις Fenerbahce Tarfin Istanbul και Valencia Basket.",
+  "summary_en": "• Nigel Hayes-Davis of Panathinaikos AKTOR Athens is ruled out for Round 18 against FC Bayern Munich due to lower back discomfort, while Sylvain Francisco remains questionable due to a personal matter.\n• Dimitris Itoudis parted ways with Hapoel IBI Tel Aviv following their 110-109 defeat to Zalgiris Kaunas, with Sergio Scariolo expected to take over as head coach.\n• In Round 18 fantasy recommendations, Theo Maledon of Real Madrid is considered a must-have guard, while Nadir Hifi of Paris Basketball stands out as an elite captaincy option.\n• In the forward spots, budget-friendly options Awudu Abass of Virtus Bologna and Joel Parra of FC Barcelona are widely recommended for high value relative to their cost.\n• At the center position, Moses Wright of Armani Olimpia Milan remains a priority target due to exceptional form, while Jonas Valanciunas of Zalgiris Kaunas and Kenan Kamenjas of Kosner Baskonia Vitoria-Gasteiz benefit from expanded roles.\n• In early Round 18 action, Real Madrid defeated Valencia Basket 107-101 led by Andres Feliz, Fenerbahce Tarfin Istanbul beat Maccabi Rapyd Tel Aviv 98-85 behind Talen Horton Tucker, and Dubai Basketball cruised past LDLC ASVEL Villeurbanne 101-85 led by Filip Petrusev and Marcelinho Huertas.\n• Schedule difficulty analysis for Rounds 19 through 23 highlights Crvena Zvezda Meridianbet Belgrade and FC Barcelona as teams with the most favorable matchups, contrasting with tough fixture runs for Fenerbahce Tarfin Istanbul and Valencia Basket.",
+  "_model": "gemini-3.8-flash",
+  "_seconds": 61.8
  },
- "digest_at": "2026-12-17T23:08:36.108049+00:00",
- "failed": [
-  "Basketball Sphere – Fantasy: HTTPError direct 415"
- ]
+ "digest_at": "2026-12-18T05:07:43.648679+00:00",
+ "failed": []
 }

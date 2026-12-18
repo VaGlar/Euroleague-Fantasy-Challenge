@@ -2702,17 +2702,6 @@
    "bank": 0.0,
    "squad": [
     {
-     "id": 3850,
-     "price": 14.9,
-     "position": "Guard",
-     "person_id": "007027",
-     "name": "MALEDON, THEO",
-     "team": "MAD",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 20.9
-    },
-    {
      "id": 3903,
      "price": 17.1,
      "position": "Guard",
@@ -2720,8 +2709,19 @@
      "name": "BRYANT, ELIJAH",
      "team": "HTA",
      "role": "5άδα",
+     "captain": true,
+     "x_now": 21.9
+    },
+    {
+     "id": 3850,
+     "price": 14.9,
+     "position": "Guard",
+     "person_id": "007027",
+     "name": "MALEDON, THEO",
+     "team": "MAD",
+     "role": "5άδα",
      "captain": false,
-     "x_now": 20.8
+     "x_now": 21.3
     },
     {
      "id": 7346,
@@ -2823,8 +2823,8 @@
      "x_now": 3.8
     }
    ],
-   "x_total": 148.8,
-   "decided_at": "2026-12-17T23:08+00:00"
+   "x_total": 151.2,
+   "decided_at": "2026-12-18T05:07+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2835,5 +2835,5 @@
   "raw": 2089.5,
   "avg_raw": 1723.4
  },
- "generated": "2026-12-17T23:09:05.486175+00:00"
+ "generated": "2026-12-18T05:08:26.553793+00:00"
 }
