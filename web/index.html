@@ -1920,15 +1920,9 @@ function autopilotCard(ap) {
   const sgn = (x) => `${x >= 0 ? "+" : "−"}${f1(Math.abs(x))}`;
   const num = (x) => Number(x).toLocaleString(LOC);
   const top = (r, n) => { const x = (100 * r) / n; return x < 1 ? x.toFixed(2) : x < 10 ? x.toFixed(1) : Math.round(x); };
+  // the model's standing shows only in the header (its position after the latest ranked round); the
+  // per-round rank column is dropped — only the latest round's board can be verified against the owner's
   const ranked = done.filter((r) => r.rank != null).slice(-1)[0];
-  // ▲ green: up the standings since the last ranked round, ▼ red: down (a smaller rank is better)
-  const rankMove = (r, before) => {
-    const prev = before.filter((x) => x.rank != null).slice(-1)[0];
-    if (!prev || prev.rank === r.rank) return "";
-    const up = r.rank < prev.rank;
-    return ` <span class="${up ? "up" : "down"}" title="${up ? L("άνοδος", "up") : L("πτώση", "down")} ${num(Math.abs(prev.rank - r.rank))} ${L("θέσεων", "places")}">${up ? "▲" : "▼"}</span>`;
-  };
-  const ranks = done.some((r) => r.rank != null);
   let h = `<div class="card"><h2>${L("Autopilot: μια ομάδα που κάνει μόνο ό,τι προτείνουμε", "Autopilot: a team that does only what we propose")} ${ii("ap")}</h2>`;
   if (done.length) {
     h += `<div class="kpis"><div class="kpi"><b>${f1(ap.total.pts)}</b><span>${L("points σε", "points in")} ${done.length} ${done.length === 1 ? "Round" : "Rounds"}</span></div>
@@ -1936,12 +1930,11 @@ function autopilotCard(ap) {
       ${vs.length ? `<div class="kpi"><b class="${diff >= 0 ? "up" : "down"}">${sgn(diff / vs.length)}</b><span>${L("ανά Round vs μέσο manager", "per Round vs average manager")}</span></div>` : ""}
       ${mine ? `<div class="kpi"><b>${f1(done.reduce((a, r) => a + (r.my_pts ?? 0), 0))}</b><span>${L("η ομάδα σου", "your team")}</span></div>` : ""}</div>
       <div class="tablewrap"><table class="fit"><thead><tr><th>${L("Αγων.", "Round")}</th><th class="num">xFPT${ii("ap_x")}</th><th class="num">Points${ii("ap_pts")}</th><th class="num">${L("11 παίκτες", "11 players")}${ii("ap_raw")}</th>
-        <th class="num">${L("Μέσος manager", "Avg manager")}${ii("ap_avg")}</th><th class="num">${L("Διαφορά", "Diff")}</th>${ranks ? `<th class="num">${L("Θέση", "Rank")}${ii("ap_rank")}</th>` : ""}${mine ? `<th class="num">${L("Εσύ", "You")}</th>` : ""}</tr></thead><tbody>
-      ${done.map((r, i) => `<tr><td>R${r.round}</td><td class="num">${r.x_total != null ? f1(r.x_total) : "–"}</td>
+        <th class="num">${L("Μέσος manager", "Avg manager")}${ii("ap_avg")}</th><th class="num">${L("Διαφορά", "Diff")}</th>${mine ? `<th class="num">${L("Εσύ", "You")}</th>` : ""}</tr></thead><tbody>
+      ${done.slice().reverse().map((r) => `<tr><td>R${r.round}</td><td class="num">${r.x_total != null ? f1(r.x_total) : "–"}</td>
         <td class="num"><b class="${r.x_total == null ? "" : r.pts >= r.x_total ? "up" : "down"}">${f1(r.pts)}</b></td><td class="num">${f1(r.raw)}</td>
         <td class="num">${r.avg_raw != null ? f1(r.avg_raw) : "–"}</td>
         <td class="num ${r.avg_raw == null ? "" : r.raw >= r.avg_raw ? "up" : "down"}">${r.avg_raw != null ? sgn(r.raw - r.avg_raw) : "–"}</td>
-        ${ranks ? `<td class="num">${r.rank != null ? `#${num(r.rank)}${rankMove(r, done.slice(0, i))}` : "–"}</td>` : ""}
         ${mine ? `<td class="num">${r.my_pts != null ? f1(r.my_pts) : "–"}</td>` : ""}</tr>`).join("")}</tbody></table></div>
       `;
   } else {
