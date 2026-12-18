@@ -187,6 +187,19 @@ def test_ranks_the_round_just_finished_once(monkeypatch):
     assert len(calls) == n                                           # never ranked again
 
 
+def test_a_round_frozen_without_a_rank_is_retried(monkeypatch):
+    # the round was ranked while no board matched (frozen rank=None); once a board reproduces the owner's
+    # position it must be retried, not left blank forever — but a round with a real rank stays frozen.
+    totals = [300.0 - i for i in range(300)]
+    fake_standings(monkeypatch, totals)
+    done = [{"round": 1, "pts": 100.0, "rank_cal": True, "rank_final": True, "rank": 40},
+            {"round": 2, "pts": 150.5, "rank_cal": True, "rank_final": True, "rank": None}]
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 2, "my_total": 280.0, "my_position": 21}
+    autopilot._rank(done, ov)
+    assert done[0]["rank"] == 40                                     # a real rank stays frozen (not re-ranked)
+    assert done[1]["rank"] == 51                                     # the blank one is filled in now
+
+
 def test_between_turns_swaps_a_flop_for_a_later_player_and_moves_the_armband():
     """T1 -> T2 as for the owner's team: a T1 starter who flopped drops to the bench for a T2 bench
     player; the armband moves only to a player who hasn't played; the played can't come back in."""

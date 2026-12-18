@@ -180,13 +180,16 @@ def _rank(done: list[dict], overall: dict) -> None:
     """The position the autopilot's season total would have in the game's general classification after
     the round just finished (overall: {id, teams, matchday_id, round, my_total} of that round), and the
     owner's for comparison (my_rank: personal edition only). Once per round from the final standings;
-    the game's standings of a past matchday are fixed, so an earlier round is never ranked again."""
+    the game's standings of a past matchday are fixed, so an earlier round is never ranked again — except
+    a round left without a rank (board unreachable then) is retried while it is still the finished one."""
     total = 0.0
     for e in done:
         total += e["pts"]
-        # only the round the standings are for; redone every run until final, then frozen — but a round
-        # ranked by the old (pre-calibration) code is recomputed once (no rank_cal marker yet)
-        if e["round"] != overall.get("round") or (e.get("rank_cal") and e.get("rank_final", True)):
+        # only the round the standings are for; redone every run until final, then frozen — but recompute
+        # a round the old (pre-calibration) code ranked (no rank_cal marker), and retry one frozen with no
+        # rank at all (its board may not have matched then but does now; the standings are fixed)
+        if e["round"] != overall.get("round") or (
+                e.get("rank_cal") and e.get("rank_final", True) and e.get("rank") is not None):
             continue
         try:
             e["teams"] = overall["teams"]
