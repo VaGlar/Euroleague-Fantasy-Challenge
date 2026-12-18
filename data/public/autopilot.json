@@ -2552,7 +2552,18 @@
    "teams": 514397,
    "rank_final": true,
    "rank_cal": true,
-   "rank": 31012
+   "rank": 31012,
+   "rank_probe": {
+    "my_total": 2655.4,
+    "my_pos": 28947,
+    "boards": {
+     "1544": 28841,
+     "17": 1,
+     "1545": 32984,
+     "18": 1,
+     "None": "err:HTTPError"
+    }
+   }
   },
   {
    "round": 18,
@@ -2702,17 +2713,6 @@
    "bank": 0.0,
    "squad": [
     {
-     "id": 3850,
-     "price": 14.9,
-     "position": "Guard",
-     "person_id": "007027",
-     "name": "MALEDON, THEO",
-     "team": "MAD",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 20.9
-    },
-    {
      "id": 3903,
      "price": 17.1,
      "position": "Guard",
@@ -2720,8 +2720,19 @@
      "name": "BRYANT, ELIJAH",
      "team": "HTA",
      "role": "5άδα",
+     "captain": true,
+     "x_now": 21.9
+    },
+    {
+     "id": 3850,
+     "price": 14.9,
+     "position": "Guard",
+     "person_id": "007027",
+     "name": "MALEDON, THEO",
+     "team": "MAD",
+     "role": "5άδα",
      "captain": false,
-     "x_now": 20.8
+     "x_now": 20.3
     },
     {
      "id": 3843,
@@ -2823,8 +2834,8 @@
      "x_now": 2.8
     }
    ],
-   "x_total": 141.8,
-   "decided_at": "2026-12-18T14:13+00:00"
+   "x_total": 143.3,
+   "decided_at": "2026-12-18T16:04+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2835,5 +2846,17 @@
   "raw": 2089.5,
   "avg_raw": 1723.4
  },
- "generated": "2026-12-18T14:13:52.548053+00:00"
+ "generated": "2026-12-18T16:04:05.090643+00:00",
+ "rank_probe": {
+  "my_total": 2655.4,
+  "my_pos": 28947,
+  "teams": 514543,
+  "boards": {
+   "1544": 10994,
+   "17": 1,
+   "1545": 64917,
+   "18": 1,
+   "None": "err:HTTPError"
+  }
+ }
 }

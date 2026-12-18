@@ -6122,7 +6122,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 3770,012201,Chima,Moneke,RED,Forward,14.4,18,False,1.0,,5.4
 3765,005985,Mike,James,IST,Guard,14.3,18,True,0.0,,0.4
 3857,012788,Dan,Oturu,HTA,Center,14.1,18,False,1.0,,4.1
-7201,011286,Dwayne,Bacon,DUB,Forward,14.1,18,False,1.0,,16.1
+7201,011286,Dwayne,Bacon,DUB,Forward,14.1,18,False,1.0,,16.0
 3793,013363,Jordan,Nwora,RED,Forward,14.0,18,False,1.0,,10.5
 3805,012774,Kendrick,Nunn,PAN,Guard,14.0,18,False,1.0,,10.9
 3887,007975,Sylvain,Francisco,PAN,Guard,13.8,18,False,0.5,,7.5
@@ -6170,7 +6170,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 11547,014737,Wendell,Moore,VIR,Guard,10.6,18,False,1.0,,1.2
 3884,010545,Neal,Sako,PAM,Center,10.5,18,False,1.0,,1.4
 3885,001869,Georgios,Bartzokas,OLY,Head Coach,10.4,18,False,1.0,,4.1
-3898,004554,Ante,Zizic,BES,Center,10.4,18,False,0.5,,0.9
+3898,004554,Ante,Zizic,BES,Center,10.4,18,True,0.0,,0.9
 7269,013278,Austin,Wiley,MUN,Center,10.4,18,False,1.0,,0.2
 8730,011284,Kenneth,Faried,BAS,Center,10.3,18,False,0.5,,0.5
 11511,014735,Chris,Duarte,BAS,Guard,10.3,18,False,1.0,,1.6
@@ -6181,7 +6181,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 8815,014213,Cameron,Payne,IST,Guard,10.0,18,False,1.0,,2.8
 3868,WBC,Zeljko,Obradovic,PAN,Head Coach,9.9,18,False,1.0,,7.6
 7197,014127,Oshae,Brissett,TEL,Forward,9.8,18,False,1.0,,0.7
-7346,011579,Zacharie,Perrin,BAS,Center,9.8,18,False,1.0,,6.8
+7346,011579,Zacharie,Perrin,BAS,Center,9.8,18,True,0.0,,6.8
 11517,015162,Tyty,Washington,ASV,Guard,9.8,18,False,1.0,,0.7
 11527,015168,Tj,Warren,PRS,Forward,9.8,18,False,1.0,,0.9
 13930,015396,Christian,Koloko,RED,Center,9.8,18,False,1.0,,3.0
@@ -6317,7 +6317,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 3826,006591,Frank,Ntilikina,PRS,Guard,6.4,18,False,1.0,,1.2
 3883,007201,Johannes,Voigtmann,MUN,Center,6.4,18,False,1.0,,0.8
 3943,007973,Joan,Penarroya,PAR,Head Coach,6.4,18,False,1.0,,6.5
-11558,015142,Justin,Minaya,BAR,Forward,6.4,18,False,0.5,,0.3
+11558,015142,Justin,Minaya,BAR,Forward,6.4,18,True,0.0,,0.3
 4006,009314,Mantas,Sernius,ZAL,Head Coach,6.3,18,False,1.0,,5.0
 4167,013284,Ish,Wainright,HTA,Forward,6.3,18,False,1.0,,2.4
 3909,003516,Aleksander,Sekulic,BAR,Head Coach,6.2,18,False,1.0,,2.0
@@ -6399,7 +6399,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 4012,001518,Giampaolo,Ricci,MIL,Forward,4.2,18,False,1.0,,7.4
 11498,014731,Davion,Mintz,DUB,Guard,4.2,18,True,0.0,,0.2
 11523,015398,Shane,Hunter,TEL,Center,4.2,18,False,1.0,,0.6
-3933,013373,Leopold,Cavaliere,PRS,Forward,4.1,18,False,1.0,,5.4
+3933,013373,Leopold,Cavaliere,PRS,Forward,4.1,18,False,1.0,,5.3
 3947,003048,Bryant,Dunston,OLY,Center,4.1,18,False,1.0,,2.5
 4215,F4215,Max,Heidegger,HTA,Guard,4.1,18,False,1.0,,0.3
 4546,006904,Joel,Ayayi,PRS,Guard,4.1,18,False,1.0,,1.9
@@ -6417,7 +6417,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 4000,002969,Melih,Mahmutoglu,ULK,Guard,4.0,18,False,1.0,,2.3
 4005,000229,Edwin,Jackson,ASV,Forward,4.0,18,False,1.0,,7.2
 4007,006372,Erkan,Yilmaz,IST,Forward,4.0,18,False,1.0,,1.6
-4008,003091,Metecan,Birsen,BES,Forward,4.0,18,False,0.5,,0.9
+4008,003091,Metecan,Birsen,BES,Forward,4.0,18,True,0.0,,0.9
 4013,005670,Diego,Flaccadori,MIL,Guard,4.0,18,False,1.0,,1.0
 4014,003550,Tony,Parker,ASV,Head Coach,4.0,18,False,1.0,,1.6
 4016,011816,Nicola,Akele,MIL,Forward,4.0,18,False,1.0,,2.0
