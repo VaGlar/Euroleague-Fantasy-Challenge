@@ -1,0 +1,261 @@
+{
+ "note": "recheck 18/12/2026 at R17 (2026 played through R17 + partial R18)",
+ "2025_anchor_fit_upto16": {
+  "test_rounds": [
+   17,
+   38
+  ],
+  "n_test": 5188,
+  "prev_only": {
+   "mae": 5.32,
+   "spearman": 0.541,
+   "top20_hit": 0.291,
+   "n": 5188,
+   "fp_mae_dressed": 5.624,
+   "squad_per_round": 144.5,
+   "coef": {
+    "calib": -0.036,
+    "pos": 0.111,
+    "pace": 0.993,
+    "margin": 0.038,
+    "blowout": 0.038,
+    "home": 0.029
+   }
+  },
+  "prev+cur_x1": {
+   "mae": 5.309,
+   "spearman": 0.542,
+   "top20_hit": 0.302,
+   "n": 5188,
+   "fp_mae_dressed": 5.613,
+   "squad_per_round": 148.4,
+   "coef": {
+    "calib": -0.046,
+    "pos": 0.242,
+    "pace": 0.58,
+    "margin": 0.016,
+    "blowout": 0.028,
+    "home": 0.042
+   },
+   "vs_prev_only": {
+    "mae": -0.011,
+    "spearman": 0.001,
+    "squad_per_round": 3.9
+   }
+  },
+  "prev+cur_x2": {
+   "mae": 5.306,
+   "spearman": 0.542,
+   "top20_hit": 0.3,
+   "n": 5188,
+   "fp_mae_dressed": 5.61,
+   "squad_per_round": 149.8,
+   "coef": {
+    "calib": -0.048,
+    "pos": 0.289,
+    "pace": 0.435,
+    "margin": 0.005,
+    "blowout": 0.019,
+    "home": 0.048
+   },
+   "vs_prev_only": {
+    "mae": -0.014,
+    "spearman": 0.001,
+    "squad_per_round": 5.3
+   }
+  },
+  "prev+cur_x3": {
+   "mae": 5.304,
+   "spearman": 0.541,
+   "top20_hit": 0.302,
+   "n": 5188,
+   "fp_mae_dressed": 5.608,
+   "squad_per_round": 149.8,
+   "coef": {
+    "calib": -0.048,
+    "pos": 0.312,
+    "pace": 0.365,
+    "margin": -0.002,
+    "blowout": 0.011,
+    "home": 0.052
+   },
+   "vs_prev_only": {
+    "mae": -0.016,
+    "spearman": 0.0,
+    "squad_per_round": 5.3
+   }
+  }
+ },
+ "2026_refit_upto16_test_R17plus": {
+  "test_rounds": [
+   17,
+   18
+  ],
+  "n_test": 335,
+  "prev_only": {
+   "mae": 5.444,
+   "spearman": 0.592,
+   "top20_hit": 0.4,
+   "n": 335,
+   "fp_mae_dressed": 5.787,
+   "squad_per_round": 136.8,
+   "coef": {
+    "calib": -0.025,
+    "pos": 0.487,
+    "pace": 0.502,
+    "margin": -0.003,
+    "blowout": -0.037,
+    "home": 0.045
+   }
+  },
+  "prev+cur_x1": {
+   "mae": 5.445,
+   "spearman": 0.591,
+   "top20_hit": 0.4,
+   "n": 335,
+   "fp_mae_dressed": 5.787,
+   "squad_per_round": 133.0,
+   "coef": {
+    "calib": -0.037,
+    "pos": 0.555,
+    "pace": 0.919,
+    "margin": 0.006,
+    "blowout": -0.04,
+    "home": 0.036
+   },
+   "vs_prev_only": {
+    "mae": 0.001,
+    "spearman": -0.001,
+    "squad_per_round": -3.8
+   }
+  },
+  "prev+cur_x2": {
+   "mae": 5.447,
+   "spearman": 0.59,
+   "top20_hit": 0.4,
+   "n": 335,
+   "fp_mae_dressed": 5.788,
+   "squad_per_round": 133.0,
+   "coef": {
+    "calib": -0.044,
+    "pos": 0.591,
+    "pace": 1.192,
+    "margin": 0.01,
+    "blowout": -0.039,
+    "home": 0.032
+   },
+   "vs_prev_only": {
+    "mae": 0.003,
+    "spearman": -0.002,
+    "squad_per_round": -3.8
+   }
+  },
+  "prev+cur_x3": {
+   "mae": 5.449,
+   "spearman": 0.589,
+   "top20_hit": 0.4,
+   "n": 335,
+   "fp_mae_dressed": 5.79,
+   "squad_per_round": 133.0,
+   "coef": {
+    "calib": -0.05,
+    "pos": 0.614,
+    "pace": 1.388,
+    "margin": 0.011,
+    "blowout": -0.038,
+    "home": 0.029
+   },
+   "vs_prev_only": {
+    "mae": 0.005,
+    "spearman": -0.003,
+    "squad_per_round": -3.8
+   }
+  }
+ },
+ "2026_refit_upto9_test_R10_18": {
+  "test_rounds": [
+   10,
+   18
+  ],
+  "n_test": 1999,
+  "prev_only": {
+   "mae": 5.431,
+   "spearman": 0.497,
+   "top20_hit": 0.328,
+   "n": 1999,
+   "fp_mae_dressed": 5.766,
+   "squad_per_round": 141.2,
+   "coef": {
+    "calib": -0.025,
+    "pos": 0.487,
+    "pace": 0.502,
+    "margin": -0.003,
+    "blowout": -0.037,
+    "home": 0.045
+   }
+  },
+  "prev+cur_x1": {
+   "mae": 5.427,
+   "spearman": 0.496,
+   "top20_hit": 0.328,
+   "n": 1999,
+   "fp_mae_dressed": 5.763,
+   "squad_per_round": 139.4,
+   "coef": {
+    "calib": -0.028,
+    "pos": 0.51,
+    "pace": 1.093,
+    "margin": 0.009,
+    "blowout": -0.064,
+    "home": 0.038
+   },
+   "vs_prev_only": {
+    "mae": -0.004,
+    "spearman": -0.001,
+    "squad_per_round": -1.8
+   }
+  },
+  "prev+cur_x2": {
+   "mae": 5.427,
+   "spearman": 0.495,
+   "top20_hit": 0.328,
+   "n": 1999,
+   "fp_mae_dressed": 5.762,
+   "squad_per_round": 139.8,
+   "coef": {
+    "calib": -0.032,
+    "pos": 0.522,
+    "pace": 1.529,
+    "margin": 0.015,
+    "blowout": -0.078,
+    "home": 0.033
+   },
+   "vs_prev_only": {
+    "mae": -0.004,
+    "spearman": -0.002,
+    "squad_per_round": -1.4
+   }
+  },
+  "prev+cur_x3": {
+   "mae": 5.427,
+   "spearman": 0.494,
+   "top20_hit": 0.328,
+   "n": 1999,
+   "fp_mae_dressed": 5.763,
+   "squad_per_round": 143.7,
+   "coef": {
+    "calib": -0.036,
+    "pos": 0.529,
+    "pace": 1.868,
+    "margin": 0.02,
+    "blowout": -0.087,
+    "home": 0.03
+   },
+   "vs_prev_only": {
+    "mae": -0.004,
+    "spearman": -0.003,
+    "squad_per_round": 2.5
+   }
+  }
+ }
+}
