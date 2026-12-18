@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:51:38.634098+00:00",
+ "generated": "2026-12-18T14:13:53.749609+00:00",
  "season": 2026,
  "round": 18,
  "turns": [
@@ -1054,7 +1054,7 @@
    "price": 17.1,
    "status": null,
    "f_position": "Guard",
-   "popularity": 15.9,
+   "popularity": 15.8,
    "avail_game": 1.0,
    "injured": false,
    "prior": null,
@@ -19008,7 +19008,7 @@
    "price": 6.0,
    "status": null,
    "f_position": "Forward",
-   "popularity": 0.9,
+   "popularity": 0.8,
    "avail_game": 0.0,
    "injured": true,
    "prior": null,
