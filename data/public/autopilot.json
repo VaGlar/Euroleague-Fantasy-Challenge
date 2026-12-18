@@ -2705,13 +2705,27 @@
      "captain": null,
      "at": "2026-12-18T12:50+00:00"
     }
-   }
+   },
+   "pts": 124.8,
+   "raw": 98.1,
+   "avg_raw": 116.1
   },
   {
    "round": 19,
-   "trades": 7,
+   "trades": 6,
    "bank": 0.0,
    "squad": [
+    {
+     "id": 3843,
+     "price": 17.1,
+     "position": "Center",
+     "person_id": "012878",
+     "name": "WRIGHT, MOSES",
+     "team": "MIL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 24.7
+    },
     {
      "id": 3903,
      "price": 17.1,
@@ -2721,7 +2735,7 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 21.9
+     "x_now": 20.3
     },
     {
      "id": 3850,
@@ -2732,29 +2746,7 @@
      "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 20.3
-    },
-    {
-     "id": 3843,
-     "price": 17.1,
-     "position": "Center",
-     "person_id": "012878",
-     "name": "WRIGHT, MOSES",
-     "team": "MIL",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 20.0
-    },
-    {
-     "id": 7424,
-     "price": 13.5,
-     "position": "Center",
-     "person_id": "014108",
-     "name": "DIARRA, ALIOU",
-     "team": "VIR",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 16.7
+     "x_now": 19.6
     },
     {
      "id": 7221,
@@ -2765,18 +2757,29 @@
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 14.9
+     "x_now": 17.8
     },
     {
-     "id": 11517,
-     "price": 9.8,
-     "position": "Guard",
-     "person_id": "015162",
-     "name": "WASHINGTON JR, TYTY",
-     "team": "ASV",
+     "id": 7424,
+     "price": 13.5,
+     "position": "Center",
+     "person_id": "014108",
+     "name": "DIARRA, ALIOU",
+     "team": "VIR",
      "role": "5άδα",
      "captain": false,
-     "x_now": 13.2
+     "x_now": 17.3
+    },
+    {
+     "id": 11547,
+     "price": 10.6,
+     "position": "Guard",
+     "person_id": "014737",
+     "name": "MOORE, WENDELL",
+     "team": "VIR",
+     "role": "6ος",
+     "captain": false,
+     "x_now": 14.2
     },
     {
      "id": 3938,
@@ -2787,18 +2790,29 @@
      "team": "RED",
      "role": "coach",
      "captain": false,
-     "x_now": 11.0
+     "x_now": 13.6
     },
     {
-     "id": 7230,
-     "price": 5.0,
+     "id": 3950,
+     "price": 4.2,
      "position": "Forward",
-     "person_id": "003527",
-     "name": "ABASS, AWUDU",
-     "team": "VIR",
+     "person_id": "004007",
+     "name": "DOBRIC, OGNJEN",
+     "team": "RED",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 6.0
+     "x_now": 4.5
+    },
+    {
+     "id": 11541,
+     "price": 4.8,
+     "position": "Guard",
+     "person_id": "014741",
+     "name": "CARDENAS, ALVARO",
+     "team": "PAM",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 4.2
     },
     {
      "id": 3936,
@@ -2812,41 +2826,30 @@
      "x_now": 4.2
     },
     {
-     "id": 11541,
-     "price": 4.8,
-     "position": "Guard",
-     "person_id": "014741",
-     "name": "CARDENAS, ALVARO",
-     "team": "PAM",
-     "role": "6ος",
-     "captain": false,
-     "x_now": 4.1
-    },
-    {
-     "id": 4005,
+     "id": 4061,
      "price": 4.0,
      "position": "Forward",
-     "person_id": "000229",
-     "name": "JACKSON, EDWIN",
-     "team": "ASV",
+     "person_id": "008084",
+     "name": "MANTZOUKAS, ELEFTHERIOS",
+     "team": "PAN",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 2.8
+     "x_now": 3.6
     }
    ],
-   "x_total": 143.3,
-   "decided_at": "2026-12-18T16:04+00:00"
+   "x_total": 156.2,
+   "decided_at": "2026-12-18T23:10+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
  "start_round": 1,
  "total": {
-  "rounds": 17,
-  "pts": 2381.1,
-  "raw": 2089.5,
-  "avg_raw": 1723.4
+  "rounds": 18,
+  "pts": 2505.9,
+  "raw": 2187.6,
+  "avg_raw": 1839.5
  },
- "generated": "2026-12-18T16:04:05.090643+00:00",
+ "generated": "2026-12-18T23:10:19.552887+00:00",
  "rank_probe": {
   "my_total": 2655.4,
   "my_pos": 28947,

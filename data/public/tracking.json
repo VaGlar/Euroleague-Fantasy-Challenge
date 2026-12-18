@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:04:02.423855+00:00",
+ "generated": "2026-12-18T23:10:17.101006+00:00",
  "rounds": [
   {
    "round": 1,
@@ -139,27 +139,27 @@
   },
   {
    "round": 18,
-   "n": 72,
-   "mae_model": 7.13,
-   "mae_naive": 7.18,
-   "spearman": 0.47,
-   "top20": 0.45
+   "n": 184,
+   "mae_model": 6.54,
+   "mae_naive": 6.8,
+   "spearman": 0.371,
+   "top20": 0.35
   }
  ],
  "total": {
-  "n": 2989,
-  "mae_model": 6.73,
-  "mae_naive": 7.14,
+  "n": 3101,
+  "mae_model": 6.71,
+  "mae_naive": 7.12,
   "spearman": 0.328,
-  "top20": 0.328
+  "top20": 0.322
  },
  "experts": [
   {
    "source": "Basketball Sphere – Fantasy",
-   "n": 207,
+   "n": 217,
    "actual": 12.8,
-   "model": 11.7,
-   "diff": 1.1
+   "model": 11.8,
+   "diff": 1.0
   },
   {
    "source": "EuroBallin (Substack)",
@@ -170,10 +170,10 @@
   },
   {
    "source": "EuroLeague Fantasy Tips (official)",
-   "n": 237,
-   "actual": 14.0,
+   "n": 252,
+   "actual": 13.8,
    "model": 12.0,
-   "diff": 1.9
+   "diff": 1.8
   }
  ],
  "lineups": [],
