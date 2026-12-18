@@ -2549,10 +2549,10 @@
    "pts": 162.2,
    "raw": 147.8,
    "avg_raw": 110.6,
-   "teams": 509959,
+   "teams": 514397,
    "rank_final": true,
    "rank_cal": true,
-   "rank": null
+   "rank": 31012
   },
   {
    "round": 18,
@@ -2577,7 +2577,7 @@
      "person_id": "011579",
      "name": "PERRIN, ZACHARIE",
      "team": "BAS",
-     "role": "5άδα",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 20.8
     },
@@ -2632,7 +2632,7 @@
      "person_id": "008325",
      "name": "KAMENJAS, KENAN",
      "team": "BAS",
-     "role": "6ος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 13.2
     },
@@ -2643,7 +2643,7 @@
      "person_id": "007464",
      "name": "PARRA, JOEL",
      "team": "BAR",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
      "x_now": 11.5
     },
@@ -2686,32 +2686,21 @@
    "moves": {
     "2": {
      "in": [
-      4094
+      3973
      ],
      "out": [
-      11541
+      7346
      ],
      "captain": null,
-     "at": "2026-12-17T23:08+00:00"
+     "at": "2026-12-18T12:50+00:00"
     }
    }
   },
   {
    "round": 19,
-   "trades": 4,
+   "trades": 7,
    "bank": 0.0,
    "squad": [
-    {
-     "id": 3903,
-     "price": 17.1,
-     "position": "Guard",
-     "person_id": "009846",
-     "name": "BRYANT, ELIJAH",
-     "team": "HTA",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 21.9
-    },
     {
      "id": 3850,
      "price": 14.9,
@@ -2720,16 +2709,16 @@
      "name": "MALEDON, THEO",
      "team": "MAD",
      "role": "5άδα",
-     "captain": false,
-     "x_now": 21.3
+     "captain": true,
+     "x_now": 20.9
     },
     {
-     "id": 7346,
-     "price": 9.8,
-     "position": "Center",
-     "person_id": "011579",
-     "name": "PERRIN, ZACHARIE",
-     "team": "BAS",
+     "id": 3903,
+     "price": 17.1,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
      "role": "5άδα",
      "captain": false,
      "x_now": 20.8
@@ -2746,15 +2735,15 @@
      "x_now": 20.0
     },
     {
-     "id": 3793,
-     "price": 14.0,
-     "position": "Forward",
-     "person_id": "013363",
-     "name": "NWORA, JORDAN",
-     "team": "RED",
+     "id": 7424,
+     "price": 13.5,
+     "position": "Center",
+     "person_id": "014108",
+     "name": "DIARRA, ALIOU",
+     "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 17.1
+     "x_now": 16.7
     },
     {
      "id": 7221,
@@ -2768,6 +2757,17 @@
      "x_now": 14.9
     },
     {
+     "id": 11517,
+     "price": 9.8,
+     "position": "Guard",
+     "person_id": "015162",
+     "name": "WASHINGTON JR, TYTY",
+     "team": "ASV",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 13.2
+    },
+    {
      "id": 3938,
      "price": 6.6,
      "position": "Head Coach",
@@ -2777,6 +2777,17 @@
      "role": "coach",
      "captain": false,
      "x_now": 11.0
+    },
+    {
+     "id": 7230,
+     "price": 5.0,
+     "position": "Forward",
+     "person_id": "003527",
+     "name": "ABASS, AWUDU",
+     "team": "VIR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 6.0
     },
     {
      "id": 3936,
@@ -2801,30 +2812,19 @@
      "x_now": 4.1
     },
     {
-     "id": 4061,
+     "id": 4005,
      "price": 4.0,
      "position": "Forward",
-     "person_id": "008084",
-     "name": "MANTZOUKAS, ELEFTHERIOS",
-     "team": "PAN",
+     "person_id": "000229",
+     "name": "JACKSON, EDWIN",
+     "team": "ASV",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 3.8
-    },
-    {
-     "id": 3971,
-     "price": 4.5,
-     "position": "Guard",
-     "person_id": "004761",
-     "name": "MARINKOVIC, VANJA",
-     "team": "PAR",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 3.8
+     "x_now": 2.8
     }
    ],
-   "x_total": 151.2,
-   "decided_at": "2026-12-18T05:07+00:00"
+   "x_total": 141.8,
+   "decided_at": "2026-12-18T12:50+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2835,5 +2835,5 @@
   "raw": 2089.5,
   "avg_raw": 1723.4
  },
- "generated": "2026-12-18T05:08:26.553793+00:00"
+ "generated": "2026-12-18T12:51:37.553265+00:00"
 }
