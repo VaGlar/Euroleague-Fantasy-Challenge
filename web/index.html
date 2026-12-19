@@ -1204,11 +1204,13 @@ function playersMore(on) {
   $("#fmore").checked = on;
 }
 const PREFERS_REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
-// FLIP: on a re-sort or filter, measure where each row is, re-render, then slide it from its old place to
-// the new one. Only rows that moved and are near the viewport animate, so a big reorder stays cheap.
-function renderPlayers() {
+// FLIP: on a re-sort, measure where each row is, re-render, then slide it from its old place to the new
+// one. Only rows that moved and are near the viewport animate, so a big reorder stays cheap. Only re-sorts
+// pass flip=true; filter/search re-renders skip it (rows mostly leave rather than move, and animating on
+// every keystroke thrashes and can swallow a tap on a row that is still settling).
+function renderPlayers(flip) {
   const sel = "#ptable tbody tr[data-pid], #plist .pcard[data-pid]";
-  if (PREFERS_REDUCED) { renderPlayersBody(); return; }
+  if (!flip || PREFERS_REDUCED) { renderPlayersBody(); return; }
   const first = new Map();
   document.querySelectorAll(sel).forEach((el) => {
     const c = el.closest("#ptable, #plist"); const r = el.getBoundingClientRect();
@@ -1274,7 +1276,7 @@ function renderPlayersBody() {
       ${hasPrice ? `<td class="num c-price">${f1(r.price)}</td><td class="num c-price_chg">${chg(r.price_chg) || "–"}</td><td class="num c-popularity">${pop(r) || "–"}</td><td class="num c-value">${r.value == null ? "–" : r.value.toFixed(2)}</td>` : ""}</tr>`).join("") + "</tbody>";
   $("#ptable").querySelectorAll("th").forEach((th) => th.onclick = () => {
     const k = th.dataset.k; if (k === "spark") return;   // the form sparkline isn't a sortable value
-    sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers();
+    sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers(true);
   });
   $("#plist").innerHTML = rows.slice(0, 150).map((r) => `<div class="pcard" data-pid="${esc(r.person_id)}" style="${tcol(r.team)}">
     <div class="pn">${cbox(r)}${wstar(r)}${esc(nm(r.name))}${avb(r)}${newb(r)}${exb(r)}${dol(r)}</div>
@@ -2386,9 +2388,9 @@ const MOVE_WAIT_MS = 4000;
     .forEach((t) => $("#fteam").insertAdjacentHTML("beforeend", `<option value="${esc(t)}">${esc(tc(t))}</option>`));
   p.turns.forEach((t) => $("#fturn").insertAdjacentHTML("beforeend", `<option value="${t.turn}">Turn ${t.turn} (${t.date})</option>`));
   loadFilters();
-  FILTERS.forEach((id) => $("#" + id).addEventListener("input", renderPlayers));
+  FILTERS.forEach((id) => $("#" + id).addEventListener("input", () => renderPlayers()));
   $("#fsearch").addEventListener("focus", (e) => searchToTop(e.target));
-  $("#fsort").addEventListener("input", () => { sortKey = $("#fsort").value; sortDir = -1; renderPlayers(); });
+  $("#fsort").addEventListener("input", () => { sortKey = $("#fsort").value; sortDir = -1; renderPlayers(true); });
   // the panel: «Φίλτρα» opens it; ×, «Δες … παίκτες», the backdrop or Escape close it
   $("#fopen").onclick = () => filtersOpen(true);
   $("#fclose").onclick = $("#fapply").onclick = () => filtersOpen(false);
