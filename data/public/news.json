@@ -118,12 +118,12 @@
    "report": false
   },
   {
-   "title": "Fantasy winners and losers: Carlik Jones, Isaac Bonga shine in Round 16",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fantasy-winners-and-losers-carlik-jones-isaac-bonga-shine-in-round-16/",
-   "date": "2026-12-11T23:40:00+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
+   "title": "Barcelona’s Juan Nunez fits San Antonio Spurs future plans",
+   "url": "https://www.eurohoops.net/en/nba-news/2052252/juan-nunez-nba-update-san-antonio-spurs-barcelona/",
+   "date": "2026-12-19T04:15:20+00:00",
+   "source": "Eurohoops",
+   "weight": 1,
+   "fantasy": false,
    "report": false
   },
   {
@@ -131,6 +131,15 @@
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/virtus-keeps-climbing-barcelona-keeps-falling/",
    "date": "2026-12-18T23:02:00+00:00",
    "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ταϊρίκ Τζόουνς: “Ο Μπαρτζώκας ήταν υπομονετικός μαζί μου – Κάνουμε θυσίες για να πετύχουμε”",
+   "url": "https://www.eurohoops.net/el/euroleague-el-2/2052131/tairik-tzoouns-o-bartzokas-itan-ipomonetikos-mazi-mou-kanoume-thisies-gia-na-petichoume/",
+   "date": "2026-12-18T23:00:18+00:00",
+   "source": "Eurohoops (GR)",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -199,15 +208,6 @@
    "report": false
   },
   {
-   "title": "Ταϊρίκ: “Ο Μπαρτζώκας ήταν υπομονετικός μαζί μου – Κάνουμε θυσίες για να πετύχουμε”",
-   "url": "https://www.eurohoops.net/el/euroleague-el-2/2052131/tairik-tzoouns-o-bartzokas-itan-ipomonetikos-mazi-mou-kanoume-thisies-gia-na-petichoume/",
-   "date": "2026-12-18T22:32:18+00:00",
-   "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Tyler Dorsey suspended again indefinitely and summoned to disciplinary proceedings",
    "url": "https://www.eurohoops.net/en/euroleague/2052176/tyler-dorsey-suspended-again-indefinitely-and-summoned-to-disciplinary-proceedings/",
    "date": "2026-12-18T22:28:29+00:00",
@@ -262,7 +262,7 @@
    "report": false
   },
   {
-   "title": "Βίρτους: Υποχρέωσε την Μπαρτσελόνα σε… ιστορικό χαμηλό επτά σερί ηττών!",
+   "title": "H Βίρτους υποχρέωσε την Μπαρτσελόνα σε… ιστορικό χαμηλό επτά σερί ηττών!",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2052122/virtous-ipochreose-tin-bartselona-se-istoriko-chamilo-epta-seri-itton/",
    "date": "2026-12-18T21:58:42+00:00",
    "source": "Eurohoops (GR)",
@@ -352,7 +352,7 @@
    "report": false
   },
   {
-   "title": "Ανεβασμένη Μπασκόνια προσγείωσε την Παρί με 100άρα",
+   "title": "Ανεβασμένη Μπασκόνια έριξε 100άρα στην Παρί για το 5/5!",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2051968/anevasmeni-baskonia-erixe-100ara-stin-pari/",
    "date": "2026-12-18T21:43:12+00:00",
    "source": "Eurohoops (GR)",
@@ -532,7 +532,7 @@
    "report": false
   },
   {
-   "title": "Φρανσίσκο: MVP, πρώτος σκόρερ και κορυφαίος πασέρ στο “σπίτι” του!",
+   "title": "Φρανσίσκο: Πρώτος σκόρερ με εμφάνιση “τα πάντα ΟΛΑ” στο Μόναχο, όπου πήγε αυθημερόν!",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2052058/fransisko-mvp-protos-skorer-ke-korifeos-paser-sto-spiti-tou/",
    "date": "2026-12-18T21:18:54+00:00",
    "source": "Eurohoops (GR)",
@@ -649,7 +649,7 @@
    "report": false
   },
   {
-   "title": "Κομβικός και… βιονικός Φουρνιέ, παρότι “δεν νομίζω ότι έκανα σπουδαίο παιχνίδι”",
+   "title": "Βιονικός & καθοριστικός Φουρνιέ, παρότι “δε νομίζω ότι έκανα σπουδαίο παιχνίδι”",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2052023/komvikos-ke-vionikos-fournie-paroti-den-nomizo-oti-ekana-spoudeo-pechnidi/",
    "date": "2026-12-18T20:59:11+00:00",
    "source": "Eurohoops (GR)",
@@ -820,7 +820,7 @@
    "report": false
   },
   {
-   "title": "ΑΝΘΕΚΤΙΚΟΣ Ολυμπιακός, πήρε την… κλωτσοπατινάδα με την Παρτιζάν",
+   "title": "ΑΝΘΕΚΤΙΚΟΣ Ολυμπιακός, υπέταξε και την Παρτιζάν κι απολαμβάνει την κορυφή",
    "url": "https://www.eurohoops.net/el/euroleague-el-2/2051903/anthektikos-olimpiakos-ipetaxe-ke-tin-partizan/",
    "date": "2026-12-18T20:31:46+00:00",
    "source": "Eurohoops (GR)",
@@ -937,7 +937,7 @@
    "report": false
   },
   {
-   "title": "EuroLeague roundup: PAO bounces back, Zvezda scores 113, Baskonia crushes Paris",
+   "title": "EuroLeague roundup: PAO bounces back, Zvezda scores 113, 7th straight defeat for Barca, Baskonia crushes Paris",
    "url": "https://www.eurohoops.net/en/euroleague/2051860/euroleague-roundup-milano-prevails-over-efes-for-seventh-win-in-a-row/",
    "date": "2026-12-18T19:49:20+00:00",
    "source": "Eurohoops",
@@ -1018,15 +1018,6 @@
    "report": false
   },
   {
-   "title": "Σα: «Αισθάνομαι άνετα ως οκτάρι και ως δεκάρι, πρέπει να σκοράρω περισσότερο»",
-   "url": "https://www.gazzetta.gr/football/superleague/2596389/sa-aisthanomai-aneta-os-oktari-kai-os-dekari-prepei-na-skoraro",
-   "date": "2026-12-18T21:00:11+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Ολυμπιακός: Ένταση με Ντόρσεϊ – Οι αποδοκιμασίες και η ειρωνική αντίδραση",
    "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296627/olympiakos-entasi-me-ntorsei-oi-apodokimasies-kai-i-eironiki-antidrasi/",
    "date": "2026-12-18T18:37:38+00:00",
@@ -1075,6 +1066,15 @@
    "title": "Ολυμπιακός: «Ακόμη μια φορά απών ο Γιαννακόπουλος – Αναβολή γιατί αρρώστησε ξαφνικά η δικηγόρος του κατηγορουμένου»",
    "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296354/olympiakos-akomi-mia-fora-apon-o-giannakopoulos-anavoli-giati-arrostise-ksafnika-i-dikigoros-tou-katigoroumenou/",
    "date": "2026-12-18T17:33:42+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Μπενφίκα: Ποδοσφαιρική «βιτρίνα» με ελληνικό άρωμα",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/diethnes-podosfairo/article/15296256/mpenfika-podosfairiki-vitrina-me-elliniko-aroma/",
+   "date": "2026-12-18T17:33:34+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
