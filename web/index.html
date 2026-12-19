@@ -651,6 +651,22 @@ html body #mCp .ic { width: 1.25em; height: 1.25em; }
   #ptable .c-pos_dev { display: none; }
   #ptable td:first-child { min-width: 130px; }
 }
+/* skeleton loaders: a soft shimmer while the data loads, replaced on first render */
+.sk { position: relative; overflow: hidden; background: var(--border); border-radius: 6px; }
+.sk::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); animation: sk-sweep 1.3s infinite; }
+:root[data-theme="dark"] .sk::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), transparent); }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .sk::after {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), transparent); } }
+.sk-line { height: 12px; margin: 8px 0; }
+.sk-line.w40 { width: 40%; } .sk-line.w60 { width: 60%; } .sk-line.w80 { width: 80%; }
+.sk-title { height: 16px; width: 45%; margin: 2px 0 12px; }
+.sk-kpi { height: 54px; border-radius: 10px; }
+.sk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; }
+@keyframes sk-sweep { to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .sk::after { animation: none; } }
+/* FLIP: rows slide to their new place when the player list is re-sorted or filtered */
+@media (prefers-reduced-motion: reduce) { .flipping { transition: none !important; } }
 </style>
 </head>
 <body>
@@ -701,7 +717,14 @@ html body #mCp .ic { width: 1.25em; height: 1.25em; }
 <main>
   <div id="a2hsBar" class="a2hs" hidden><span><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> <b>Βάλ' το στην οθόνη σου</b> — ανοίγει σαν εφαρμογή και κρατά την ομάδα σου.
     Κάν' το <b>πριν</b> στήσεις την ομάδα.</span><button type="button" id="a2hsGo">Πώς;</button></div>
-  <section id="today" class="on"></section>
+  <section id="today" class="on"><div class="td-grid" id="todaySk" aria-hidden="true">
+    <div class="card"><div class="sk sk-title"></div><div class="sk sk-grid">
+      <div class="sk sk-kpi"></div><div class="sk sk-kpi"></div><div class="sk sk-kpi"></div></div></div>
+    <div class="card"><div class="sk sk-title"></div>
+      <div class="sk sk-line w80"></div><div class="sk sk-line w60"></div><div class="sk sk-line w80"></div><div class="sk sk-line w40"></div></div>
+    <div class="card"><div class="sk sk-title"></div>
+      <div class="sk sk-line w60"></div><div class="sk sk-line w80"></div><div class="sk sk-line w40"></div></div>
+  </div></section>
   <section id="players">
     <!-- players: search and sort on the page; every filter in one panel (as a shop's), what is on shows as chips -->
     <div class="fbar">
@@ -1180,7 +1203,42 @@ function playersMore(on) {
   $("#players").classList.toggle("more", on);
   $("#fmore").checked = on;
 }
-function renderPlayers() {
+const PREFERS_REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// FLIP: on a re-sort, measure where each row is, re-render, then slide it from its old place to the new
+// one. Only rows that moved and are near the viewport animate, so a big reorder stays cheap. Only re-sorts
+// pass flip=true; filter/search re-renders skip it (rows mostly leave rather than move, and animating on
+// every keystroke thrashes and can swallow a tap on a row that is still settling).
+function renderPlayers(flip) {
+  const sel = "#ptable tbody tr[data-pid], #plist .pcard[data-pid]";
+  if (!flip || PREFERS_REDUCED) { renderPlayersBody(); return; }
+  const first = new Map();
+  document.querySelectorAll(sel).forEach((el) => {
+    const c = el.closest("#ptable, #plist"); const r = el.getBoundingClientRect();
+    if (c && r.width) first.set(c.id + "|" + el.dataset.pid, r);
+  });
+  renderPlayersBody();
+  if (!first.size) return;                        // first paint or tab just filled: nothing to slide from
+  const vh = innerHeight, moved = [];
+  document.querySelectorAll(sel).forEach((el) => {
+    const c = el.closest("#ptable, #plist"); if (!c) return;
+    const o = first.get(c.id + "|" + el.dataset.pid); if (!o) return;
+    const n = el.getBoundingClientRect();
+    const dx = o.left - n.left, dy = o.top - n.top;
+    if ((!dx && !dy) || (o.bottom < 0 && n.bottom < 0) || (o.top > vh && n.top > vh)) return;  // unchanged / off-screen
+    el.style.transform = `translate(${dx}px, ${dy}px)`;
+    el.classList.add("flipping");
+    moved.push(el);
+  });
+  if (!moved.length) return;
+  requestAnimationFrame(() => moved.forEach((el) => {
+    el.style.transition = "transform .32s cubic-bezier(.2,.7,.2,1)";
+    el.style.transform = "";
+    el.addEventListener("transitionend", function te() {
+      el.style.transition = ""; el.classList.remove("flipping"); el.removeEventListener("transitionend", te);
+    }, { once: true });
+  }));
+}
+function renderPlayersBody() {
   const pos = posSel(), team = $("#fteam").value, turn = $("#fturn").value, q = $("#fsearch").value.toLowerCase();
   const healthy = $("#fhealthy").checked, watch = $("#fwatch").checked;
   const turnTeams = turn ? P.turns.find((t) => String(t.turn) === turn).teams : null;
@@ -1218,7 +1276,7 @@ function renderPlayers() {
       ${hasPrice ? `<td class="num c-price">${f1(r.price)}</td><td class="num c-price_chg">${chg(r.price_chg) || "–"}</td><td class="num c-popularity">${pop(r) || "–"}</td><td class="num c-value">${r.value == null ? "–" : r.value.toFixed(2)}</td>` : ""}</tr>`).join("") + "</tbody>";
   $("#ptable").querySelectorAll("th").forEach((th) => th.onclick = () => {
     const k = th.dataset.k; if (k === "spark") return;   // the form sparkline isn't a sortable value
-    sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers();
+    sortDir = sortKey === k ? -sortDir : -1; sortKey = k; renderPlayers(true);
   });
   $("#plist").innerHTML = rows.slice(0, 150).map((r) => `<div class="pcard" data-pid="${esc(r.person_id)}" style="${tcol(r.team)}">
     <div class="pn">${cbox(r)}${wstar(r)}${esc(nm(r.name))}${avb(r)}${newb(r)}${exb(r)}${dol(r)}</div>
@@ -2330,9 +2388,9 @@ const MOVE_WAIT_MS = 4000;
     .forEach((t) => $("#fteam").insertAdjacentHTML("beforeend", `<option value="${esc(t)}">${esc(tc(t))}</option>`));
   p.turns.forEach((t) => $("#fturn").insertAdjacentHTML("beforeend", `<option value="${t.turn}">Turn ${t.turn} (${t.date})</option>`));
   loadFilters();
-  FILTERS.forEach((id) => $("#" + id).addEventListener("input", renderPlayers));
+  FILTERS.forEach((id) => $("#" + id).addEventListener("input", () => renderPlayers()));
   $("#fsearch").addEventListener("focus", (e) => searchToTop(e.target));
-  $("#fsort").addEventListener("input", () => { sortKey = $("#fsort").value; sortDir = -1; renderPlayers(); });
+  $("#fsort").addEventListener("input", () => { sortKey = $("#fsort").value; sortDir = -1; renderPlayers(true); });
   // the panel: «Φίλτρα» opens it; ×, «Δες … παίκτες», the backdrop or Escape close it
   $("#fopen").onclick = () => filtersOpen(true);
   $("#fclose").onclick = $("#fapply").onclick = () => filtersOpen(false);
