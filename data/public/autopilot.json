@@ -2709,7 +2709,7 @@
    "pts": 124.8,
    "raw": 98.1,
    "avg_raw": 116.1,
-   "teams": 518334,
+   "teams": 519030,
    "rank_final": true,
    "rank_cal": true,
    "rank": null
@@ -2750,7 +2750,7 @@
      "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 19.3
+     "x_now": 18.8
     },
     {
      "id": 7221,
@@ -2761,7 +2761,7 @@
      "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.7
+     "x_now": 17.8
     },
     {
      "id": 4247,
@@ -2841,8 +2841,8 @@
      "x_now": 3.6
     }
    ],
-   "x_total": 152.1,
-   "decided_at": "2026-12-20T05:10+00:00"
+   "x_total": 150.7,
+   "decided_at": "2026-12-20T17:35+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2853,17 +2853,5 @@
   "raw": 2187.6,
   "avg_raw": 1839.5
  },
- "generated": "2026-12-20T05:10:30.165822+00:00",
- "rank_probe": {
-  "my_total": 2655.4,
-  "my_pos": 28947,
-  "teams": 514543,
-  "boards": {
-   "1544": 10994,
-   "17": 1,
-   "1545": 64917,
-   "18": 1,
-   "None": "err:HTTPError"
-  }
- }
+ "generated": "2026-12-20T17:36:18.066438+00:00"
 }
