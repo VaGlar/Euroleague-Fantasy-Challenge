@@ -264,6 +264,21 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
+        # diagnostic (temporary): why the finished round sometimes can't be ranked. Records the owner's
+        # own total/position and the rank each candidate board gives for that total; mt None means the
+        # anchor total itself is missing (then the model can't be placed). Stripped from the public file.
+        mt, mp = overall.get("my_total"), overall.get("my_position")
+        probe = {"my_total": mt, "my_pos": None if mp is None else int(mp), "round": overall.get("round"),
+                 "teams": overall.get("teams")}
+        if mt is not None and mp is not None:
+            cands, seen = [], set()
+            for c in (overall.get("matchday_id"), overall.get("round"),
+                      overall.get("cur_matchday_id"), overall.get("cur_round"), None):
+                if c not in seen:
+                    seen.add(c); cands.append(c)
+            _ok, _md, boards = fantasy.ranked_matchday(mt, mp, overall["id"], overall["teams"], cands)
+            probe["boards"] = boards
+        state["rank_probe"] = probe
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
