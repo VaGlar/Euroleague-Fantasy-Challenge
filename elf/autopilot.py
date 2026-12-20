@@ -199,16 +199,15 @@ def _rank(done: list[dict], overall: dict) -> None:
             if my_pos is not None:
                 e["my_rank"] = int(my_pos)          # the game's own position for the owner, used as is
             if my_total is not None and my_pos is not None:
-                # the owner's real position is the ground truth: find the standings board that reproduces
-                # it, then rank the model on that same board. If none matches, the board is off and the
-                # model's rank isn't shown rather than shown wrong.
+                # place the model next to the owner: offset the owner's real position by how many places
+                # separate the two totals on the closest board (fantasy.model_position). Anchored to the
+                # owner's true rank, so it doesn't depend on the drifting boards being absolutely right.
                 cands = []
                 for c in (overall.get("matchday_id"), overall.get("round"),
                           overall.get("cur_matchday_id"), overall.get("cur_round"), None):
                     if c not in cands:
                         cands.append(c)
-                ok, md, _probe = fantasy.ranked_matchday(my_total, my_pos, overall["id"], overall["teams"], cands)
-                e["rank"] = fantasy.rank_of(total, overall["id"], md, overall["teams"]) if ok else None
+                e["rank"] = fantasy.model_position(total, my_total, my_pos, overall["id"], overall["teams"], cands)
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
@@ -264,21 +263,6 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
-        # diagnostic (temporary): why the finished round sometimes can't be ranked. Records the owner's
-        # own total/position and the rank each candidate board gives for that total; mt None means the
-        # anchor total itself is missing (then the model can't be placed). Stripped from the public file.
-        mt, mp = overall.get("my_total"), overall.get("my_position")
-        probe = {"my_total": mt, "my_pos": None if mp is None else int(mp), "round": overall.get("round"),
-                 "teams": overall.get("teams")}
-        if mt is not None and mp is not None:
-            cands, seen = [], set()
-            for c in (overall.get("matchday_id"), overall.get("round"),
-                      overall.get("cur_matchday_id"), overall.get("cur_round"), None):
-                if c not in seen:
-                    seen.add(c); cands.append(c)
-            _ok, _md, boards = fantasy.ranked_matchday(mt, mp, overall["id"], overall["teams"], cands)
-            probe["boards"] = boards
-        state["rank_probe"] = probe
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
