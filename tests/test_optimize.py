@@ -262,6 +262,36 @@ def test_trade_cap(max_trades):
     assert len(tr["out"]) <= max_trades
 
 
+@pytest.mark.parametrize("seed", [1, 5, 7])
+def test_unlimited_window_reaches_the_max_ev_squad(seed):
+    """After an unlimited-transfer round (max_trades = whole outfield) trades are free, so the
+    optimizer must rebuild to the max-EV squad — never hold dead weight for its own sake
+    (live R19: a cheap 5-x_h bench forward was kept over a strictly better +3 x_h rebuild)."""
+    pl = pool(seed=seed)
+    owned = cheapest_squad(pl)                       # weak squad: a full rebuild is clearly better
+    outfield = sum(1 for p in owned if p["position"] != "Head Coach")
+    budget = BUDGET
+    bank = budget - sum(p["price"] for p in owned)
+    best = optimize.best_squad(pl, budget=budget)    # the true max-EV squad within budget
+    tr = optimize.transfers(owned, pl, bank, max_trades=outfield)
+    got = [p for p in owned if p["id"] not in {q["id"] for q in tr["out"]}] + tr["in"]
+    assert round(sum(p["x_h"] for p in got), 2) == round(sum(p["x_h"] for p in best["team"]), 2), \
+        "το unlimited window πρέπει να φτάνει το βέλτιστο squad, όχι ένα «κολλημένο» με deadweight"
+
+
+def test_unlimited_window_sells_a_cheap_deadweight_player():
+    """The regression itself: a cheap owned player the max-EV squad excludes must be sold in the
+    unlimited window, not kept on the bench for a keep-bonus (the live R19 Jackson case)."""
+    pl = pool(seed=3)
+    owned = cheapest_squad(pl)
+    dead = min((p for p in owned if p["position"] == "Forward"), key=lambda p: p["x_h"])
+    dead["x_h"] = dead["x_now"] = 0.1                # obvious dead weight nobody would start
+    outfield = sum(1 for p in owned if p["position"] != "Head Coach")
+    bank = BUDGET - sum(p["price"] for p in owned)
+    tr = optimize.transfers(owned, pl, bank, max_trades=outfield)
+    assert dead["id"] in {p["id"] for p in tr["out"]}, "ο deadweight δεν πουλήθηκε στο unlimited window"
+
+
 # ------------------------------------------------- defer_later_turns on its own (mutation testing)
 
 def placed(pid, pos, x, turn, role, captain=False, played=False):
