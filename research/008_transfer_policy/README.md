@@ -1,6 +1,6 @@
 # 008 — Trade policy in a whole-season simulation
 
-**Date:** 28/9/2026 · **Status:** ❌ no change needed (the current settings are among the best)
+**Date:** 28/9/2026 · **Status:** ❌ no change needed (the current settings are among the best) · **rechecked 21/12** (the unlimited windows, see below)
 
 ## Question
 The trade optimizer's settings were set by reasoning, not by data:
@@ -48,3 +48,22 @@ Are they right?
 
 ## Decision
 The current settings stay. We don't lengthen the horizon. A slight reduction of the next rounds' weight could be tried this season with the tracking, but the data don't justify it yet.
+
+## Recheck (21/12) — the unlimited-transfer windows on their own
+
+The first run averaged every round together, so the unlimited-transfer windows (after rounds 6, 13, 18, 23, 28, 34, when the whole team can be rebuilt) were drowned out. A live bug made them worth isolating: in those windows the pipeline raises the trade cap to 11, which makes the per-k MILP barely prune (the `keep >= owned - max_trades` bound is almost free), so CBC can stop at its 30s time limit on a sub-optimal squad — once leaving a player who had stopped playing in the team when a clear upgrade existed.
+
+`unlimited_recheck.py` plays whole seasons with identical **normal** rounds (4 trades, gain 2), so the only thing that differs is the unlimited windows. Variants there: **A** = go to the best squad within budget (every positive upgrade); **B (gain 2 / gain 4)** = the minimum-gain gate, at most 11 trades; and the shipped reliable solve (a *keep bonus* equal to the gain threshold, one MILP, no trade-count loop).
+
+| Unlimited-window policy | 2025 vs gate-2 | 2024 vs gate-2 | trades/season (2025 · 2024) |
+|---|---|---|---|
+| Keep bonus, gain 2 (**shipped**) | **0.0** | **0.0** | 14 · 15 |
+| Trade-count loop, gain 2 | 0.0 (ref) | 0.0 (ref) | 14 · 15 |
+| A — take every upgrade | −3.1 ± 70 | −27.1 ± 88 | 24 · 22 |
+| Trade-count loop, gain 4 | −30.8 ± 82 | +11.1 ± 118 | 6 · 4 |
+
+- **The keep-bonus solve is the gate, exactly.** Same points and same number of trades as the trade-count loop in both seasons — but one fast solve (~0.2s) instead of a loop that can hit the time limit. This is the fix: the live suggestions and the autopilot both go through it.
+- **Taking every upgrade (A) doesn't win.** Same points within noise (−3 / −27, both negative), but ~40–60 % more trades. Transfers are free in these windows, so the extra churn costs no points — but it asks the manager to make many more moves for no expected gain. The gate stays.
+- **The threshold stays at 2.** Gain 4 is clearly worse in 2025 (−31) and noise in 2024; gain 0 ≈ gain 2 (pass 2, normal rounds, confirms the original finding). 2 remains in the middle of the good range.
+
+Numbers in `result_unlimited_r21.json`. The fix is in `elf/optimize.py` (`transfers`, `rebuild_if_unlimited`).

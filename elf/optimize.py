@@ -61,7 +61,7 @@ def _model(players: list[dict], value: str, now: str, budget: float,
            bench_bonus: dict | None = None, bench_only: set | None = None,
            no_captain: set | None = None, later: dict | None = None,
            stay_or_bench: dict | None = None, formations: dict | None = None,
-           stay_forms: dict | None = None):
+           stay_forms: dict | None = None, keep_bonus: float = 0.0):
     """Build and solve. players: dicts with id, position, price, <value>, <now>.
     `later`: {id: turns after the current one} (`later_turn_steps`); they start (five / sixth
     man) only if the lineup is impossible otherwise (big penalty per such starter and turn),
@@ -84,6 +84,8 @@ def _model(players: list[dict], value: str, now: str, budget: float,
             m += five[i] + six[i] + cap[i] == 0
             continue
         full = five[i] + six[i]
+        if keep_bonus and owned and p["id"] in owned:
+            obj.append(keep_bonus * pick[i])  # unlimited window: keep unless a swap gains > keep_bonus
         bb = (bench_bonus or {}).get(p["id"], 0.0)  # option value of a later-turn bench player
         obj += [v * full, (BENCH_MULTIPLIER * v + bb) * (pick[i] - full),
                 float(p.get(now) or 0) * cap[i], FIVE_TIE * v * five[i]]
@@ -192,31 +194,49 @@ def lineup(squad: list[dict], now="x_now"):
 
 def transfers(squad: list[dict], pool: list[dict], bank: float, max_trades: int = 4,
               min_gain_per_trade: float = 2.0, value="x_h", now="x_now",
-              keep: set | None = None):
+              keep: set | None = None, rebuild_if_unlimited: bool = True):
     """Best set of at most `max_trades` swaps.
 
     A trade is only worth it if it adds at least `min_gain_per_trade` expected
-    points over the weighted horizon (~2 rounds; trades are scarce: 4 per round)."""
+    points over the weighted horizon (~2 rounds; trades are scarce: 4 per round).
+
+    When `max_trades` reaches the whole outfield (the game's unlimited-transfer windows,
+    after rounds 6/13/18/23/28/34) the trade-count constraint `keep >= owned - max_trades`
+    is almost free, so the MILP barely prunes and CBC can stop at its time limit on a
+    sub-optimal squad (R&D 008, 21/12: the live plan then kept dead weight). The same gate
+    is then one fast, reliable solve: give every owned player a `keep_bonus` of
+    `min_gain_per_trade`, so he is swapped only if a replacement gains more than that — no
+    trade-count loop, no time limit. R&D 008 found this scores the same over whole seasons
+    as taking every upgrade, with ~40% fewer trades. Pass rebuild_if_unlimited=False to force
+    the trade-count loop instead (the backtest, to compare)."""
     owned = {p["id"] for p in squad}
     budget = sum(float(p["price"]) for p in squad) + bank
     universe = {p["id"]: p for p in pool}
     universe.update({p["id"]: p for p in squad})  # owned players always selectable
     players = list(universe.values())
     keep = (keep or set()) & owned
+    outfield = sum(1 for p in squad if p.get("position") != "Head Coach")
     base = _model(players, value, now, budget, owned=owned, max_trades=0)
-    best, best_k = base, 0
-    for k in range(1, max_trades + 1):
-        res = _model(players, value, now, budget, owned=owned, max_trades=k, keep=keep)
-        if res and base and res["objective"] - base["objective"] >= min_gain_per_trade * k \
-                and (best is None or res["objective"] - best["objective"]
-                     >= min_gain_per_trade * (k - best_k)):
-            best, best_k = res, k
+    bonus = 0.0
+    if rebuild_if_unlimited and max_trades >= outfield:
+        best = _model(players, value, now, budget, owned=owned, keep=keep,
+                      keep_bonus=min_gain_per_trade)  # unlimited: threshold via keep bonus, one solve
+        if best:  # the keep bonus is in best["objective"]; take it back out of the reported gain
+            bonus = min_gain_per_trade * sum(1 for p in best["team"] if p["id"] in owned)
+    else:
+        best, best_k = base, 0
+        for k in range(1, max_trades + 1):
+            res = _model(players, value, now, budget, owned=owned, max_trades=k, keep=keep)
+            if res and base and res["objective"] - base["objective"] >= min_gain_per_trade * k \
+                    and (best is None or res["objective"] - best["objective"]
+                         >= min_gain_per_trade * (k - best_k)):
+                best, best_k = res, k
     if not best:
         return None
     new_ids = {p["id"] for p in best["team"]}
     out = [p for p in squad if p["id"] not in new_ids]
     inn = [p for p in best["team"] if p["id"] not in owned]
-    return {"out": out, "in": inn, "gain": round(best["objective"] - base["objective"], 1)
+    return {"out": out, "in": inn, "gain": round(best["objective"] - bonus - base["objective"], 1)
             if base else None, "result": best, "bank_after": round(budget - best["cost"], 1)}
 
 

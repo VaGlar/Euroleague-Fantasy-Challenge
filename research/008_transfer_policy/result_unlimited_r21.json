@@ -1,0 +1,104 @@
+{
+ "ref": {
+  "pass1": "kloop_gain2",
+  "pass2": "normal_gain2"
+ },
+ "2025": {
+  "rounds": "3-38",
+  "pass1_unlimited": {
+   "A_maxEV (best squad)": {
+    "total": 5299.5,
+    "unlimited_trades": 24,
+    "vs_ref": -3.1,
+    "vs_ref_se": 70.4
+   },
+   "ship_penalty_gain2": {
+    "total": 5302.5,
+    "unlimited_trades": 14,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "kloop_gain2": {
+    "total": 5302.5,
+    "unlimited_trades": 14,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "kloop_gain4": {
+    "total": 5271.6,
+    "unlimited_trades": 6,
+    "vs_ref": -30.8,
+    "vs_ref_se": 81.5
+   }
+  },
+  "pass2_normal": {
+   "normal_gain0": {
+    "total": 5347.0,
+    "unlimited_trades": 15,
+    "vs_ref": 44.3,
+    "vs_ref_se": 75.6
+   },
+   "normal_gain2": {
+    "total": 5302.5,
+    "unlimited_trades": 14,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "normal_gain4": {
+    "total": 5227.3,
+    "unlimited_trades": 19,
+    "vs_ref": -75.4,
+    "vs_ref_se": 93.5
+   }
+  }
+ },
+ "2024": {
+  "rounds": "3-34",
+  "pass1_unlimited": {
+   "A_maxEV (best squad)": {
+    "total": 4671.5,
+    "unlimited_trades": 22,
+    "vs_ref": -27.1,
+    "vs_ref_se": 88.1
+   },
+   "ship_penalty_gain2": {
+    "total": 4698.6,
+    "unlimited_trades": 15,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "kloop_gain2": {
+    "total": 4698.6,
+    "unlimited_trades": 15,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "kloop_gain4": {
+    "total": 4709.6,
+    "unlimited_trades": 4,
+    "vs_ref": 11.1,
+    "vs_ref_se": 117.9
+   }
+  },
+  "pass2_normal": {
+   "normal_gain0": {
+    "total": 4655.9,
+    "unlimited_trades": 15,
+    "vs_ref": -42.8,
+    "vs_ref_se": 117.2
+   },
+   "normal_gain2": {
+    "total": 4698.6,
+    "unlimited_trades": 15,
+    "vs_ref": 0.0,
+    "vs_ref_se": 0.0
+   },
+   "normal_gain4": {
+    "total": 4420.2,
+    "unlimited_trades": 13,
+    "vs_ref": -278.6,
+    "vs_ref_se": 162.5
+   }
+  }
+ }
+}
