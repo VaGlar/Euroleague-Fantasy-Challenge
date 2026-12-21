@@ -153,27 +153,31 @@ def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int:
         pos = rows[-1][0]
 
 
-def ranked_matchday(my_total: float, my_position: int, tournament_id: int, teams: int,
-                    candidates: list) -> tuple[bool, object, dict]:
-    """Pick the standings board whose rank for the owner's own total matches the position the game
-    reports for the owner (my_position). That board is then the one to rank any other total on, so
-    the model's rank matches what the game would show. Returns (ok, matchday, probe): ok False when no
-    candidate board lands near my_position (then the rank can't be trusted). probe maps each candidate
-    board to the rank it gave for the owner's own total — a diagnostic to find the right board."""
-    best, probe = None, {}
+def model_position(model_total: float, my_total: float, my_position: int, tournament_id: int,
+                   teams: int, candidates: list) -> int | None:
+    """Place the model next to the owner. The model isn't a real team, so there is no position for it to
+    read; and the standings boards drift (the same matchday id answers differently from day to day, and
+    the live board can be unavailable). The one stable truth is the owner's OWN position in the game
+    (my_position). So: on the board that comes closest to reproducing it, count how many places separate
+    the model's total from the owner's, and offset the owner's real position by that. The absolute scale
+    of the board cancels out — only the local gap between the two near-equal totals is used — so the
+    answer is anchored to the owner's true rank and never depends on the board being absolutely right.
+
+    Returns the model's position (>=1, <= teams), or None if no candidate board answers at all."""
+    best = None  # (abs error vs the owner's real position, board, owner's rank on that board)
     for md in candidates:
         try:
             r = rank_of(my_total, tournament_id, md, teams)
-        except Exception as e:  # noqa: BLE001 - a bad candidate is just skipped
-            probe[str(md)] = f"err:{type(e).__name__}"
+        except Exception:  # noqa: BLE001 - a board that doesn't answer is just skipped
             continue
-        probe[str(md)] = r
         err = abs(r - int(my_position))
-        if best is None or err < best[1]:
-            best = (md, err)
+        if best is None or err < best[0]:
+            best = (err, md, r)
     if best is None:
-        return False, None, probe
-    return best[1] <= max(50, 0.10 * int(my_position)), best[0], probe
+        return None
+    _, md, owner_on_board = best
+    pos = int(my_position) + (rank_of(model_total, tournament_id, md, teams) - owner_on_board)
+    return max(1, min(pos, int(teams)))
 
 
 def roster(fantasy_team_id: int, matchday_id: int) -> dict:
