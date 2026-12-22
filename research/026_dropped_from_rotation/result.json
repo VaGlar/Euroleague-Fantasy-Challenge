@@ -1,0 +1,198 @@
+{
+ "params": {
+  "prior_min_games": 4,
+  "prior_min_rate": 0.5
+ },
+ "descriptive": {
+  "2024": {
+   "run0": {
+    "n": 5302,
+    "model_pred_mean": 8.53,
+    "actual_pir_mean": 8.88,
+    "actual_pir_median": 7.7,
+    "share_played": 0.775,
+    "actual_pir_if_played": 11.78
+   },
+   "run1": {
+    "n": 417,
+    "model_pred_mean": 5.91,
+    "actual_pir_mean": 2.97,
+    "actual_pir_median": 0.0,
+    "share_played": 0.357,
+    "actual_pir_if_played": 8.77
+   },
+   "run2": {
+    "n": 205,
+    "model_pred_mean": 6.24,
+    "actual_pir_mean": 2.11,
+    "actual_pir_median": 0.0,
+    "share_played": 0.263,
+    "actual_pir_if_played": 8.78
+   },
+   "run3+": {
+    "n": 664,
+    "model_pred_mean": 7.15,
+    "actual_pir_mean": 2.34,
+    "actual_pir_median": 0.0,
+    "share_played": 0.224,
+    "actual_pir_if_played": 10.58
+   }
+  },
+  "2025": {
+   "run0": {
+    "n": 6749,
+    "model_pred_mean": 8.75,
+    "actual_pir_mean": 8.85,
+    "actual_pir_median": 7.0,
+    "share_played": 0.78,
+    "actual_pir_if_played": 11.63
+   },
+   "run1": {
+    "n": 565,
+    "model_pred_mean": 6.01,
+    "actual_pir_mean": 3.08,
+    "actual_pir_median": 0.0,
+    "share_played": 0.377,
+    "actual_pir_if_played": 8.7
+   },
+   "run2": {
+    "n": 264,
+    "model_pred_mean": 6.14,
+    "actual_pir_mean": 2.33,
+    "actual_pir_median": 0.0,
+    "share_played": 0.25,
+    "actual_pir_if_played": 9.76
+   },
+   "run3+": {
+    "n": 819,
+    "model_pred_mean": 6.29,
+    "actual_pir_mean": 1.89,
+    "actual_pir_median": 0.0,
+    "share_played": 0.199,
+    "actual_pir_if_played": 9.9
+   }
+  }
+ },
+ "squad": {
+  "2024": {
+   "baseline": {
+    "n_hit": 0,
+    "mae": 5.2909,
+    "squad": 4675.2
+   },
+   "thr1_pen0.0": {
+    "n_hit": 1286,
+    "mae": 4.8027,
+    "squad": 4671.9
+   },
+   "thr1_pen0.25": {
+    "n_hit": 1286,
+    "mae": 4.8982,
+    "squad": 4671.9
+   },
+   "thr1_pen0.5": {
+    "n_hit": 1286,
+    "mae": 5.0104,
+    "squad": 4671.9
+   },
+   "thr2_pen0.0": {
+    "n_hit": 869,
+    "mae": 4.9063,
+    "squad": 4634.1
+   },
+   "thr2_pen0.25": {
+    "n_hit": 869,
+    "mae": 4.9853,
+    "squad": 4634.1
+   },
+   "thr2_pen0.5": {
+    "n_hit": 869,
+    "mae": 5.0758,
+    "squad": 4634.1
+   },
+   "thr3_pen0.0": {
+    "n_hit": 664,
+    "mae": 4.9936,
+    "squad": 4636.1
+   },
+   "thr3_pen0.25": {
+    "n_hit": 664,
+    "mae": 5.0539,
+    "squad": 4636.1
+   },
+   "thr3_pen0.5": {
+    "n_hit": 664,
+    "mae": 5.1237,
+    "squad": 4636.1
+   }
+  },
+  "2025": {
+   "baseline": {
+    "n_hit": 0,
+    "mae": 5.1851,
+    "squad": 5353.3
+   },
+   "thr1_pen0.0": {
+    "n_hit": 1648,
+    "mae": 4.744,
+    "squad": 5594.2
+   },
+   "thr1_pen0.25": {
+    "n_hit": 1648,
+    "mae": 4.8293,
+    "squad": 5594.2
+   },
+   "thr1_pen0.5": {
+    "n_hit": 1648,
+    "mae": 4.9295,
+    "squad": 5594.2
+   },
+   "thr2_pen0.0": {
+    "n_hit": 1083,
+    "mae": 4.8349,
+    "squad": 5503.4
+   },
+   "thr2_pen0.25": {
+    "n_hit": 1083,
+    "mae": 4.9082,
+    "squad": 5503.4
+   },
+   "thr2_pen0.5": {
+    "n_hit": 1083,
+    "mae": 4.9902,
+    "squad": 5503.4
+   },
+   "thr3_pen0.0": {
+    "n_hit": 819,
+    "mae": 4.9125,
+    "squad": 5414.1
+   },
+   "thr3_pen0.25": {
+    "n_hit": 819,
+    "mae": 4.9699,
+    "squad": 5414.1
+   },
+   "thr3_pen0.5": {
+    "n_hit": 819,
+    "mae": 5.033,
+    "squad": 5414.1
+   }
+  }
+ },
+ "out_of_sample": {
+  "2025": {
+   "chosen_on": 2024,
+   "variant": "thr1_pen0.0",
+   "train_squad_gain": -3.3,
+   "test_squad_gain": 240.9,
+   "test_mae_delta": -0.4411
+  },
+  "2024": {
+   "chosen_on": 2025,
+   "variant": "thr1_pen0.0",
+   "train_squad_gain": 240.9,
+   "test_squad_gain": -3.3,
+   "test_mae_delta": -0.4882
+  }
+ }
+}
