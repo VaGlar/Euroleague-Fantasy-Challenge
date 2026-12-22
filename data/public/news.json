@@ -127,6 +127,15 @@
    "report": false
   },
   {
+   "title": "Πασκουάλ για Παναθηναϊκό: «Τον κορυφαίο προπονητή στην ιστορία και πιθανότατα το καλύτερο ρόστερ»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304422/paskoual-gia-panathinaiko-ton-koryfaio-proponiti-stin-istoria-kai-pithanotata-to-kalytero-roster/",
+   "date": "2026-12-22T15:33:10+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
    "title": "Παναθηναϊκός: Μοίρασαν χαμόγελα οι παίκτες στους ασθενείς της Παιδιατρικής Κλινικής και της Ογκολογικής Κλινικής Παιδιών και Ενηλίκων",
    "url": "https://www.gazzetta.gr/basketball/euroleague/2597424/panathinaikos-moirasan-hamogela-oi-paiktes-stoys-astheneis-tis",
    "date": "2026-12-22T17:17:50+02:00",
@@ -361,24 +370,6 @@
    "report": false
   },
   {
-   "title": "O Άγγελος Βλαχόπουλος επιστρέφει στην εθνική ομάδα",
-   "url": "https://www.gazzetta.gr/polo/2597352/o-aggelos-blahopoylos-epistrefei-stin-ethniki-omada",
-   "date": "2026-12-22T14:09:59+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Πρώτη φορά με τέτοια χαφ!",
-   "url": "https://www.gazzetta.gr/football/superleague/2597344/olympiakos-proti-fora-me-tetoia-haf",
-   "date": "2026-12-22T14:07:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Αιώνιο Podcast: Ο κόσμος “τελειώνει” Ντόρσεϊ, ρέστα για Κρις Τζόουνς και η σπόντα του Ναν",
    "url": "https://www.eurohoops.net/el/trademarks-el/2053631/eonio-podcast-live-o-kosmos-telioni-ntorsei-resta-gia-kris-tzoouns-ke-i-apodixis-tou-pao/",
    "date": "2026-12-22T11:51:21+00:00",
@@ -563,15 +554,6 @@
    "url": "https://www.eurohoops.net/el/nba-news-el/2053570/nba-apotelesmata-i-sixers-echasan-xana-ke-o-lempron-apochorise-prin-lixi-to-mats-video/",
    "date": "2026-12-22T08:20:52+00:00",
    "source": "Eurohoops (GR)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "ΠΑΟΚ: Αποχή από τη Γενική Συνέλευση της ΕΠΟ – Ζητά αντικατάσταση της ΚΕΔ!",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15304030/paok-apoxi-apo-ti-geniki-syneleysi-tis-epo-zita-antikatastasi-tis-ked/",
-   "date": "2026-12-22T08:04:15+00:00",
-   "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -878,44 +860,16 @@
   "availability": [
    {
     "player": "BACON, DWAYNE",
-    "status": "questionable",
-    "note": "Τραυματισμός στον αστράγαλο, η συμμετοχή του θα κριθεί τελευταία στιγμή.",
-    "note_en": "Ankle injury, his participation will be decided at the last minute.",
-    "source": "Novasports"
-   },
-   {
-    "player": "MINTZ, DAVION",
-    "status": "questionable",
-    "note": "Αμφίβολος για την αναμέτρηση.",
-    "note_en": "Doubtful for the match.",
-    "source": "Novasports"
-   },
-   {
-    "player": "PREPELIC, KLEMEN",
-    "status": "questionable",
-    "note": "Αμφίβολος για την αναμέτρηση.",
-    "note_en": "Doubtful for the match.",
-    "source": "Novasports"
-   },
-   {
-    "player": "WRIGHT IV, MCKINLEY",
-    "status": "questionable",
-    "note": "Αμφίβολος για την αναμέτρηση.",
-    "note_en": "Doubtful for the match.",
-    "source": "Novasports"
-   },
-   {
-    "player": "JAITEH, MAM",
-    "status": "out",
-    "note": "Εκτός λόγω ρήξης αχίλλειου τένοντα.",
-    "note_en": "Out due to an Achilles tendon rupture.",
+    "status": "doubtful",
+    "note": "Αμφίβολος λόγω χτυπήματος στον αστράγαλο.",
+    "note_en": "Doubtful due to an ankle knock.",
     "source": "Novasports"
    },
    {
     "player": "PAPANIKOLAOU, KOSTAS",
     "status": "out",
-    "note": "Δεν έχει αναρρώσει από COVID-19.",
-    "note_en": "Has not recovered from COVID-19.",
+    "note": "Εκτός λόγω κορωνοϊού.",
+    "note_en": "Out due to COVID-19.",
     "source": "Eurohoops"
    }
   ],
@@ -923,29 +877,29 @@
    {
     "player": "SHORTS, TJ",
     "stance": "pick",
-    "note": "Εξαιρετική επιλογή λόγω του ρυθμού του αγώνα.",
-    "note_en": "Excellent option due to the game's pace.",
+    "note": "Εξαιρετική επιλογή στα γκαρντ για την 19η αγωνιστική.",
+    "note_en": "Excellent guard option for Round 19.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MALEDON, THEO",
     "stance": "pick",
-    "note": "Πρωταγωνιστής της Real Madrid, εξαιρετική επιλογή.",
-    "note_en": "Real Madrid's protagonist, excellent option.",
+    "note": "Πρωταγωνιστής στην επίθεση της Real Madrid και εξαιρετική επιλογή.",
+    "note_en": "Key offensive option for Real Madrid and an excellent pick.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "HORTON TUCKER, TALEN",
     "stance": "pick",
-    "note": "Μετά την εξαιρετική εμφάνιση, αναμένεται παραγωγικός.",
-    "note_en": "After his excellent performance, he is expected to be productive.",
+    "note": "Αναμένεται να έχει καλή απόδοση απέναντι στην Besiktas.",
+    "note_en": "Expected to produce a strong game against Besiktas.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "BOLMARO, LEANDRO",
     "stance": "pick",
-    "note": "Αυξημένος ρόλος λόγω απουσιών στην Milano.",
-    "note_en": "Increased role due to absences at Milano.",
+    "note": "Αυξημένος ρόλος στο ροτέισον της Milano μετά τον τραυματισμό του Guduric.",
+    "note_en": "Increased role in Milano rotation following Guduric's injury.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
@@ -958,164 +912,206 @@
    {
     "player": "SAINT-SUPERY, MARIO",
     "stance": "pick",
-    "note": "Υψηλός χρόνος συμμετοχής για χαμηλό κόστος.",
-    "note_en": "High playing time for a low cost.",
+    "note": "Πολύτιμη επιλογή χαμηλού κόστους με σταθερό χρόνο συμμετοχής.",
+    "note_en": "Valuable low-cost option with consistent playing time.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "VEZENKOV, SASHA",
     "stance": "pick",
-    "note": "Διαφορική επιλογή με χαμηλό ποσοστό ιδιοκτησίας.",
-    "note_en": "Differential pick with low ownership percentage.",
+    "note": "Ιδανική επιλογή διαφοροποίησης απέναντι σε ομάδες με αδυναμίες στη ρακέτα.",
+    "note_en": "Ideal differential pick against teams with paint defense weaknesses.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "SARIC, DARIO",
     "stance": "pick",
-    "note": "Αυξημένος ρόλος λόγω τραυματισμών στην Anadolu Efes.",
-    "note_en": "Increased role due to injuries at Anadolu Efes.",
+    "note": "Αυξημένος χρόνος συμμετοχής λόγω τραυματισμών στην Anadolu Efes.",
+    "note_en": "Increased playing time due to injuries at Anadolu Efes.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "TUBELIS, AZUOLAS",
     "stance": "pick",
-    "note": "Αναμένεται να καλύψει λεπτά στη θέση του σέντερ.",
-    "note_en": "Expected to cover minutes at the center position.",
+    "note": "Αναμένεται να καλύψει λεπτά στη θέση του σέντερ με καλή απόδοση.",
+    "note_en": "Expected to cover minutes at center with a strong performance.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "GACH, BOTH",
     "stance": "pick",
-    "note": "Σημαντικός παίκτης στο rotation της ASVEL.",
-    "note_en": "Important player in ASVEL's rotation.",
+    "note": "Σημαντικός παίκτης στο ροτέισον της Asvel με σταθερή συνεισφορά.",
+    "note_en": "Important rotation player for Asvel with consistent contribution.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "NKAMHOUA, OLIVIER",
     "stance": "pick",
-    "note": "Αναμένεται να εκμεταλλευτεί την απουσία του Josh Nebo.",
-    "note_en": "Expected to take advantage of Josh Nebo's absence.",
+    "note": "Καλύπτει τη θέση του σέντερ στην Barcelona ελλείψει του Nebo.",
+    "note_en": "Covers center for Barcelona in Nebo's absence.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "JOKSIMOVIC, STEFAN",
     "stance": "pick",
-    "note": "Σημαντικός παίκτης για την Baskonia με χαμηλό κόστος.",
-    "note_en": "Important player for Baskonia with low cost.",
+    "note": "Οικονομική επιλογή με σταθερό χρόνο συμμετοχής στη Baskonia.",
+    "note_en": "Budget option with regular playing time at Baskonia.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Must-have επιλογή λόγω της εξαιρετικής φόρμας.",
-    "note_en": "Must-have option due to his excellent form.",
+    "note": "Σχεδόν απαραίτητη επιλογή για την τρέχουσα αγωνιστική.",
+    "note_en": "Practically a must-have option for this round.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "DIARRA, ALIOU",
     "stance": "pick",
-    "note": "Σταθερά καλές εμφανίσεις, αξίζει την τιμή του.",
-    "note_en": "Consistently good performances, worth his price.",
+    "note": "Αξιόπιστη επιλογή από τον πάγκο της Virtus Bologna.",
+    "note_en": "Reliable option off the bench for Virtus Bologna.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "FERNANDO, BRUNO",
     "stance": "pick",
-    "note": "Σημαντικό μέλος του rotation της Anadolu Efes.",
-    "note_en": "Important member of Anadolu Efes' rotation.",
+    "note": "Σημαντικός παίκτης στη ρακέτα της Anadolu Efes με καλό πρόγραμμα.",
+    "note_en": "Important interior player for Anadolu Efes with a favorable schedule.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "LESSORT, MATHIAS",
     "stance": "pick",
-    "note": "Σε εξαιρετική φόρμα, ιδανικός για X-factor.",
-    "note_en": "In excellent form, ideal as an X-factor.",
+    "note": "Εξαιρετική φόρμα και σταθερή απόδοση για την Panathinaikos.",
+    "note_en": "Great form and consistent production for Panathinaikos.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MILUTINOV, NIKOLA",
     "stance": "pick",
-    "note": "Αναμένεται μεγάλη εμφάνιση σύντομα.",
-    "note_en": "A big performance is expected soon.",
+    "note": "Συγκεντρώνει πόντους φαντασίας χωρίς πολλές προσπάθειες.",
+    "note_en": "Racks up fantasy points without needing many shots.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "VALANCIUNAS, JONAS",
     "stance": "pick",
-    "note": "Επιστροφή στις επιλογές λόγω αυξημένου ρόλου.",
-    "note_en": "Return to recommendations due to increased role.",
+    "note": "Κορυφαία επιλογή για τη Zalgiris μετά την αλλαγή προπονητή.",
+    "note_en": "Top option for Zalgiris following the coaching change.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HAYES, KEVARRIUS",
     "stance": "pick",
-    "note": "Αξιόπιστη οικονομική λύση στη θέση του σέντερ.",
-    "note_en": "Reliable budget solution at the center position.",
+    "note": "Αξιόπιστη και οικονομική λύση στη θέση του σέντερ για την Partizan.",
+    "note_en": "Reliable and affordable center solution for Partizan.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "JONES, CHRIS",
     "stance": "pick",
-    "note": "Εκρηκτική φόρμα, απαραίτητος στο ρόστερ.",
-    "note_en": "Explosive form, essential for the roster.",
+    "note": "Εκρηκτική περίοδος τριών αγώνων με εξαιρετικά νούμερα στον Ερυθρό Αστέρα.",
+    "note_en": "Explosive three-game stretch with outstanding numbers for Crvena Zvezda.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "CARR, MARCUS",
     "stance": "pick",
-    "note": "Mid-range επιλογή που μπορεί να εκπλήξει.",
-    "note_en": "Mid-range option that can surprise.",
+    "note": "Εξαιρετικές εμφανίσεις στα τελευταία παιχνίδια για τη Virtus Bologna.",
+    "note_en": "Outstanding recent performances for Virtus Bologna.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HUERTAS, MARCELINHO",
     "stance": "pick",
-    "note": "Εξαιρετική οικονομική επιλογή για τη θέση του γκαρντ.",
-    "note_en": "Excellent budget option for the guard position.",
+    "note": "Εξαιρετική και πολύ φθηνή επιλογή στα γκαρντ από την Dubai.",
+    "note_en": "Excellent and very cheap guard option from Dubai.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WASHINGTON JR, TYTY",
     "stance": "pick",
-    "note": "Εντυπωσιακές εμφανίσεις, χαμηλή ιδιοκτησία.",
-    "note_en": "Impressive performances, low ownership.",
+    "note": "Εξαιρετικές εμφανίσεις τελευταία στη LDLC ASVEL.",
+    "note_en": "Great recent outings for LDLC ASVEL.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "DUARTE, CHRIS",
     "stance": "pick",
-    "note": "Σε εξαιρετική κατάσταση, αξίζει προσθήκη.",
-    "note_en": "In excellent condition, worth adding.",
+    "note": "Εξαιρετική φόρμουλα από τον πάγκο της Baskonia.",
+    "note_en": "In-form scoring option coming off the Baskonia bench.",
+    "source": "EuroLeague Fantasy Tips (official)"
+   },
+   {
+    "player": "SARIC, DARIO",
+    "stance": "pick",
+    "note": "Σταθερά υψηλή απόδοση ως πάουερ φόργουορντ για την Anadolu Efes.",
+    "note_en": "Consistently high production as a power forward for Anadolu Efes.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "ABASS, AWUDU",
     "stance": "pick",
-    "note": "Αξιόπιστη και οικονομική λύση.",
-    "note_en": "Reliable and budget-friendly solution.",
+    "note": "Φθηνή και αξιόπιστη επιλογή από τη Virtus Bologna.",
+    "note_en": "Cheap and reliable option from Virtus Bologna.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "CLYBURN, WILL",
     "stance": "pick",
-    "note": "Σταθερή απόδοση τελευταία, χαμηλή τιμή.",
-    "note_en": "Consistent performance lately, low price.",
+    "note": "Βρήκε σταθερότητα και εξαιρετική φόργα στη Fenerbahce.",
+    "note_en": "Found consistency and excellent form with Fenerbahce.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "RICCI, GIAMPAOLO",
     "stance": "pick",
-    "note": "Σταθερός χρόνος συμμετοχής, καλή οικονομική επιλογή.",
-    "note_en": "Consistent playing time, good budget option.",
+    "note": "Οικονομική επιλογή με σταθερό χρόνο συμμετοχής στην Milano.",
+    "note_en": "Budget option with consistent playing time at Milano.",
     "source": "EuroLeague Fantasy Tips (official)"
+   },
+   {
+    "player": "HIFI, NADIR",
+    "stance": "captain",
+    "note": "Ιδανική επιλογή αρχηγού λόγω των κερδισμένων φάουλ και του γρήγορου ρυθμού.",
+    "note_en": "Ideal captaincy choice due to drawn fouls and fast pace.",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "MALEDON, THEO",
+    "stance": "pick",
+    "note": "Απαραίτητος παίκτης για κάθε ομάδα φαντασίας.",
+    "note_en": "Must-have player for every fantasy roster.",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "WILBEKIN, SCOTTIE",
+    "stance": "pick",
+    "note": "Αυξημένος χρόνος συμμετοχής και καλός ρόλος στην Besiktas.",
+    "note_en": "Increased playing time and a good role at Besiktas.",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "BACON, DWAYNE",
+    "stance": "pick",
+    "note": "Επιθετικός παίκτης με καλό δυναμικό απέναντι στην Asvel.",
+    "note_en": "Aggressive player with good potential against Asvel.",
+    "source": "Basketball Sphere – Fantasy"
+   },
+   {
+    "player": "SHIELDS, SHAVON",
+    "stance": "pick",
+    "note": "Βρήκε ξανά καλή φόρμα ενόψει του αγώνα με τη Maccabi Tel Aviv.",
+    "note_en": "Rediscovered good form ahead of the game against Maccabi Tel Aviv.",
+    "source": "Basketball Sphere – Fantasy"
    }
   ],
   "round": 19,
-  "summary_el": "• Η 19η αγωνιστική σηματοδοτεί το μέσο της κανονικής περιόδου με δυνατότητα για απεριόριστες αλλαγές.\n• Ο Moses Wright παραμένει η κορυφαία επιλογή για τη θέση του σέντερ λόγω της εξαιρετικής του φόρμας.\n• Ο Chris Jones του Crvena Zvezda διανύει μια εκρηκτική περίοδο και προτείνεται ως βασική επιλογή.\n• Προσοχή στους τραυματισμούς των Dwayne Bacon (Dubai) και Kostas Papanikolaou (Olympiacos).\n• Ο Dario Saric (Anadolu Efes) αποτελεί εξαιρετική επιλογή για τους forwards λόγω του αυξημένου ρόλου του.\n• Η Crvena Zvezda και η Barcelona έχουν το πιο ευνοϊκό πρόγραμμα για τις επόμενες αγωνιστικές.",
-  "summary_en": "• Round 19 marks the midway point of the regular season with an unlimited trade window.\n• Moses Wright remains the top choice for the center position due to his excellent form.\n• Chris Jones of Crvena Zvezda is in an explosive period and is recommended as a key pick.\n• Pay attention to the injuries of Dwayne Bacon (Dubai) and Kostas Papanikolaou (Olympiacos).\n• Dario Saric (Anadolu Efes) is an excellent choice for forwards due to his increased role.\n• Crvena Zvezda and Barcelona have the most favorable schedule for the upcoming rounds.",
-  "_model": "gemini-3.1-flash-lite",
-  "_seconds": 9.6
+  "summary_el": "• Η 19η αγωνιστική σηματοδοτεί το μέτρο της κανονικής περιόδου της EuroLeague με διαθέσιμες απεριόριστες αλλαγές.\n• Ο Crvena Zvezda διαθέτει το πιο ευνοϊκό πρόγραμμα για τις επόμενες αγωνιστικές.\n• Ο Panathinaikos αντιμετωπίζει την Dubai BC εκτός έδρας σε μια ενδιαφέρουσα αναμέτρηση.\n• Ο Dwayne Bacon είναι αμφίβολος για την Dubai BC λόγω τραυματισμού στον αστράγαλο.\n• Ο Kostas Papanikolaou παραμένει εκτός αποστολής για τον Olympiacos λόγω κορωνοϊού.\n• Η Zalgiris Kaunas εξετάζει την περίπτωση απόκτησης του Omer Yurtseven σύμφωνα με δημοσιεύματα.\n• Ο Chus Bueno μίλησε για τα μελλοντικά σχέδια της EuroLeague και τη συνεργασία με το NBA.",
+  "summary_en": "• Round 19 marks the midpoint of the EuroLeague regular season with unlimited trades available.\n• Crvena Zvezda holds the most favorable schedule for the upcoming rounds.\n• Panathinaikos faces Dubai BC away in an interesting matchup.\n• Dwayne Bacon is doubtful for Dubai BC due to an ankle injury.\n• Kostas Papanikolaou remains sidelined for Olympiacos due to COVID-19.\n• Zalgiris Kaunas is reportedly monitoring Omer Yurtseven as a potential addition.\n• Chus Bueno discussed EuroLeague's future plans and its stance on the NBA.",
+  "_model": "gemini-3.5-flash-lite",
+  "_seconds": 10.8
  },
- "digest_at": "2026-12-22T15:26:56.765855+00:00",
+ "digest_at": "2026-12-22T15:44:04.814867+00:00",
  "failed": []
 }
