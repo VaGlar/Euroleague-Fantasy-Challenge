@@ -214,6 +214,7 @@ details.fbox > summary::-webkit-details-marker { display: none; }
 .spark-bar { width: 100%; max-width: 16px; min-height: 3px; border: 0; padding: 0; background: var(--series-1); border-radius: 2px 2px 0 0;
   opacity: .55; cursor: pointer; transition: opacity .12s; }
 .spark-bar.neg { background: var(--critical); }
+.spark-bar.dnp { background: repeating-linear-gradient(45deg, #e2a516 0 3px, rgba(226,165,22,.25) 3px 6px); outline: 1px solid #e2a516; }
 .spark-bar.on { opacity: 1; outline: 2px solid var(--text-primary); outline-offset: 1px; }
 .spark-n { font-size: 10px; color: var(--text-muted); font-variant-numeric: tabular-nums; margin-top: 2px; }
 .spark-game { display: none; margin-top: 8px; } .spark-game.on { display: block; }
@@ -513,6 +514,8 @@ html body .pill { vertical-align: middle; line-height: 1.35; }
 html body .pill .ic { vertical-align: -0.12em; }
 .tag.t-pick, .tag.t-up { background: var(--good); } .tag.t-down, .tag.t-out { background: var(--critical); }
 .tag.t-new { background: #2f6fd0; } .tag.t-back { background: #5b6472; } .tag.t-q { background: #e2a516; color: #1a1400; }
+.tag.t-drop { background: #e2a516; color: #1a1400; display: inline-flex; align-items: center; gap: 1px; }
+.tag.t-drop svg { display: block; }
 .tag[data-info] { cursor: help; }
 .tm-start { text-align: center; margin: 4px 0 10px; }
 .tm-start .tm-or { margin: 8px 0 0; font-size: 13px; }
@@ -886,8 +889,11 @@ const inj = (r) => r.unregistered
 const fewGames = (r) => r.position !== "Head Coach" && r.prev_pir == null && r.games >= 1 && r.games <= 4;
 // info = false inside pick lists: the whole row picks the player, the mark is only a mark
 // NEW (blue: new to the EuroLeague, the prediction rests on 1–4 games) · BACK (back after missed games)
+// a small bench/seat glyph for the «out of the rotation» tag (currentColor, so it reads on the amber tag)
+const BENCH = `<svg width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 9V5h8v4M2 5V2h6v3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>`;
 const newb = (r, info = true) => (r.no_data && !r.prior ? ` <span class="tag t-new"${info ? ' data-info="new0"' : ""} title="${L("νέος, χωρίς ματς ακόμα", "new, no games yet")}">NEW</span>`
   : fewGames(r) ? ` <span class="tag t-new few"${info ? ' data-info="few"' : ""} title="${L(`νέος · ${r.games} ματς`, `new · ${r.games} games`)}">NEW</span>`
+  : r.dropped ? ` <span class="tag t-drop few"${info ? ' data-info="drop"' : ""} title="${L(`εκτός rotation: δεν έπαιξε τα τελευταία ${r.dnp_run} παιχνίδια`, `out of the rotation: didn't play the last ${r.dnp_run} games`)}">${BENCH}×${r.dnp_run}</span>`
   : r.returning ? ` <span class="tag t-back few"${info ? ' data-info="back"' : ""} title="${L("επιστρέφει μετά από απουσίες", "returning after absences")}">BACK</span>` : "");
 // the fantasy columns' word on a player, as tags (not arrows: those are the price's): PICK n · CAP · AVOID n
 const xtag = (kind, n = 1, title = "") => `<span class="tag t-${kind}" data-info="${kind}"${title ? ` title="${title}"` : ""}>${kind.toUpperCase()}${n > 1 ? " " + n : ""}</span>`;
@@ -911,7 +917,7 @@ function recentGames(d) {
   if (!g.length) return `<p class="muted">${L("Κανένας αγώνας φέτος ακόμα.", "No games this season yet.")}</p>`;
   const hi = Math.max(10, ...g.map((x) => Math.abs(x.pir)));
   const last = g.length - 1;
-  const bars = g.map((x, i) => `<div class="spark-col"><button class="spark-bar${x.pir < 0 ? " neg" : ""}${i === last ? " on" : ""}" data-g="${i}"
+  const bars = g.map((x, i) => `<div class="spark-col"><button class="spark-bar${x.min === 0 ? " dnp" : x.pir < 0 ? " neg" : ""}${i === last ? " on" : ""}" data-g="${i}"
       style="height:${Math.max(3, Math.round(Math.abs(x.pir) / hi * 40))}px" aria-label="R${x.round}: PIR ${x.pir}"></button><span class="spark-n">${x.pir}</span></div>`).join("");
   const line = (x) => `<div class="game">
       <div>${x.home ? "vs" : "@"} <b>${esc(tc(x.opp))}</b> <span class="${x.won ? "W" : "L"}">${x.won ? L("Ν", "W") : L("Η", "L")}</span> ${esc(x.score)}</div>
@@ -1060,6 +1066,7 @@ const INFO = {
   matchup: L("Ματσάρισμα: πόσο περισσότερο (▲) ή λιγότερο (▼) PIR δίνει ο αντίπαλος στη θέση του, σε σχέση με τον μέσο όρο της λίγκας.", "Matchup: how much more (▲) or less (▼) PIR the opponent gives up at his position, compared with the league average."),
   avail: L("Διαθεσιμότητα από το παιχνίδι και τα νέα: εκτός, ή η πιθανότητα να παίξει. Ανανεώνεται και 3 ώρες πριν τον πρώτο αγώνα.", "Availability from the game and the news: out, or the chance he plays. Also refreshed 3 hours before the first game."),
   back: L("Επιστρέφει μετά από απουσία: δεν έπαιξε σε κανένα από τα 3 τελευταία ματς της ομάδας του (τραυματισμός ή εκτός ροτάσιον). Όσοι γυρίζουν έτσι παίζουν συνήθως λιγότερα λεπτά: σε δύο σεζόν έφεραν 25–30% λιγότερα από τη φόρμα τους. Γι' αυτό η πρόβλεψή του είναι ήδη μειωμένη κατά 20%.", "Returning after an absence: he didn't play in any of his team's last 3 games (injury or out of the rotation). Players returning like this usually play fewer minutes: over two seasons they scored 25–30% below their form. That is why his prediction is already cut by 20%."),
+  drop: L("Εκτός rotation: τακτικός παίκτης (με αρκετά ματς φέτος) που δεν έπαιξε (0 λεπτά) στα τελευταία παιχνίδια της ομάδας του — ο αριθμός δείχνει πόσα. Σε δύο σεζόν, τέτοιοι παίκτες είχαν διάμεσο 0 points το επόμενο Round και έπαιξαν μόλις ~1 στις 4 φορές. Γι' αυτό η πρόβλεψή του είναι μειωμένη. Αν ξέρεις ότι απλώς ξεκουράστηκε και επιστρέφει, κρίνε το μόνος σου.", "Out of the rotation: a regular (enough games this season) who didn't play (0 minutes) in his team's most recent games — the number shows how many. Over two seasons such players had a median of 0 points the next Round and played only ~1 time in 4. That is why his prediction is cut. If you know he was merely rested and is coming back, use your own judgement."),
   few: L("Νέος στη EuroLeague: δεν έχει περσινή σεζόν εδώ, οπότε η πρόβλεψη στηρίζεται μόνο στα λίγα φετινά του ματς και είναι αβέβαιη. Ένα καλό ματς δεν είναι επίπεδο: σε παλιότερες σεζόν, τέτοιοι παίκτες με υψηλή πρόβλεψη έφεραν συχνά αρκετά λιγότερα. Η εικόνα καθαρίζει μετά από 4–5 ματς.", "New to the EuroLeague: no previous season here, so the prediction rests only on his few games this season and is uncertain. One good game is not a level: in past seasons such players with a high prediction often scored quite a bit less. The picture clears after 4–5 games."),
   pts: L("Points: τα πραγματικά points του στο τρέχον Round (πράσινα αν ξεπέρασε το xFPT). «–»: δεν έχει παίξει ακόμα.", "Points: his actual points in the current Round (green if above his xFPT). “–”: hasn't played yet."),
   pop: L("POP: τι ποσοστό των managers του παιχνιδιού τον έχει στην ομάδα του.", "POP: the share of the game's managers who have him in their team."),
@@ -1087,10 +1094,10 @@ const INFO = {
 // «Σχετικά»: every mark with the same text its tap shows
 const LEGEND = [[[["t-pick", "PICK"]], "pick"], [[["t-cap", "CAP"]], "cap"], [[["t-avoid", "AVOID"]], "avoid"],
   [[["t-up", "$▲"], ["t-down", "$▼"]], "dollar"], [[["t-out", "OUT"], ["t-q", "50%"]], "avail"], [[["t-out", "OUT"]], "roster"],
-  [[["t-new", "NEW"]], "few"], [[["t-back", "BACK"]], "back"], [[["t-back", "≈PRICE"]], "est"]];
+  [[["t-new", "NEW"]], "few"], [[["t-drop", BENCH + "×2"]], "drop"], [[["t-back", "BACK"]], "back"], [[["t-back", "≈PRICE"]], "est"]];
 function renderLegend() {
   const el = document.getElementById("legend");
-  if (el) el.innerHTML = LEGEND.map(([tags, k]) => `<dt>${tags.map(([c, t]) => `<span class="tag ${c}">${esc(t)}</span>`).join(" ")}</dt><dd>${esc(INFO[k])}</dd>`).join("");
+  if (el) el.innerHTML = LEGEND.map(([tags, k]) => `<dt>${tags.map(([c, t]) => `<span class="tag ${c}">${t.startsWith("<") ? t : esc(t)}</span>`).join(" ")}</dt><dd>${esc(INFO[k])}</dd>`).join("");
 }
 const pop = (r) => (r.popularity == null ? "" : `${f1(r.popularity)} %`);
 const ii = (k) => `<button type="button" class="ii" data-info="${k}" aria-label="${L("Τι σημαίνει", "What it means")}">ⓘ</button>`;

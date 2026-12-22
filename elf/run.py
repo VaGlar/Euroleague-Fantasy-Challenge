@@ -126,12 +126,14 @@ def predictions(season: int, extra: pd.DataFrame | None = None):
                & (games["phase"] == upcoming["phase"].iloc[0])]
     ctx = model.context_rows(fx, roster, ratings, pdev)
     ctx = ctx.merge(base[["base", "last3_pir", "season_pir", "prev_pir", "games", "season_min",
-                          "prev_min", "returning"]] if "prev_min" in base else base,
+                          "prev_min", "returning", "dropped", "dnp_run"]] if "prev_min" in base else base,
                     left_on="person_id", right_index=True, how="left")
     ctx = ctx.merge(roster[["person_id", "name"]], on="person_id", how="left")
     ctx["no_data"] = ctx["base"].isna()
     ctx["base"] = ctx["base"].fillna(0)
     ctx["returning"] = ctx.get("returning", pd.Series(False, index=ctx.index)).fillna(False).astype(bool)
+    ctx["dropped"] = ctx.get("dropped", pd.Series(False, index=ctx.index)).fillna(False).astype(bool)
+    ctx["dnp_run"] = ctx.get("dnp_run", pd.Series(0, index=ctx.index)).fillna(0).astype(int)
     ctx["xpir"] = model.xpir(ctx, p).clip(lower=0)
     ctx["xpir"] = model.fantasy_points(ctx["xpir"], ctx["margin"])  # +10% win bonus
     # the chance he is in the twelve at all (R&D 020): a player often left out is expected lower
@@ -912,7 +914,8 @@ def build(offline: bool = False) -> dict:
         base=("base", "first"), no_data=("no_data", "first"),
         season_pir=("season_pir", "first"), prev_pir=("prev_pir", "first"),
         season_min=("season_min", "first"), games=("games", "first"),
-        returning=("returning", "first"), unregistered=("unregistered", "first"))
+        returning=("returning", "first"), unregistered=("unregistered", "first"),
+        dropped=("dropped", "first"), dnp_run=("dnp_run", "first"))
     if "avail" not in now_round:
         now_round = now_round.assign(avail=1.0)
     nr = now_round.groupby("person_id").agg(x_now=("xpir", "sum"), opp=("opp", "first"),
@@ -1136,7 +1139,9 @@ def build(offline: bool = False) -> dict:
         "generated": datetime.now(timezone.utc).isoformat(), "season": CURRENT_SEASON,
         "round": rnd, "turns": trn,
         "players": table.assign(returning=table["returning"].fillna(False).astype(bool),
-                                unregistered=table["unregistered"].fillna(False).astype(bool))
+                                unregistered=table["unregistered"].fillna(False).astype(bool),
+                                dropped=table["dropped"].fillna(False).astype(bool),
+                                dnp_run=table["dnp_run"].fillna(0).astype(int))
                         .replace({np.nan: None}).to_dict("records"),
         "team_ratings": ratings.round(2).to_dict("records"),
         "fixtures": [{"round": int(f.round), "home": f.home, "away": f.away,
