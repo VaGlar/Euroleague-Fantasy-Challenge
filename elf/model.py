@@ -182,6 +182,43 @@ def absent_last3(cur_players: pd.DataFrame) -> pd.Series:
                             else np.nan) for pid, t in team_now.items()}, dtype=float)
 
 
+def rotation_status(cur_players: pd.DataFrame, p: dict | None = None) -> pd.DataFrame:
+    """Per player (R&D 026): his recent not-played run and whether he was a prior regular before it.
+
+    dnp_run   = his team's most recent games, since his first appearance with it, that he did not play
+                (no minutes — absent or dressed-DNP), counted as a tail of consecutive misses.
+    was_regular = before that run he played >= dropped_min_games AND >= dropped_min_rate of the games.
+
+    A dropped regular scores ~0 next round though his form still reads high; player_base uses this to
+    bring his xFPT down from the first missed game. Games are ordered by gamecode, as in absent_last3."""
+    p = p or params()
+    min_games, min_rate = int(p.get("dropped_min_games", 4)), float(p.get("dropped_min_rate", 0.5))
+    if cur_players.empty:
+        return pd.DataFrame(columns=["dnp_run", "was_regular"])
+    c = cur_players.sort_values("gamecode")
+    team_games = c.groupby("team")["gamecode"].apply(lambda s: list(dict.fromkeys(s)))
+    played = set(zip(c.loc[c["min"] > 0, "gamecode"], c.loc[c["min"] > 0, "person_id"]))
+    appeared = c.groupby("person_id")["gamecode"].apply(lambda s: set(s))
+    team_now = c.groupby("person_id")["team"].last()
+    out = {}
+    for pid, team in team_now.items():
+        games = team_games.get(team, [])
+        app = appeared.get(pid, set())
+        first = next((i for i, g in enumerate(games) if g in app), None)
+        seq = games[first:] if first is not None else []
+        on_floor = [(g, pid) in played for g in seq]  # True = he played that game
+        run = 0
+        for x in reversed(on_floor):
+            if x:
+                break
+            run += 1
+        before = on_floor[:len(on_floor) - run] if run else on_floor
+        n_played, n_before = sum(before), len(before)
+        regular = n_played >= min_games and (n_played / n_before if n_before else 0.0) >= min_rate
+        out[pid] = (run, bool(regular))
+    return pd.DataFrame.from_dict(out, orient="index", columns=["dnp_run", "was_regular"])
+
+
 def participation(cur_players: pd.DataFrame, prev_players: pd.DataFrame, cur_games: pd.DataFrame,
                   prev_games: pd.DataFrame, team_now: pd.Series, p: dict | None = None) -> pd.Series:
     """Per player: the chance he is on the team sheet at all (R&D 020). A player left out of the twelve
@@ -294,7 +331,17 @@ def player_base(cur_players: pd.DataFrame, prev_players: pd.DataFrame,
     # back after sitting out the team's last 3 games: he plays, but less (R&D 012c)
     b["miss3"] = absent_last3(cur_players) if not cur_players.empty else np.nan
     b["returning"] = b["miss3"].fillna(0) >= 3
-    b["base"] = blend(b, p) * np.where(b["returning"], p.get("return_factor", 1.0), 1.0)
+    raw = blend(b, p)
+    b["base"] = raw * np.where(b["returning"], p.get("return_factor", 1.0), 1.0)
+    # R&D 026: a prior regular who has stopped playing (recent not-played run) scores ~0 next round
+    # though his form still reads high. Bring him down from the first missed game - earlier and harder
+    # than `returning` (miss3 >= 3), which this supersedes for him.
+    st = rotation_status(cur_players, p) if not cur_players.empty else pd.DataFrame(columns=["dnp_run", "was_regular"])
+    b = b.join(st)
+    b["dnp_run"] = b["dnp_run"].fillna(0).astype(int)
+    b["was_regular"] = b["was_regular"].fillna(False)
+    b["dropped"] = b["was_regular"] & (b["dnp_run"] >= int(p.get("dropped_run", 1)))
+    b.loc[b["dropped"], "base"] = raw[b["dropped"]] * float(p.get("dropped_factor", 0.45))
     return b
 
 

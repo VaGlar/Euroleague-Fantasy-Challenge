@@ -299,6 +299,28 @@ def test_back_after_three_missed_games_is_scaled_down():
     assert 0.7 <= p["return_factor"] <= 0.85                     # between the two seasons' estimates
 
 
+def test_dropped_regular_is_scaled_down_from_the_first_missed_game():
+    """R&D 026: a prior regular (>= dropped_min_games, >= dropped_min_rate) who then misses his team's
+    most recent game(s) scores ~0 next round. His form is scaled by dropped_factor from the FIRST miss,
+    before `returning` (miss3 >= 3) would fire. A non-regular, or a player who played the last game, is
+    untouched."""
+    # team A plays games 1-6. D: regular (played 1-5), then absent game 6 -> run 1.
+    # R: plays all 6 (control, run 0). N: only game 5, then absent -> run 1 but not a regular.
+    rows = [(g, "D", 20, 10) for g in range(1, 6)] + [(g, "R", 20, 8) for g in range(1, 7)]
+    rows += [(5, "N", 15, 7)]
+    p = model.params()
+    b = model.player_base(_box(rows), pd.DataFrame(), p)
+    raw = model.blend(b, p)
+    assert b.loc["D", "dnp_run"] == 1 and b.loc["D", "was_regular"] and b.loc["D", "dropped"]
+    assert not b.loc["D", "returning"]                           # only 1 of the last 3 missed
+    assert b.loc["D", "base"] == pytest.approx(raw["D"] * p["dropped_factor"])
+    assert b.loc["N", "dnp_run"] == 1 and not b.loc["N", "was_regular"] and not b.loc["N", "dropped"]
+    assert b.loc["N", "base"] == pytest.approx(raw["N"])          # not a prior regular: untouched
+    assert b.loc["R", "dnp_run"] == 0 and not b.loc["R", "dropped"]
+    assert b.loc["R", "base"] == pytest.approx(8)                 # played the last game: full form
+    assert 0.0 <= p["dropped_factor"] <= 1.0 and p["dropped_run"] >= 1
+
+
 
 def test_participation_counts_left_out_games_but_not_injuries():
     """R&D 020: the chance of being on the sheet. A run of >= 3 missed games is an injury (known live,

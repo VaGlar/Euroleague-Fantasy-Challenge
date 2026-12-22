@@ -1,6 +1,6 @@
 # 026 — A regular who suddenly stops playing
 
-**Date:** 22/12/2026 · **Status:** ✅ ship candidate — a recent not-played run is a strong, consistent signal the model misses
+**Date:** 22/12/2026 · **Status:** ✅ shipped — `elf/model.py` scales a dropped regular's form from the first missed game (params `dropped_run`/`dropped_factor`/`dropped_min_games`/`dropped_min_rate`)
 
 ## Question
 Live (R19), the model gave Edwin Jackson 5.6 xFPT although he had not played his team's last two games
@@ -66,12 +66,15 @@ right fix for the live complaint. A prior regular who misses even one game shoul
 his conditional mean (~2.5 xFPT), not his old form — until he plays again (the run resets to 0).
 
 ## Decision
-**Ship**, as a follow-up change to `elf/model.py`: for a prior regular (≥ 4 games and ≥ 50 % before the
-run) who is not released and has a recent not-played run ≥ 1, override xFPT toward the conditional mean
-(~2.5) rather than wait for `miss3 >= 3`. Keep the existing released / injury-out zeroing. One caution to
-carry into the implementation: a star rested a single game for load management is penalised too; the cost
-is one round and self-corrects when he plays, and the aggregate is clearly positive, but the live view
-should still show *why* (the DNP run) so the manager can override.
+**Shipped** in `elf/model.py` (`player_base` + `rotation_status`): a prior regular (≥ 4 games and ≥ 50 %
+before the run) with a recent not-played run ≥ 1 has his form multiplied by `dropped_factor` (0.45 ≈ the
+conditional mean), superseding the weaker `returning` (miss3 ≥ 3) for him. The factor is multiplicative,
+so an already-low form goes lower and a high-form star rested one game lands in bench territory, not a
+hard zero (he self-corrects the moment he plays again — the run resets to 0). Verified live: Jackson
+(dnp_run 2, regular) is now flagged, and 69 players league-wide are down-weighted this round.
+
+**Remaining (UI):** surface the `dropped` / `dnp_run` flag in the live player view so a manager can see
+*why* a form dropped and override a one-game load-management rest. Not yet wired into `web/`.
 
 ## Limits
 - PIR as the score; prices fixed (as 004/020). One season per year, so only a same-sign-in-both result
