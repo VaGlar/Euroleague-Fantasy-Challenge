@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:44:05.746997+00:00",
+ "generated": "2026-12-22T22:08:48.993877+00:00",
  "rounds": [
   {
    "round": 1,
@@ -144,14 +144,22 @@
    "mae_naive": 6.8,
    "spearman": 0.371,
    "top20": 0.35
+  },
+  {
+   "round": 19,
+   "n": 90,
+   "mae_model": 6.4,
+   "mae_naive": 6.53,
+   "spearman": 0.352,
+   "top20": 0.5
   }
  ],
  "total": {
-  "n": 3101,
-  "mae_model": 6.71,
-  "mae_naive": 7.12,
+  "n": 3191,
+  "mae_model": 6.7,
+  "mae_naive": 7.1,
   "spearman": 0.328,
-  "top20": 0.322
+  "top20": 0.332
  },
  "experts": [
   {
