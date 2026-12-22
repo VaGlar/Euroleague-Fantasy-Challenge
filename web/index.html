@@ -2277,7 +2277,9 @@ function renderToday() {
   const coach = players.filter((r) => r.position === "Head Coach").sort(byX)[0];
   const capRow = (r) => `<li data-pid="${esc(r.person_id)}"><span class="n">${esc(nm(r.name))}${inj(r)}${exb(r)}</span>
       <span class="v"><b>${f1(r.x_now)}</b><small>xFPT</small></span><span class="m">${esc(tc(r.team))} · ${esc((r.position || "")[0] || "")} · ${gameOf(r)}${r.turn ? ` · <b>Turn ${r.turn}</b>` : ""}</span></li>`;
-  const top5 = court.filter(healthy).sort(byX).slice(0, 5);
+  // within a round the armband can move only to a player who hasn't played yet (game rule),
+  // so leave out anyone whose game this round is already over (report 2026-11-11, §2.2)
+  const top5 = court.filter((r) => healthy(r) && r.actual == null).sort(byX).slice(0, 5);
   const capList = (xs) => `<ul class="td-list">${xs.map(capRow).join("")}</ul>`;
   const capTurns = capList(top5.slice(0, 3))
     + (top5.length > 3 ? `<details class="td-more"><summary>+${top5.length - 3} ${L("ακόμα", "more")}</summary>${capList(top5.slice(3))}</details>` : "")
