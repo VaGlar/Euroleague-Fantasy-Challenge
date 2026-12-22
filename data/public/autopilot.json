@@ -2716,8 +2716,8 @@
   },
   {
    "round": 19,
-   "trades": 8,
-   "bank": 0.0,
+   "trades": 9,
+   "bank": 0.1,
    "squad": [
     {
      "id": 3843,
@@ -2819,15 +2819,15 @@
      "x_now": 6.2
     },
     {
-     "id": 3936,
-     "price": 4.6,
+     "id": 3950,
+     "price": 4.5,
      "position": "Forward",
-     "person_id": "011085",
-     "name": "ROGKAVOPOULOS, NIKOLAOS",
-     "team": "PAN",
+     "person_id": "004007",
+     "name": "DOBRIC, OGNJEN",
+     "team": "RED",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.2
+     "x_now": 4.5
     },
     {
      "id": 4061,
@@ -2841,8 +2841,8 @@
      "x_now": 3.6
     }
    ],
-   "x_total": 150.8,
-   "decided_at": "2026-12-22T05:08+00:00"
+   "x_total": 151.0,
+   "decided_at": "2026-12-22T08:48+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2853,7 +2853,7 @@
   "raw": 2187.6,
   "avg_raw": 1839.5
  },
- "generated": "2026-12-22T05:08:34.771528+00:00",
+ "generated": "2026-12-22T08:48:40.759935+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
