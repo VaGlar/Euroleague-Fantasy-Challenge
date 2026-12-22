@@ -2716,7 +2716,7 @@
   },
   {
    "round": 19,
-   "trades": 9,
+   "trades": 10,
    "bank": 0.1,
    "squad": [
     {
@@ -2775,6 +2775,17 @@
      "x_now": 18.1
     },
     {
+     "id": 11517,
+     "price": 10.1,
+     "position": "Guard",
+     "person_id": "015162",
+     "name": "WASHINGTON JR, TYTY",
+     "team": "ASV",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 14.3
+    },
+    {
      "id": 3938,
      "price": 7.1,
      "position": "Head Coach",
@@ -2784,17 +2795,6 @@
      "role": "coach",
      "captain": false,
      "x_now": 13.6
-    },
-    {
-     "id": 11547,
-     "price": 10.4,
-     "position": "Guard",
-     "person_id": "014737",
-     "name": "MOORE, WENDELL",
-     "team": "VIR",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 13.5
     },
     {
      "id": 10947,
@@ -2830,19 +2830,19 @@
      "x_now": 4.5
     },
     {
-     "id": 4061,
-     "price": 4.0,
+     "id": 3933,
+     "price": 4.3,
      "position": "Forward",
-     "person_id": "008084",
-     "name": "MANTZOUKAS, ELEFTHERIOS",
-     "team": "PAN",
+     "person_id": "013373",
+     "name": "CAVALIERE, LEOPOLD",
+     "team": "PRS",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 3.6
+     "x_now": 4.0
     }
    ],
-   "x_total": 151.0,
-   "decided_at": "2026-12-22T08:48+00:00"
+   "x_total": 151.9,
+   "decided_at": "2026-12-22T11:57+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2853,7 +2853,7 @@
   "raw": 2187.6,
   "avg_raw": 1839.5
  },
- "generated": "2026-12-22T08:48:40.759935+00:00",
+ "generated": "2026-12-22T11:57:21.171003+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
