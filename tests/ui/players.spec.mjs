@@ -262,8 +262,9 @@ test("a tag explains itself on a tap; «Σχετικά» lists every tag with th
   await page.locator("#players .tag.t-pick[data-info]:visible").first().click();
   await expect(page.locator("#tip")).toContainText("PICK: τον προτείνουν στήλες fantasy");
   await goTab(page, testInfo, "about");
-  await expect(page.locator("#legend dt")).toHaveCount(9);
+  await expect(page.locator("#legend dt")).toHaveCount(10);
   await expect(page.locator("#legend")).toContainText("δεν μπορεί να αγωνιστεί");
+  await expect(page.locator("#legend")).toContainText("Εκτός rotation");
 });
 
 test("«Παίκτες»: the simple view shows xFPT, total, opponent, matchup, price and POP; «Περισσότερα στοιχεία» adds the rest, remembered", async ({ page }, testInfo) => {
