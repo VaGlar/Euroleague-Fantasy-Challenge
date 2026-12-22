@@ -203,12 +203,12 @@ def transfers(squad: list[dict], pool: list[dict], bank: float, max_trades: int 
     When `max_trades` reaches the whole outfield (the game's unlimited-transfer windows,
     after rounds 6/13/18/23/28/34) the trade-count constraint `keep >= owned - max_trades`
     is almost free, so the MILP barely prunes and CBC can stop at its time limit on a
-    sub-optimal squad (R&D 008, 21/12: the live plan then kept dead weight). The same gate
-    is then one fast, reliable solve: give every owned player a `keep_bonus` of
-    `min_gain_per_trade`, so he is swapped only if a replacement gains more than that — no
-    trade-count loop, no time limit. R&D 008 found this scores the same over whole seasons
-    as taking every upgrade, with ~40% fewer trades. Pass rebuild_if_unlimited=False to force
-    the trade-count loop instead (the backtest, to compare)."""
+    sub-optimal squad (R&D 008, 21/12: the live plan then kept dead weight). Trades are free
+    in that window, so there is no reason to hold dead weight: rebuild to the max-EV squad in
+    one clean solve (no trade-count loop → no time limit; no keep bonus → no sticky bench
+    filler, which was the live R19 bug where a 5-x_h owned forward was kept over a strictly
+    better rebuild). Pass rebuild_if_unlimited=False to force the per-k loop instead (the
+    backtest, to compare)."""
     owned = {p["id"] for p in squad}
     budget = sum(float(p["price"]) for p in squad) + bank
     universe = {p["id"]: p for p in pool}
@@ -219,10 +219,7 @@ def transfers(squad: list[dict], pool: list[dict], bank: float, max_trades: int 
     base = _model(players, value, now, budget, owned=owned, max_trades=0)
     bonus = 0.0
     if rebuild_if_unlimited and max_trades >= outfield:
-        best = _model(players, value, now, budget, owned=owned, keep=keep,
-                      keep_bonus=min_gain_per_trade)  # unlimited: threshold via keep bonus, one solve
-        if best:  # the keep bonus is in best["objective"]; take it back out of the reported gain
-            bonus = min_gain_per_trade * sum(1 for p in best["team"] if p["id"] in owned)
+        best = _model(players, value, now, budget, owned=owned, keep=keep)  # unlimited: max-EV squad
     else:
         best, best_k = base, 0
         for k in range(1, max_trades + 1):
