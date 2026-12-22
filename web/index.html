@@ -1245,6 +1245,22 @@ function renderPlayers(flip) {
     }, { once: true });
   }));
 }
+// the big number on a phone card follows the active sort: sort by Total and Total shows there.
+// each entry gives [value, label] for a sort key; keys not here (name, opp, form) keep xFPT big.
+const BIGSTAT = {
+  x_now: (r) => [f1(r.x_now), "xFPT"],
+  actual: (r) => [r.actual == null ? "–" : f1(r.actual), "points"],
+  fpt_total: (r) => [r.fpt_total == null ? "–" : f1(r.fpt_total), L("Σύνολο", "Total")],
+  x3: (r) => [f1(xf3(r)), "xFPT3"],
+  season_pir: (r) => [f1(r.season_pir), L("PIR φέτος", "Season PIR")],
+  pos_dev: (r) => [matchup(r.pos_dev) || "–", L("Ματσάρ.", "Matchup")],
+  price: (r) => [r.price == null ? "–" : f1(r.price), "cr"],
+  price_chg: (r) => [chg(r.price_chg) || "–", L("Άνοδος price", "Price rise")],
+  price_last_chg: (r) => [chg(r.price_last_chg) || "–", L("Τελευτ. αλλαγή", "Last change")],
+  popularity: (r) => [pop(r) || "–", "POP"],
+  value: (r) => [r.value == null ? "–" : r.value.toFixed(2), "Value"],
+  ppc: (r) => [r.ppc == null ? "–" : r.ppc.toFixed(2), L("Points/cr", "Points/cr")],
+};
 function renderPlayersBody() {
   const pos = posSel(), team = $("#fteam").value, turn = $("#fturn").value, q = $("#fsearch").value.toLowerCase();
   const healthy = $("#fhealthy").checked, watch = $("#fwatch").checked;
@@ -1287,7 +1303,10 @@ function renderPlayersBody() {
   });
   $("#plist").innerHTML = rows.slice(0, 150).map((r) => `<div class="pcard" data-pid="${esc(r.person_id)}" style="${tcol(r.team)}">
     <div class="pn">${cbox(r)}${wstar(r)}${esc(nm(r.name))}${avb(r)}${newb(r)}${exb(r)}${dol(r)}</div>
-    <div class="px"><b>${f1(r.x_now)}</b><small>xFPT${ii("xpts")}</small>${r.actual != null ? `<span class="h"><b class="${r.actual >= (r.x_now ?? 0) ? "up" : "down"}">${f1(r.actual)}</b> <small>points</small></span>` : ""}<span class="h more">${f1(xf3(r))} <small>xFPT3</small></span></div>
+    <div class="px">${(() => { const [bv, bl] = (BIGSTAT[sortKey] || BIGSTAT.x_now)(r);
+      return `<b>${bv}</b><small>${bl}${sortKey === "x_now" ? ii("xpts") : ""}</small>`
+        + (r.actual != null && sortKey !== "actual" ? `<span class="h"><b class="${r.actual >= (r.x_now ?? 0) ? "up" : "down"}">${f1(r.actual)}</b> <small>points</small></span>` : "")
+        + (sortKey === "x_now" ? `<span class="h more">${f1(xf3(r))} <small>xFPT3</small></span>` : `<span class="h">${f1(r.x_now)} <small>xFPT</small></span>`); })()}</div>
     <div class="pm">${esc(tc(r.team))} · ${esc((r.position || "")[0] || "")}${r.price != null ? ` · <b>${f1(r.price)}cr</b><span class="more">${chg(r.price_chg)}</span>` : ""}${pop(r) ? ` · POP ${pop(r)}` : ""}${r.fpt_total != null ? ` · ${L("Σύνολο", "Total")} <b>${f1(r.fpt_total)}</b>` : ""} · ${gameOf(r)} ${matchup(r.pos_dev)}</div>
     ${watch ? `<div class="pm">${wsince(r, "")}</div>` : ""}
     ${Array.isArray(r.spark) && r.spark.length ? `<div class="pm more">${sparkSmall(r.spark)}</div>` : ""}
