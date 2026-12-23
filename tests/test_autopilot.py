@@ -318,3 +318,19 @@ def test_seed_command_writes_the_seed_file(pub, tmp_path, monkeypatch):
     autopilot.main([f"1:{f}", f"1.2:{f}", f"2:{f}"])
     seed = json.loads((pub.parent / "autopilot_seed.json").read_text())
     assert [e["round"] for e in seed["rounds"]] == [1, 2]
+
+
+@pytest.mark.parametrize("model_total, expected", [(999.0, 1), (0.0, 300)])
+def test_model_position_stays_inside_the_board(monkeypatch, model_total, expected):
+    """PR 89: the model is placed by its gap to the owner on the closest board. Far above or below
+    everyone, the offset could leave the board (rank_of answers teams + 1 below the last team): the
+    position stays within 1..teams. Tester, report 2026-12-23."""
+    totals = [300.0 - i for i in range(300)]
+    fake_standings(monkeypatch, totals)
+    pos = autopilot.fantasy.model_position(model_total, 280.0, 21, 7, 300, [55])
+    assert pos == expected
+
+
+def test_model_position_without_any_board_is_none(monkeypatch):
+    monkeypatch.setattr(autopilot.fantasy, "get", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("down")))
+    assert autopilot.fantasy.model_position(250.0, 280.0, 21, 7, 300, [55, None]) is None
