@@ -47,6 +47,24 @@ test.describe("public edition", () => {
     await expect(court(page)).toHaveCount(11);
   });
 
+  // PR 94: a proposed player who is no longer in the players' list is left out, and the message says how many
+  // (before, the team came in short without a word). Expected: the PR 94 description.
+  for (const [drop, msg] of [[0, "άλλαξε όσους δεν έχεις"], [1, "1 παίκτης δεν βρέθηκε"], [2, "2 παίκτες δεν βρέθηκαν"]]) {
+    test(`set-up: «start from the proposed team» with ${drop} of its players missing from the list`, async ({ page }) => {
+      await page.route(/\/predictions\.json(\?|$)/, async (route) => {
+        if (route.request().method() !== "GET") return route.continue();   // the refresh check is a HEAD (no body)
+        const r = await route.fetch(), j = await r.json();
+        const gone = new Set(j.best_team.team.slice(0, drop).map((p) => p.id));
+        await route.fulfill({ response: r, json: { ...j, players: j.players.filter((p) => !gone.has(p.fantasy_id)) } });
+      });
+      await open(page, "public", { tab: "team" });
+      await page.locator("#tmStartBest").click();
+      await expect(page.locator("#tmtoast")).toContainText(msg);
+      await expect(page.locator("#team .tm-setchip")).toHaveCount(11 - drop);
+      if (drop) await expect(page.locator("#tmFinish")).toBeDisabled();     // the gaps must be filled first
+    });
+  }
+
   test("set-up: empty court, pick 11, purchase price, over-budget warning, remove, save", async ({ page }) => {
     const errors = await open(page, "public", { tab: "team" });
     await expect(page.locator("#team .tm-h")).toHaveText("Φτιάξε την ομάδα σου");

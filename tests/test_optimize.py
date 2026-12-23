@@ -429,3 +429,18 @@ def test_the_option_value_counts_only_while_on_the_bench():
     assert next(p["role"] for p in plain["team"] if p["id"] == 4) == "πάγκος"
     bonus = optimize._model(sq, "x_now", "x_now", bench_bonus={4: 2.5}, **args)
     assert bonus["objective"] - plain["objective"] == pytest.approx(2.5)
+
+
+@pytest.mark.parametrize("seed", [1, 3, 5, 7])
+def test_unlimited_window_rebuild_is_stable(seed):
+    """PR 90/91 dropped the keep bonus in the unlimited window, so nothing holds an owned player any more.
+    A rebuilt squad must then be a fixed point: asked again on the same market, the optimizer proposes no
+    trade (a trade that gains nothing only costs the user taps and risk). Tester, report 2026-12-23."""
+    pl = pool(seed=seed)
+    start = cheapest_squad(pl)
+    outfield = sum(1 for p in start if p["position"] != "Head Coach")
+    first = optimize.transfers(start, pl, BUDGET - sum(p["price"] for p in start), max_trades=outfield)
+    by_id = {p["id"]: p for p in pl}
+    rebuilt = [dict(by_id[p["id"]]) for p in first["result"]["team"]]
+    again = optimize.transfers(rebuilt, pl, first["bank_after"], max_trades=outfield)
+    assert again["in"] == [] and again["out"] == [] and again["gain"] == 0
