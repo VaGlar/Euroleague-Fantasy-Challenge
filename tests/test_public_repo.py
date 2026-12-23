@@ -139,3 +139,26 @@ def test_ui_fixtures_hold_no_article_text_and_no_personal_report(name):
     else:
         public = json.loads((REPO / "tests" / "ui" / "fixtures" / "report_public.json").read_text())
         assert fx == public, "the UI fixture report is the public one (the personal one lists the owner's trades)"
+
+
+def _owner_keys(o):
+    """Every key that names the owner's own numbers (my_*), at any depth."""
+    if isinstance(o, dict):
+        return {k for k in o if str(k).startswith("my_")} | {k for v in o.values() for k in _owner_keys(v)}
+    if isinstance(o, list):
+        return {k for v in o for k in _owner_keys(v)}
+    return set()
+
+
+@pytest.mark.xfail(strict=True, reason="KNOWN LEAK: the sanitizer strips my_* from the rounds only; the old "
+                   "rank_probe keeps the owner's total and position in the public autopilot.json (report 2026-12-23, §8)")
+def test_the_public_autopilot_has_no_owner_number_at_any_depth():
+    """publish.py says «the autopilot is public; the owner's own points are not». The sanitizer drops my_pts
+    and my_rank from each round, but the state also carries rank_probe (PR 84/88, no longer written since
+    PR 89 but kept by load/save) with my_total and my_pos. Synthetic numbers here; booleans only in the
+    assertion, the log is public."""
+    from elf import publish
+    state = {"rounds": [{"round": 1, "pts": 100.0, "rank": 5, "my_pts": 1.0, "my_rank": 2}],
+             "rank_probe": {"my_total": 1.0, "my_pos": 2, "round": 1, "boards": {"1": 3}}}
+    left = bool(_owner_keys(publish.PUBLIC_FILES["autopilot.json"](state)))
+    assert not left, "an owner's number is left in the public autopilot.json"
