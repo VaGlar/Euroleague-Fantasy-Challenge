@@ -2872,18 +2872,7 @@
      "team": "MIL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 23.4
-    },
-    {
-     "id": 3850,
-     "price": 15.3,
-     "position": "Guard",
-     "person_id": "007027",
-     "name": "MALEDON, THEO",
-     "team": "MAD",
-     "role": "5άδα",
-     "captain": true,
-     "x_now": 19.4
+     "x_now": 24.6
     },
     {
      "id": 7424,
@@ -2893,19 +2882,19 @@
      "name": "DIARRA, ALIOU",
      "team": "VIR",
      "role": "5άδα",
-     "captain": false,
-     "x_now": 18.4
+     "captain": true,
+     "x_now": 19.3
     },
     {
-     "id": 4247,
-     "price": 13.7,
+     "id": 3850,
+     "price": 15.3,
      "position": "Guard",
-     "person_id": "010568",
-     "name": "JONES, CHRIS",
-     "team": "RED",
+     "person_id": "007027",
+     "name": "MALEDON, THEO",
+     "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.1
+     "x_now": 18.9
     },
     {
      "id": 7221,
@@ -2914,9 +2903,20 @@
      "person_id": "008192",
      "name": "TUBELIS, AZUOLAS",
      "team": "ZAL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 18.7
+    },
+    {
+     "id": 4247,
+     "price": 13.7,
+     "position": "Guard",
+     "person_id": "010568",
+     "name": "JONES, CHRIS",
+     "team": "RED",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 17.8
+     "x_now": 18.1
     },
     {
      "id": 11545,
@@ -2925,7 +2925,7 @@
      "person_id": "012707",
      "name": "CARR, MARCUS",
      "team": "VIR",
-     "role": "6ος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 14.4
     },
@@ -2958,7 +2958,7 @@
      "person_id": "003527",
      "name": "ABASS, AWUDU",
      "team": "VIR",
-     "role": "5άδα",
+     "role": "6ος",
      "captain": false,
      "x_now": 6.1
     },
@@ -2985,8 +2985,8 @@
      "x_now": 4.0
     }
    ],
-   "x_total": 147.3,
-   "decided_at": "2026-12-22T22:08+00:00"
+   "x_total": 149.5,
+   "decided_at": "2026-12-23T05:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -2997,7 +2997,7 @@
   "raw": 2187.6,
   "avg_raw": 1839.5
  },
- "generated": "2026-12-22T22:08:49.582376+00:00",
+ "generated": "2026-12-23T05:08:56.706326+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
