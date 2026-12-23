@@ -1161,7 +1161,11 @@
       const sb = document.getElementById("tmStartBest");
       if (sb) sb.onclick = () => {
         setup.players = best.team.map((p) => ({ id: p.id, price: row(p.id)?.price ?? p.price })).filter((x) => row(x.id));
-        render(best); toast(L("Η προτεινόμενη ομάδα μπήκε· άλλαξε όσους δεν έχεις", "The proposed team is in; swap the ones you don't have"));
+        const miss = best.team.length - setup.players.length;   // players no longer in P.players are dropped — say so
+        render(best); toast(miss
+          ? L(`Η προτεινόμενη ομάδα μπήκε· ${miss} ${miss === 1 ? "παίκτης δεν βρέθηκε" : "παίκτες δεν βρέθηκαν"} — συμπλήρωσε τα κενά`,
+              `The proposed team is in; ${miss} ${miss === 1 ? "player" : "players"} not found — fill the gaps`)
+          : L("Η προτεινόμενη ομάδα μπήκε· άλλαξε όσους δεν έχεις", "The proposed team is in; swap the ones you don't have"));
       };
       document.querySelectorAll("#team .tm-slot").forEach((b) => b.onclick = () => pickSheet(b.dataset.pos, best));
       document.querySelectorAll("#team [data-set]").forEach((c) => {

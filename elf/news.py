@@ -392,6 +392,7 @@ _COMBINING = re.compile(r"[\u0300-\u036f]")
 
 def _strings(d: dict):
     yield d.get("summary_el", "")
+    yield d.get("summary_en", "")   # the English edition comes from the same call, so gate it too
     for key in ("availability", "expert"):
         for it in d.get(key) or []:
             yield from (v for v in it.values() if isinstance(v, str))
