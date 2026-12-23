@@ -2856,34 +2856,26 @@
      "captain": 3843,
      "at": "2026-12-22T22:08+00:00"
     }
-   }
+   },
+   "pts": 170.8,
+   "raw": 153.7,
+   "avg_raw": 118.6
   },
   {
    "round": 20,
    "trades": 2,
-   "bank": 0.6,
+   "bank": 0.3,
    "squad": [
     {
-     "id": 3843,
-     "price": 17.3,
-     "position": "Center",
-     "person_id": "012878",
-     "name": "WRIGHT, MOSES",
-     "team": "MIL",
-     "role": "5άδα",
-     "captain": false,
-     "x_now": 24.6
-    },
-    {
-     "id": 7424,
-     "price": 13.8,
-     "position": "Center",
-     "person_id": "014108",
-     "name": "DIARRA, ALIOU",
-     "team": "VIR",
+     "id": 3903,
+     "price": 17.5,
+     "position": "Guard",
+     "person_id": "009846",
+     "name": "BRYANT, ELIJAH",
+     "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 19.3
+     "x_now": 22.6
     },
     {
      "id": 3850,
@@ -2894,18 +2886,29 @@
      "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.9
+     "x_now": 20.1
     },
     {
-     "id": 7221,
+     "id": 7424,
      "price": 13.8,
-     "position": "Forward",
-     "person_id": "008192",
-     "name": "TUBELIS, AZUOLAS",
-     "team": "ZAL",
+     "position": "Center",
+     "person_id": "014108",
+     "name": "DIARRA, ALIOU",
+     "team": "VIR",
      "role": "5άδα",
      "captain": false,
-     "x_now": 18.7
+     "x_now": 20.1
+    },
+    {
+     "id": 3843,
+     "price": 17.3,
+     "position": "Center",
+     "person_id": "012878",
+     "name": "WRIGHT, MOSES",
+     "team": "MIL",
+     "role": "5άδα",
+     "captain": false,
+     "x_now": 19.8
     },
     {
      "id": 4247,
@@ -2916,29 +2919,18 @@
      "team": "RED",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 18.1
+     "x_now": 17.6
     },
     {
-     "id": 11545,
-     "price": 10.4,
-     "position": "Guard",
-     "person_id": "012707",
-     "name": "CARR, MARCUS",
-     "team": "VIR",
+     "id": 3869,
+     "price": 6.2,
+     "position": "Forward",
+     "person_id": "012613",
+     "name": "JANTUNEN, MIKAEL",
+     "team": "MAD",
      "role": "5άδα",
      "captain": false,
-     "x_now": 14.4
-    },
-    {
-     "id": 4172,
-     "price": 6.3,
-     "position": "Head Coach",
-     "person_id": "WAV",
-     "name": "SCARIOLO, SERGIO",
-     "team": "HTA",
-     "role": "coach",
-     "captain": false,
-     "x_now": 9.3
+     "x_now": 8.7
     },
     {
      "id": 10947,
@@ -2947,9 +2939,20 @@
      "person_id": "JUJ",
      "name": "HUERTAS, MARCELINHO",
      "team": "DUB",
-     "role": "πάγκος",
+     "role": "6ος",
      "captain": false,
-     "x_now": 8.4
+     "x_now": 7.0
+    },
+    {
+     "id": 3938,
+     "price": 7.1,
+     "position": "Head Coach",
+     "person_id": "000019",
+     "name": "NAVARRO, IBON",
+     "team": "RED",
+     "role": "coach",
+     "captain": false,
+     "x_now": 6.5
     },
     {
      "id": 7230,
@@ -2958,7 +2961,7 @@
      "person_id": "003527",
      "name": "ABASS, AWUDU",
      "team": "VIR",
-     "role": "6ος",
+     "role": "πάγκος",
      "captain": false,
      "x_now": 6.1
     },
@@ -2971,7 +2974,7 @@
      "team": "RED",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.5
+     "x_now": 4.8
     },
     {
      "id": 3933,
@@ -2982,22 +2985,22 @@
      "team": "PRS",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.0
+     "x_now": 4.7
     }
    ],
-   "x_total": 149.5,
-   "decided_at": "2026-12-23T13:09+00:00"
+   "x_total": 145.3,
+   "decided_at": "2026-12-23T22:09+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
  "start_round": 1,
  "total": {
-  "rounds": 18,
-  "pts": 2505.9,
-  "raw": 2187.6,
-  "avg_raw": 1839.5
+  "rounds": 19,
+  "pts": 2676.7,
+  "raw": 2341.3,
+  "avg_raw": 1958.1
  },
- "generated": "2026-12-23T13:09:19.173776+00:00",
+ "generated": "2026-12-23T22:09:34.848820+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
