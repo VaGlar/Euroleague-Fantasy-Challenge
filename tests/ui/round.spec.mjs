@@ -116,11 +116,9 @@ test("Round: «Για Captain» is the 5 best healthy court players by xFPT; the
   for (const r of five) await expect(cap.locator(`li[data-pid="${r.person_id}"]`)).toContainText(`Turn ${r.turn}`);
 });
 
-// Known bug (owner, 11/11): within a round the captain can move only to a player who hasn't played yet,
-// so «Για Captain» must leave out who has played. Today the list keeps him, with «Turn n».
-// Pinned with test.fail(): it turns red when the bug is fixed; then drop the test.fail line.
+// Within a round the captain can move only to a player who hasn't played yet (owner, 11/11),
+// so «Για Captain» must leave out anyone whose game this round is over. Fixed 22/12.
 test("Round: «Για Captain» leaves out a player who has already played this round", async ({ page }) => {
-  test.fail(true, "KNOWN BUG: «Για Captain» keeps players who already played (report 2026-11-11, §2.2)");
   const healthy = (r) => r.avail_game == null || r.avail_game >= 1;
   const best = PRED.players.filter((r) => r.x_now != null && r.position !== "Head Coach" && healthy(r))
     .sort((a, b) => b.x_now - a.x_now)[0];
