@@ -61,7 +61,8 @@ def _model(players: list[dict], value: str, now: str, budget: float,
            bench_bonus: dict | None = None, bench_only: set | None = None,
            no_captain: set | None = None, later: dict | None = None,
            stay_or_bench: dict | None = None, formations: dict | None = None,
-           stay_forms: dict | None = None, keep_bonus: float = 0.0):
+           stay_forms: dict | None = None, keep_bonus: float = 0.0,
+           locked: dict | None = None):
     """Build and solve. players: dicts with id, position, price, <value>, <now>.
     `later`: {id: turns after the current one} (`later_turn_steps`); they start (five / sixth
     man) only if the lineup is impossible otherwise (big penalty per such starter and turn),
@@ -99,6 +100,8 @@ def _model(players: list[dict], value: str, now: str, budget: float,
             obj += [-LATER_PENALTY * later[p["id"]] * full, -CAP_LATER_PENALTY * later[p["id"]] * cap[i]]
         if stay_or_bench and p["id"] in stay_or_bench:
             m += (six if stay_or_bench[p["id"]] == "5άδα" else five)[i] == 0
+        if locked and p["id"] in locked:   # match in progress: frozen in his exact role, not even the bench
+            m += (five if locked[p["id"]] == "5άδα" else six)[i] == 1
     m += pulp.lpSum(obj)
     m += pulp.lpSum(float(players[i]["price"]) * pick[i] for i in ids) <= budget + 1e-6
     for pos, n in SQUAD.items():
@@ -240,21 +243,26 @@ def transfers(squad: list[dict], pool: list[dict], bank: float, max_trades: int 
 def lineup_in_round(squad: list[dict], now="x_now", formations: dict | None = None,
                     stay_forms: dict | None = None):
     """Lineup during a round (game rules, confirmed by its 422 "Illegal moves"):
-      * a player who already played can only leave the starting six for the bench:
+      * a player whose match is over can only leave the starting six for the bench:
         he cannot move five <-> sixth man, and a played bench player cannot enter;
+      * a player whose match is in progress (`locked`) is frozen in his exact role: a locked
+        starter cannot even go to the bench, he keeps five / sixth man as it is now;
       * the armband can move, but only to a player who has not played yet;
       * (/lineup, `formations` + `stay_forms`) a played starter keeps his court slot, and the five's
         slots go by position (422 "Every player must be in the right court position"): he can stay
         only with a formation that puts his position on his slot.
     Players who played carry their real points in `now`."""
     played = {p["id"]: p for p in squad if p.get("played") and p["position"] != "Head Coach"}
+    locked = {i: p.get("cur_role") for i, p in played.items()
+              if p.get("locked") and p.get("cur_role") in ("5άδα", "6ος")}
     stay_or_bench = {i: p.get("cur_role") for i, p in played.items()
-                     if p.get("cur_role") in ("5άδα", "6ος")}
+                     if not p.get("locked") and p.get("cur_role") in ("5άδα", "6ος")}
     bench_only = {i for i, p in played.items() if p.get("cur_role") == "πάγκος"}
     no_cap = {i for i, p in played.items() if not p.get("cur_captain")}
     return _model(squad, now, now, budget=1e9, fixed={p["id"] for p in squad},
                   bench_only=bench_only, no_captain=no_cap, stay_or_bench=stay_or_bench,
-                  later=later_turn_steps(squad), formations=formations, stay_forms=stay_forms)
+                  locked=locked, later=later_turn_steps(squad), formations=formations,
+                  stay_forms=stay_forms)
 
 
 def defer_later_turns(team: list[dict]) -> tuple[list[dict], list[dict]]:

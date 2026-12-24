@@ -91,13 +91,17 @@ def load_state():
 
     squad = []
     for p in players:
-        # a real score on the live roster means he played, even if match_played lags or our results
-        # (done) haven't caught up yet — so a played player is valued at his actual points, not xFPT
-        played = bool(p.get("match_played")) or bool(p.get("pts")) or team_of.get(p["id"]) in done
+        # three states: the game locks a player while his match is in progress (he keeps his exact
+        # role and slot), and once it is over the played rules apply (valued at his actual points).
+        # "in progress" = a live score but the game not over yet (match_played still False and his
+        # team not in done); a finished match may show either its match_played flag or a done team.
+        finished = bool(p.get("match_played")) or team_of.get(p["id"]) in done
+        started = bool(p.get("match_played")) or bool(p.get("pts"))  # the game has him on court
+        played = started or finished                         # on court with real points, not xFPT
         pos = p["position"]["name"]
         squad.append({
             "id": p["id"], "position": pos if pos in POS else "Head Coach", "price": 0.0,
-            "name": p.get("last_name", ""), "played": played,
+            "name": p.get("last_name", ""), "played": played, "locked": started and not finished,
             "x_now": float(p.get("pts") or 0) if played else float(xnow.get(p["id"]) or 0),
             "cur_role": roles.get(p["id"], "coach"), "cur_captain": bool(p.get("is_captain")),
             "court_position": p["court_position"],

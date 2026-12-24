@@ -189,6 +189,28 @@ def test_in_round_armband_goes_only_to_unplayed_players():
     assert cap["id"] in (3, 8, 10), "το x2 πάει σε παίκτη του T2"
 
 
+def test_in_round_a_player_mid_match_is_frozen_in_his_role():
+    # the game locks a player while his match is in progress: a five player with 2 live points keeps
+    # the five even though a strong bench Forward would score more. Once his match is over (not locked)
+    # the played rule applies and he can go to the bench.
+    def sq(locked):
+        s = squad_t1_t2()
+        for p in s:
+            p["turn"] = 1                      # same turn, so no later-turn penalty muddies the swap
+            p["cur_role"] = T1_LINEUP.get(p["id"], "coach")
+            p["cur_captain"] = p["id"] == 1
+            if p["id"] == 8:                   # strong bench Forward, not yet played
+                p["x_now"] = 40
+            if p["id"] == 5:                   # Forward in the five, only 2 live points
+                p.update(played=True, locked=locked, x_now=2)
+        return s
+    frozen = optimize.lineup_in_round(sq(True))["team"]
+    assert roles_of(frozen, 5) == "5άδα", "ματς σε εξέλιξη: μένει στην πεντάδα"
+    check_lineup(frozen)
+    over = optimize.lineup_in_round(sq(False))["team"]
+    assert roles_of(over, 5) == "πάγκος", "ματς τελειωμένο με 2 πόντους: βγαίνει στον πάγκο"
+
+
 def test_in_round_played_bench_player_stays_and_played_player_cannot_take_armband():
     sq = squad_t1_t2()
     for p in sq:

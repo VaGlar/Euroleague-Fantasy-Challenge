@@ -390,12 +390,13 @@ _MIXED = re.compile(r"[A-Za-z][\u0370-\u03ff\u1f00-\u1fff]|[\u0370-\u03ff\u1f00-
 _COMBINING = re.compile(r"[\u0300-\u036f]")
 
 
-def _strings(d: dict):
-    yield d.get("summary_el", "")
-    yield d.get("summary_en", "")   # the English edition comes from the same call, so gate it too
-    for key in ("availability", "expert"):
-        for it in d.get(key) or []:
-            yield from (v for v in it.values() if isinstance(v, str))
+def _groups(d: dict):
+    # each edition is judged on its own, so a clean summary can't dilute a broken one in another language
+    yield (d.get("summary_el", "") or "").split()
+    yield (d.get("summary_en", "") or "").split()
+    notes = [w for key in ("availability", "expert") for it in d.get(key) or []
+             for v in it.values() if isinstance(v, str) for w in v.split()]
+    yield notes
 
 
 def _bad(word: str) -> bool:
@@ -421,10 +422,12 @@ def repair(d: dict) -> dict:
 
 def garbled(d: dict, share: float = 0.02) -> bool:
     """Words with a «%», Latin and Greek letters mixed, or a stray combining mark: a few are a slip,
-    more than `share` of the words (and at least 3) is a broken answer."""
-    words = [w for s in _strings(d) for w in s.split()]
-    bad = sum(1 for w in words if _bad(w))
-    return bad >= 3 and bad > share * len(words)
+    more than `share` of the words (and at least 3) is a broken answer. Each edition (Greek summary,
+    English summary, the notes) is judged on its own, so a clean one can't hide a broken one."""
+    def broken(words):
+        bad = sum(1 for w in words if _bad(w))
+        return bad >= 3 and bad > share * len(words)
+    return any(broken(g) for g in _groups(d))
 
 
 _UNSTABLE = ("preview", "exp", "omni", "live", "audio", "image", "tts", "thinking", "embedding")
