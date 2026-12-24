@@ -2859,16 +2859,20 @@
    },
    "pts": 170.8,
    "raw": 153.7,
-   "avg_raw": 118.6
+   "avg_raw": 118.6,
+   "teams": 524822,
+   "rank_final": true,
+   "rank_cal": true,
+   "rank": 32042
   },
   {
    "round": 20,
    "trades": 2,
-   "bank": 0.2,
+   "bank": 0.1,
    "squad": [
     {
      "id": 11549,
-     "price": 16.9,
+     "price": 17.0,
      "position": "Center",
      "person_id": "000898",
      "name": "VALANCIUNAS, JONAS",
@@ -2879,7 +2883,7 @@
     },
     {
      "id": 3850,
-     "price": 15.3,
+     "price": 15.4,
      "position": "Guard",
      "person_id": "007027",
      "name": "MALEDON, THEO",
@@ -2890,7 +2894,7 @@
     },
     {
      "id": 7424,
-     "price": 13.8,
+     "price": 14.3,
      "position": "Center",
      "person_id": "014108",
      "name": "DIARRA, ALIOU",
@@ -2901,7 +2905,7 @@
     },
     {
      "id": 4247,
-     "price": 13.7,
+     "price": 14.2,
      "position": "Guard",
      "person_id": "010568",
      "name": "JONES, CHRIS",
@@ -2912,7 +2916,7 @@
     },
     {
      "id": 7221,
-     "price": 13.8,
+     "price": 13.9,
      "position": "Forward",
      "person_id": "008192",
      "name": "TUBELIS, AZUOLAS",
@@ -2923,7 +2927,7 @@
     },
     {
      "id": 11545,
-     "price": 10.4,
+     "price": 10.7,
      "position": "Guard",
      "person_id": "012707",
      "name": "CARR, MARCUS",
@@ -2934,7 +2938,7 @@
     },
     {
      "id": 10947,
-     "price": 6.0,
+     "price": 5.7,
      "position": "Guard",
      "person_id": "JUJ",
      "name": "HUERTAS, MARCELINHO",
@@ -2945,7 +2949,7 @@
     },
     {
      "id": 3938,
-     "price": 7.1,
+     "price": 7.2,
      "position": "Head Coach",
      "person_id": "000019",
      "name": "NAVARRO, IBON",
@@ -2967,7 +2971,7 @@
     },
     {
      "id": 3950,
-     "price": 4.5,
+     "price": 4.6,
      "position": "Forward",
      "person_id": "004007",
      "name": "DOBRIC, OGNJEN",
@@ -2978,7 +2982,7 @@
     },
     {
      "id": 3933,
-     "price": 4.3,
+     "price": 4.2,
      "position": "Forward",
      "person_id": "013373",
      "name": "CAVALIERE, LEOPOLD",
@@ -2989,7 +2993,7 @@
     }
    ],
    "x_total": 143.5,
-   "decided_at": "2026-12-24T05:08+00:00"
+   "decided_at": "2026-12-24T07:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3000,7 +3004,7 @@
   "raw": 2341.3,
   "avg_raw": 1958.1
  },
- "generated": "2026-12-24T05:08:50.963808+00:00",
+ "generated": "2026-12-24T07:08:50.068698+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
