@@ -414,11 +414,6 @@ def test_the_body_has_one_captain_and_never_the_coach(monkeypatch, public):
     assert len(caps) == 1 and caps[0] != 11, "11 = the Head Coach"
 
 
-IN_PLAY = pytest.mark.xfail(strict=True, reason="KNOWN BUG: a player whose game is still on is valued at his "
-                            "partial score and can be benched; the game locks him (report 2026-12-23, §6.1)")
-
-
-@IN_PLAY
 def test_a_starter_whose_game_is_still_on_keeps_his_role(monkeypatch, public):
     """Owner, 23/12: the game locks a player while his game is on. PR 83 counts any live score as «played»,
     so a starter at half-time with 2 points is valued at 2 (not his xFPT 18) and the optimizer sends him

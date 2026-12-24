@@ -5,8 +5,6 @@ too (the gap of report 2026-11-17, §2.1, is closed).
 PR 94 counts all the words together, so a clean English summary dilutes a broken Greek one: an answer that
 is broken by itself must stay broken when a clean edition is added next to it (adding a gate must not
 weaken the one there was). Report 2026-12-23, §2.1."""
-import pytest
-
 from elf import news
 
 GREEK = "Ο Montero είναι σε φόρμα και παίζει απόψε απέναντι στη Fenerbahce με καλό πρόγραμμα. " * 3
@@ -31,20 +29,14 @@ def test_a_clean_english_summary_does_not():
 BROKEN_EL = " ".join(["καλή"] * 100) + " καλόs επιστροͯdής Χαμηλ%"
 CLEAN_EN = "Montero is in good form tonight. " * 20       # 120 clean words
 
-DILUTED = pytest.mark.xfail(strict=True, reason="KNOWN BUG: garbled() pools the words of both summaries, "
-                            "a clean English one hides a broken Greek one (report 2026-12-23, §2.1)")
-
-
 def test_the_greek_summary_alone_is_broken():
     assert news.garbled({"summary_el": BROKEN_EL, "availability": [], "expert": []})
 
 
-@DILUTED
 def test_a_clean_english_summary_does_not_hide_a_broken_greek_one():
     assert news.garbled({"summary_el": BROKEN_EL, "summary_en": CLEAN_EN, "availability": [], "expert": []})
 
 
-@DILUTED
 def test_a_clean_greek_summary_does_not_hide_a_broken_english_one():
     broken_en = " ".join(["good"] * 100) + " gοod fοrm tοnight"   # Greek ο in 3 Latin words
     assert news.garbled({"summary_el": " ".join(["καλή"] * 120), "summary_en": broken_en,
