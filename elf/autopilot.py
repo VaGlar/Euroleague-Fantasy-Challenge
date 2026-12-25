@@ -51,6 +51,7 @@ def load() -> dict:
 
 
 def _save(state: dict) -> None:
+    state.pop("rank_probe", None)   # the PR 84/88 diagnostic (owner's total/position): no longer kept
     state["generated"] = datetime.now(timezone.utc).isoformat()
     _path().write_text(json.dumps(state, ensure_ascii=False, indent=1, allow_nan=False))
 
