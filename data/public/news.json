@@ -64,136 +64,280 @@
    "report": false
   },
   {
-   "title": "Friday's fantasy winners and losers: Sedekerskis shines; Brizuela, Omoruyi flop",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/fridays-fantasy-winners-and-losers-sedekerskis-shines-brizuela-omoruyi-flop/",
-   "date": "2026-12-19T01:16:00+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
-   "report": false
-  },
-  {
-   "title": "Στα ραντάρ της Μπαρτσελόνα το 17χρονο αμερικανικό ταλέντο που έχει «κλείσει» στη Μάντσεστερ Σίτι",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15308519/sta-rantar-tis-mpartselona-to-17xrono-amerikaniko-talento-pou-exei-kleisei-sti-mantsester-siti/",
-   "date": "2026-12-24T22:29:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Λίβερπουλ: Θέλει να αποχωρήσει από τη Βαλένθια τον Ιανουάριο ο Έλιοτ",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308550/liverpoul-thelei-na-apoxorisei-apo-ti-valenthia-ton-ianouario-o-eliot/",
-   "date": "2026-12-24T22:18:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ας μείνουν στο μπάσκετ: Η χριστουγεννιατική χορωδία της Ντουμπάι ήταν… παρωδία (video)",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308606/as-meinoun-sto-mpasket-i-xristougenniatiki-xorodia-tis-ntoumpai-itan-parodia-video/",
-   "date": "2026-12-24T21:57:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπαρτσελόνα: Ο Ραφίνια στο… κυνήγι του Ριβάλντο",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15308713/mpartselona-o-rafinia-sto-kynigi-tou-rivalnto/",
-   "date": "2026-12-24T21:47:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Μπορούσε να κάνει κάτι διαφορετικό στις αλλαγές ο Ιμανόλ;",
-   "url": "https://www.gazzetta.gr/football/superleague/2598046/olympiakos-mporoyse-na-kanei-kati-diaforetiko-stis-allages-o-imanol",
-   "date": "2026-12-24T23:22:14+02:00",
+   "title": "Πρωτοπορεί ο Σκαριόλο: Από το πινακάκι οι οδηγίες πλέον σχεδιάζονται στο tablet",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598172/protoporei-o-skariolo-apo-pinakaki-oi-odigies-pleon-shediazontai-sto",
+   "date": "2026-12-25T23:30:00+02:00",
    "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Λόιντ-Ολυμπιακός: Οι λεπτομέρειες της (επικείμενης) συμφωνίας",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308724/loint-olympiakos-oi-leptomereies-tis-epikeimenis-symfonias/",
-   "date": "2026-12-24T21:19:42+00:00",
+   "title": "Παναθηναϊκός: Τώρα «απαγορεύεται» ν' αποτύχει",
+   "url": "https://www.gazzetta.gr/football/superleague/2598017/panathinaikos-tora-apagoreyetai-n-apotyhei",
+   "date": "2026-12-25T23:22:10+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Μάντσεστερ Γιουνάιτεντ: “Ματιές” στον Ρομπέρτο Φερνάντεθ",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15309672/mantsester-giounaitent-maties-ston-romperto-fernanteth/",
+   "date": "2026-12-25T21:00:00+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Γιάγκουσιτς: Ο Μπίλιτς αποθέωσε τον άσο του Παναθηναϊκού",
-   "url": "https://www.gazzetta.gr/football/superleague/2598061/giagkoysits-o-mpilits-apotheose-ton-aso-toy-panathinaikoy",
-   "date": "2026-12-24T22:57:49+02:00",
+   "title": "Λόιντ: Ο ρόλος του στον Ολυμπιακό - Παίρνει την σκυτάλη από τον Ντόρσεϊ και η αποφόρτιση του Φουρνιέ",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598159/loint-o-rolos-toy-ston-olympiako-pairnei-tin-skytali-apo-ton-ntorsei",
+   "date": "2026-12-25T22:42:00+02:00",
    "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Λόιντ: Τα αγωνιστικά του χαρακτηριστικά και πώς θα μπορέσει να προσαρμοστεί στον Ολυμπιακό του Μπαρτζώκα",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598054/loint-ta-agonistika-toy-haraktiristika-kai-pos-tha-mporesei-na",
-   "date": "2026-12-24T22:45:51+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Πιέζει για αποχώρηση από τη Ρεάλ ο Έντρικ – Στη… γωνία η Μίλαν",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15308654/piezei-gia-apoxorisi-apo-ti-real-o-entrik-sti-gonia-i-milan/",
-   "date": "2026-12-24T20:45:00+00:00",
+   "title": "«Όχι» της Άρσεναλ σε Κόμο για Μοσκέρα – Ξεκάθαρο μήνυμα και σε Ίντερ, Φενέρμπαχτσε",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15309684/oxi-tis-arsenal-se-komo-gia-moskera-ksekatharo-minyma-kai-se-inter-fenermpaxtse/",
+   "date": "2026-12-25T20:38:00+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Παναθηναϊκός: Η ήττα στο Ντουμπάι έφερε βίντεο και αποθεραπεία, κατευθείαν από το αεροδρόμιο στο γήπεδο",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308680/panathinaikos-i-itta-sto-ntoumpai-efere-vinteo-kai-apotherapeia-kateytheian-apo-to-aerodromio-sto-gipedo/",
-   "date": "2026-12-24T20:17:00+00:00",
+   "title": "Φουρνιέ: «Αυτά είναι τα καλύτερα μελομακάρονα και έχω δοκιμάσει πολλά» (pic)",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309715/fournie-ayta-einai-ta-kalytera-melomakarona-kai-exo-dokimasei-polla-pic/",
+   "date": "2026-12-25T20:29:00+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Παναθηναϊκός: Από το αεροδρόμιο στο Τ-Center και δίωρο βίντεο Ομπράντοβιτς στους παίκτες!",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598052/panathinaikos-kala-hristoygenna-apo-telekom-center",
-   "date": "2026-12-24T21:05:33+02:00",
+   "title": "Ολυμπιακός: Γιατί είναι πλέον δύσκολο να σταθεί ο Μπρούνο στο ρόστερ",
+   "url": "https://www.gazzetta.gr/football/superleague/2598164/olympiakos-giati-einai-pleon-dyskolo-na-stathei-o-mproyno-sto-roster",
+   "date": "2026-12-25T22:00:40+02:00",
    "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "ΑΕΚ: Σε άδεια οι παίκτες της «Ένωσης»",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15308564/aek-se-adeia-oi-paiktes-tis-enosis/",
-   "date": "2026-12-24T18:01:35+00:00",
+   "title": "Γιουλ για το σουτ κόντρα στον Ολυμπιακό το 2023: «Έχω δει το βίντεο ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598165/gioyl-gia-soyt-kontra-ston-olympiako-2023-eho-dei-binteo-ena",
+   "date": "2026-12-25T22:00:00+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "ΠΑΟΚ: Δημοσίευμα και πάλι για Ανδρέου",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309677/paok-dimosieyma-kai-pali-gia-andreou/",
+   "date": "2026-12-25T19:54:06+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Τζόρνταν Λόιντ: Το συμβόλαιο με την Εφές, τα 500.000 ευρώ της αποζημίωσης και η συμφωνία με τον Ολυμπιακό",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598038/tzorntan-loint-symbolaio-me-tin-efes-ta-500000-eyro-tis-apozimiosis",
-   "date": "2026-12-24T19:55:38+02:00",
+   "title": "Κοιτάζει τον Νάνασι ο Παναθηναϊκός",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309667/koitazei-ton-nanasi-o-panathinaikos/",
+   "date": "2026-12-25T19:52:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Ο Φουρνιέ επέλεξε τα αγαπημένα του μελομακάρονα και προέρχονται από πρώην συμπαίκτη του!",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598192/olympiakos-o-foyrnie-epelexe-ta-agapimena-toy-melomakarona-kai",
+   "date": "2026-12-25T21:45:01+02:00",
    "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
    "report": false
   },
   {
-   "title": "Πρώτος και καλύτερος με Νιστρουπισμό ο Παναθηναϊκός και μάλιστα με διαφορά!",
-   "url": "https://www.gazzetta.gr/football/superleague/2598023/protos-kai-kalyteros-me-nistroypismo-o-panathinaikos-kai-malista-me",
-   "date": "2026-12-24T19:55:16+02:00",
+   "title": "Προ των πυλών της Εθνικής Αλγερίας ο Λεονάρντο Ζαρντίμ",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/diethneis-pagkosmio-podosfairo/article/15309628/pro-ton-pylon-tis-ethnikis-algerias-o-leonarnto-zarntim/",
+   "date": "2026-12-25T19:41:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Secret Santa στον Παναθηναϊκό: Πολύ γέλιο και χαμόγελα (video)",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309611/secret-santa-ston-panathinaiko-poly-gelio-kai-xamogela-video/",
+   "date": "2026-12-25T19:20:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Η ΑΕΚ του Νίκολιτς έχει μάθει να μην παραδίδεται ποτέ!",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309413/i-aek-tou-nikolits-exei-mathei-na-min-paradidetai-pote/",
+   "date": "2026-12-25T19:00:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Φουλάρει για τον Λαμίν Καμαρά η Τσέλσι",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15309589/foularei-gia-ton-lamin-kamara-i-tselsi/",
+   "date": "2026-12-25T18:38:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "ΠΑΟΚ: Σε φουλ ρυθμούς εν όψει Παναθηναϊκού",
+   "url": "https://www.gazzetta.gr/basketball/basket-league/2598186/paok-se-foyl-rythmoys-en-opsei-panathinaikoy",
+   "date": "2026-12-25T20:37:46+02:00",
    "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Γιουλ: «Έχω δει το σουτ με τον Ολυμπιακό ένα εκατομμύριο φορές, τη στιγμή εκείνη τη θυμάμαι μέσα σε απόλυτη σιωπή»",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309559/gioul-exo-dei-to-sout-me-ton-olympiako-ena-ekatommyrio-fores-ti-stigmi-ekeini-ti-thymamai-mesa-se-apolyti-siopi/",
+   "date": "2026-12-25T18:26:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: Ο secret Santa του Ομπράντοβιτς ήταν ο Διαμαντίδης!",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598183/panathinaikos-o-secret-santa-toy-omprantobits-itan-o-diamantidis",
+   "date": "2026-12-25T20:12:08+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ντουμπάι BC - Μπόσνα Σαράγεβο 100-70: Χριστουγεννιάτικη 100άρα μετά τον Παναθηναϊκό",
+   "url": "https://www.gazzetta.gr/basketball/aba-liga/2598182/ntoympai-bc-mposna-saragebo-100-70-hristoygenniatiki-100ara-meta-ton",
+   "date": "2026-12-25T19:58:39+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: «Ενδιαφέρον για τον Νταβιτασβίλι», σύμφωνα με τους Κροάτες",
+   "url": "https://www.gazzetta.gr/football/superleague/2598179/panathinaikos-endiaferon-gia-ton-ntabitasbili-symfona-me-toys-kroates",
+   "date": "2026-12-25T19:02:57+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "O Χέις-Ντέιβις μοίρασε δώρα σε ορφανοτροφείο και μίλησε ελληνικά με τα παιδιά",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309512/o-xeis-nteivis-moirase-dora-se-orfanotrofeio-kai-milise-ellinika-me-ta-paidia/",
+   "date": "2026-12-25T16:51:01+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Το παρασκήνιο της συμφωνίας με τον Λόιντ και η καθοριστική παρέμβαση του παίκτη",
+   "url": "https://www.gazzetta.gr/basketball/euroleague/2598175/olympiakos-paraskinio-tis-symfonias-me-ton-loint-kai-i-kathoristiki",
+   "date": "2026-12-25T18:32:55+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Μπαρτσελόνα: Ξεκαθαρίζει για Μπαλντέ και Λίβερπουλ",
+   "url": "https://www.gazzetta.gr/football/premier-league/2598173/mpartselona-xekatharizei-gia-mpalnte-kai-liberpoyl",
+   "date": "2026-12-25T18:24:22+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τσέλσι: Κοντά σε συμφωνία δισεκατομμυρίων",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15309427/tselsi-konta-se-symfonia-disekatommyrion/",
+   "date": "2026-12-25T16:15:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Χεζόνια: Eλάχιστος χρόνος συμμετοχής στο Κλίβελαντ και ενδεχόμενη επιστροφή στην EuroLeague",
+   "url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15309493/xezonia-elaxistos-xronos-symmetoxis-sto-klivelant-kai-endexomeni-epistrofi-stin-euroleague/",
+   "date": "2026-12-25T16:05:47+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Τζόρνταν Λόιντ: Αύριο (26/12) στην Αθήνα για να υπογράψει με τον Ολυμπιακό",
+   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309484/tzorntan-loint-ayrio-26-12-stin-athina-gia-na-ypograpsei-me-ton-olympiako/",
+   "date": "2026-12-25T15:52:04+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ολυμπιακός: Επιστροφή κι αποκαλύψεις Πουέρτα!",
+   "url": "https://www.gazzetta.gr/football/superleague/2598152/olympiakos-epistrofi-ki-apokalypseis-poyerta",
+   "date": "2026-12-25T17:31:31+02:00",
+   "source": "Gazzetta",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Παναθηναϊκός: «Στο κάδρο ο Νταβιτασβίλι»",
+   "url": "https://www.novasports.gr/sport/podosfairo/event/ligue-2/article/15309461/panathinaikos-sto-kadro-o-ntavitasvili/",
+   "date": "2026-12-25T15:03:22+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Ο Οτούρου έσωσε από… κάζο την Χάποελ κόντρα στην Γκαλίλ Ελιόν",
+   "url": "https://www.novasports.gr/mpasket/hapoel-tel-aviv-mpasket/article/15309434/o-otourou-esose-apo-kazo-tin-xapoel-kontra-stin-gkalil-elion/",
+   "date": "2026-12-25T14:44:00+00:00",
+   "source": "Novasports",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "The Story of Sergio Llull | A EuroLeague Legend",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/sergio-llull-20-seasons-one-club-an-extraordinary-legacy/",
+   "date": "2026-12-25T14:00:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
+   "report": false
+  },
+  {
+   "title": "Real Madrid loses Facundo Campazzo to rib fracture",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/real-madrid-loses-facundo-campazzo-to-rib-fracture/",
+   "date": "2026-12-25T10:00:00+00:00",
+   "source": "EuroLeague (official)",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -203,159 +347,6 @@
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/sergio-scariolo-hapoel-tel-aviv-press-conference-takeaways/",
    "date": "2026-12-24T17:30:00+00:00",
    "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Γιανάι: Αποκαλύψεις για Αταμάν, Ιτούδη και τις άδειες της EuroLeague",
-   "url": "https://www.gazzetta.gr/basketball/2598028/gianai-apokalypseis-gia-ataman-itoydi-kai-tis-adeies-tis-euroleague",
-   "date": "2026-12-24T19:25:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Πρωτοποριακή κίνηση της Μπασκόνια: Χριστουγεννιάτικη ανοιχτή προπόνηση με… εκπλήξεις! (pic)",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308455/protoporiaki-kinisi-tis-mpaskonia-xristougenniatiki-anoixti-proponisi-me-ekplikseis-pic/",
-   "date": "2026-12-24T17:20:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ίπσουιτς: Φαβορί για τον πάγκο της πρώην προπονητής του Ολυμπιακού",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308502/ipsouits-favori-gia-ton-pagko-tis-proin-proponitis-tou-olympiakou/",
-   "date": "2026-12-24T17:08:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Πάει για το μεγάλο κόλπο με τον Τζόρνταν Λόιντ",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598025/olympiakos-paei-gia-megalo-kolpo-me-ton-tzorntan-loint",
-   "date": "2026-12-24T18:57:23+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Σήμερα η πρεμιέρα του ντοκιμαντέρ «13 Years Later» στο Novasports Prime",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308445/olympiakos-simera-i-premiera-tou-ntokimanter-13-years-later-sto-novasports-prime/",
-   "date": "2026-12-24T16:57:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Προβάρει τα ερυθρόλευκα ο Τζόρνταν Λόιντ (pic)",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308512/olympiakos-provarei-ta-erythroleyka-o-tzorntan-loint-pic/",
-   "date": "2026-12-24T16:35:09+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Λίβερπουλ: Το φαβορί για τη θέση του τεχνικού διευθυντή",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308471/liverpoul-to-favori-gia-ti-thesi-tou-texnikou-dieythynti/",
-   "date": "2026-12-24T16:23:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Σατοράνσκι: Ένας διαφορετικός point guard διαθέσιμος για τη EuroLeague",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598018/satoranski-enas-diaforetikos-point-guard-diathesimos-gia-ti",
-   "date": "2026-12-24T18:17:23+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Μπράιαντ: «Δεν καταλαβαίνεις πως φτάνει τους 20 πόντους ο Βεζένκοφ, ο Ολυμπιακός έχει καλλιεργήσει ένα σύστημα και κουλτούρα νίκης»",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308468/mpraiant-den-katalavaineis-pos-ftanei-tous-20-pontous-o-vezenkof-o-olympiakos-exei-kalliergisei-ena-systima-kai-koultoura-nikis/",
-   "date": "2026-12-24T16:00:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ολυμπιακός: Ο Σάλιακας «εκθέτει» τον Ονιεμαέτσι",
-   "url": "https://www.gazzetta.gr/football/superleague/2598011/olympiakos-o-saliakas-ekthetei-ton-oniemaetsi",
-   "date": "2026-12-24T17:52:38+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Γιανάι χωρίς… υπεκφυγές για Σκαριόλο, Ιτούδη, Αταμάν, Χεζόνια και NBA Europe!",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308452/gianai-xoris-ypekfyges-gia-skariolo-itoudi-ataman-xezonia-kai-nba-europe/",
-   "date": "2026-12-24T15:48:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Ίπσουιτς: «Ναυάγιο» στις διαπραγματεύσεις με προπονητή",
-   "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308459/ipsouits-nayagio-stis-diapragmateyseis-me-proponiti/",
-   "date": "2026-12-24T15:36:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Τσιτσιπάς: «Έπαθα ένα burnout το 2019 με 2020 όταν μπήκα στο Top-5, το 2027 θα είναι καλή χρονιά»",
-   "url": "https://www.novasports.gr/sport/tenis/event/atp/article/15308441/tsitsipas-epatha-ena-burnout-to-2019-me-2020-otan-mpika-sto-top-5-to-2027-tha-einai-kali-xronia/",
-   "date": "2026-12-24T15:25:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Σκαριόλο: «Ο Σατοράνσκι ζήτησε να αποχωρήσει» – Τι είπε για επανένταξη Μπλατ και Καμπόκλο",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308428/skariolo-o-satoranski-zitise-na-apoxorisei-ti-eipe-gia-epanentaksi-mplat-kai-kampoklo/",
-   "date": "2026-12-24T15:15:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "ΠΑΟΚ: Μουρ και Μήτρου Λονγκ μοίρασαν χαμόγελα με πράξη αλληλεγγύης στο ΠΑΑΠΑΘ «Ο Άγιος Δημήτριος»",
-   "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15308422/paok-mour-kai-mitrou-longk-moirasan-xamogela-me-praksi-allileggyis-sto-paapath-o-agios-dimitrios/",
-   "date": "2026-12-24T15:04:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Άρης: Με στήριξη κόσμου στην Λιουμπλιάνα",
-   "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15308416/aris-me-stiriksi-kosmou-stin-lioumpliana/",
-   "date": "2026-12-24T14:53:15+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Παναθηναϊκός: Επιστρέφει το Globalsat VIP Lounge για το εκτός έδρα ματς με Φενέρμπαχτσε",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308411/panathinaikos-epistrefei-to-globalsat-vip-lounge-gia-to-ektos-edra-mats-me-fenermpaxtse/",
-   "date": "2026-12-24T14:41:46+00:00",
-   "source": "Novasports",
    "weight": 1,
    "fantasy": false,
    "report": false
@@ -566,322 +557,235 @@
    "weight": 1,
    "fantasy": false,
    "report": false
-  },
-  {
-   "title": "Tipoff Countdown: Storylines for Round 19",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/tipoff-countdown-storylines-for-round-19/",
-   "date": "2026-12-21T14:15:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Zeljko Obradovic, Tony Parker and Manu Ginobili named to FIBA Hall of Fame",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/obradovic-parker-ginobili-fiba-hall-of-fame-class-2027/",
-   "date": "2026-12-21T12:45:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Eugene German seals Bayern move",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/eugene-german-signs-bayern-munich/",
-   "date": "2026-12-21T09:28:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Jared Butler swaps Crvena Zvezda for Hapoel",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/jared-butler-signs-hapoel-crvena-zvezda/",
-   "date": "2026-12-21T09:00:00+00:00",
-   "source": "EuroLeague (official)",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
   }
  ],
  "digest": {
   "availability": [
    {
-    "player": "YABUSELE, GUERSCHON",
+    "player": "CAMPAZZO, FACUNDO",
     "status": "out",
-    "note": "Εκτός αγώνα για τη 19η αγωνιστική σύμφωνα με το ιατρικό δελτίο.",
-    "note_en": "Out for Round 19 according to the injury report.",
+    "note": "Ο Facundo Campazzo θα χάσει αγώνες λόγω τραυματισμού (άγιασμα πλευρών).",
+    "note_en": "Facundo Campazzo will miss time with a rib injury.",
     "source": "EuroLeague (official)"
    },
    {
-    "player": "HAYES-DAVIS, NIGEL",
-    "status": "out",
-    "note": "Εκτός αγώνα για τη 19η αγωνιστική σύμφωνα με το ιατρικό δελτίο.",
-    "note_en": "Out for Round 19 according to the injury report.",
-    "source": "EuroLeague (official)"
-   },
-   {
-    "player": "WRIGHT, MOSES",
+    "player": "BOLMARO, LEANDRO",
     "status": "available",
-    "note": "Διαθέσιμος για τη 19η αγωνιστική σύμφωνα με το ιατρικό δελτίο.",
-    "note_en": "Available for Round 19 according to the injury report.",
+    "note": "Ο Leandro Bolmaro πήρε εξιτήριο από το νοσοσομείο μετά από τραυματισμό στο κεφάλι.",
+    "note_en": "Leandro Bolmaro has been cleared to return home after suffering a concussion.",
     "source": "EuroLeague (official)"
-   },
-   {
-    "player": "MALCOLM, COLLIN",
-    "status": "doubtful",
-    "note": "Πιθανότατα εκτός λόγω προβλήματος τραυματισμού.",
-    "note_en": "Most likely out due to injury problems.",
-    "source": "Basketball Sphere – Fantasy"
-   },
-   {
-    "player": "OSMANI, ERCAN",
-    "status": "doubtful",
-    "note": "Πιθανότατα εκτός λόγω προβλήματος τραυματισμού.",
-    "note_en": "Most likely out due to injury problems.",
-    "source": "Basketball Sphere – Fantasy"
-   },
-   {
-    "player": "SATORANSKY, TOMAS",
-    "status": "out",
-    "note": "Ζήτησε να αποχωρήσει από την ομάδα για προσωπικούς λόγους.",
-    "note_en": "Requested to leave the team for personal reasons.",
-    "source": "Novasports"
    }
   ],
   "expert": [
    {
     "player": "SHORTS, TJ",
     "stance": "pick",
-    "note": "Εξαιρετική επιλογή σε παιχνίδι υψηλού ρυθμού απέναντι στη Zalgiris Kaunas.",
-    "note_en": "Great pick in a fast-paced matchup against Zalgiris Kaunas.",
+    "note": "Ο T.J. Shorts είναι εξαιρετική επιλογή λόγω ρυθμού και αντιπαλού.",
+    "note_en": "T.J. Shorts is an excellent option thanks to pace and matchup.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MALEDON, THEO",
     "stance": "pick",
-    "note": "Πρωταρχική επιθετική επιλογή της Real Madrid που κερδίζει πολλά φάουλ.",
-    "note_en": "Real Madrid primary offensive option who regularly gets to the foul line.",
+    "note": "Ο Theo Maledon είναι η κύρια επιθετική λύση της Real Madrid και κερδίζει πολλά φάουλ.",
+    "note_en": "Theo Maledon is Real Madrid's primary offensive option and draws many fouls.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "HORTON TUCKER, TALEN",
     "stance": "pick",
-    "note": "Σε εξαιρετική κατάσταση, αντιμετωπίζει την αδύναμη άμυνα της Besiktas Fuzul Istanbul.",
-    "note_en": "In great form, facing a weak Besiktas Fuzul Istanbul defense.",
+    "note": "Ο Talen Horton-Tucker αναμένεται να έχει παραγωγικό παιγνίδι κόντρα στη Besiktas.",
+    "note_en": "Talen Horton-Tucker could enjoy a productive game against Besiktas.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "BOLMARO, LEANDRO",
     "stance": "pick",
-    "note": "Αυξημένος χρόνος και ρόλος στην Armani Olimpia Milan.",
-    "note_en": "Increased minutes and role for Armani Olimpia Milan.",
+    "note": "Ο ρόλος και ο χρόνος συμμετοχήσ του Leandro Bolmaro στη Milano έχουν αυξηθεί.",
+    "note_en": "Leandro Bolmaro's role and playing time in Milano have increased.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "CARTER, TYSON",
     "stance": "pick",
-    "note": "Ηγετικός ρόλος και ευνοϊκό πρόγραμμα για την Crvena Zvezda Meridianbet Belgrade.",
-    "note_en": "Leading role and favorable schedule for Crvena Zvezda Meridianbet Belgrade.",
+    "note": "Ο Tyson Carter αναλαμβάνει ηγετικό ρόλο στη Crvena Zvezda με καλό πρόγραμμα.",
+    "note_en": "Tyson Carter is taking on a leadership role in Crvena Zvezda with a favorable schedule.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "SAINT-SUPERY, MARIO",
     "stance": "pick",
-    "note": "Οικονομική επιλογή με σταθερό χρόνο συμμετοχής.",
-    "note_en": "Budget option with consistent playing time.",
+    "note": "Ο Mario Saint-Supery προσφέρει αξία και λεπτά συμμετοχής για μόλις 4.4 credits.",
+    "note_en": "Mario Saint-Supery offers value and playing time for just 4.4 credits.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "VEZENKOV, SASHA",
     "stance": "pick",
-    "note": "Ευνοϊκά ματς στη ρακέτα και χαμηλότερο ποσοστό ιδιοκτησίας.",
-    "note_en": "Favorable frontcourt matchups and lower fantasy ownership.",
+    "note": "Ο Sasha Vezenkov είναι ιδανικός differential επιλογή λόγω μειωμένου ownership και αδύναμων αντιπάλων.",
+    "note_en": "Sasha Vezenkov is an ideal differential pick due to lower ownership and weak opponents.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "SARIC, DARIO",
     "stance": "pick",
-    "note": "Αυξημένος χρόνος και ρόλος λόγω απουσιών στην Anadolu Efes Istanbul.",
-    "note_en": "Increased playing time and role due to Anadolu Efes Istanbul injuries.",
+    "note": "Ο Dario Saric αξιοποιεί τους τραυματισμούς στην Anadolu Efes με αυξημένο χρόνο.",
+    "note_en": "Dario Saric takes advantage of injuries at Anadolu Efes with increased playing time.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "TUBELIS, AZUOLAS",
     "stance": "pick",
-    "note": "Μπορεί να καλύψει λεπτά στο πέντε σε ματς υψηλού ρυθμού.",
-    "note_en": "Can cover center minutes in a fast-paced game.",
+    "note": "Ο Azuolas Tubelis μπορεί να καλύψει θέσεις και να δώσει λύσεις κόντρα στη Valencia.",
+    "note_en": "Azuolas Tubelis can cover minutes and provide output against Valencia.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "GACH, BOTH",
     "stance": "pick",
-    "note": "Σταθερά πάνω από 20 λεπτά στο παρκέ με πολυδιάστατη προσφορά.",
-    "note_en": "Consistently plays over 20 minutes with all-around contribution.",
+    "note": "Ο Both Gach αποτελεί σταθερή επιλογή με συμμετοχή σε όλες τις κατηγορίες για την ASVEL.",
+    "note_en": "Both Gach is a consistent option contributing across all categories for ASVEL.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "NKAMHOUA, OLIVIER",
     "stance": "pick",
-    "note": "Καλύπτει τη θέση του σέντερ με χαμηλό κόστος.",
-    "note_en": "Covers the center spot at a very modest price.",
+    "note": "Ο Olivier Nkamhoua καλύπτει τον Josh Nebo και αντιμετωπίζει μια αδύναμη αμυντικά ASVEL.",
+    "note_en": "Olivier Nkamhoua covers for Josh Nebo and faces a weak defensive ASVEL.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "JOKSIMOVIC, STEFAN",
     "stance": "pick",
-    "note": "Πολύ φθηνή λύση με σταθερό ρόλο άνω των 20 λεπτών.",
-    "note_en": "Very cheap option with a steady 20+ minute role.",
+    "note": "Ο Stefan Joksimovic προσφέρει κέρδος και λεπτά με μικρό κόστος για τη Baskonia.",
+    "note_en": "Stefan Joksimovic offers profit and minutes at a low cost for Baskonia.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Απαραίτητη επιλογή με εξαιρετική φόρμα και ευνοϊκό ματς.",
-    "note_en": "Must-have pick in outstanding form with a favorable matchup.",
+    "note": "Ο Moses Wright αποτελεί αναντικατάστατη λύση (must-have) λόγω συνεχών υψηλών πτήσεων στη Milano.",
+    "note_en": "Moses Wright is practically a must-have option due to consistent high performances in Milano.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "DIARRA, ALIOU",
     "stance": "pick",
-    "note": "Έρχεται από τον πάγκο και μπορεί να διακριθεί απέναντι στη Real Madrid.",
-    "note_en": "Comes off the bench and can deliver against Real Madrid.",
+    "note": "Ο Aliou Diarra από τον πάγκο της Virtus μπορεί να αποδώσει κόντρα στη Real Madrid.",
+    "note_en": "Aliou Diarra off the bench for Virtus can deliver against Real Madrid.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "FERNANDO, BRUNO",
     "stance": "pick",
-    "note": "Σημαντικός ρόλος και ευνοϊκά ματς για σέντερ στις επόμενες αγωνιστικές.",
-    "note_en": "Significant role and center-friendly matchups in upcoming rounds.",
-    "source": "Basketball Sphere – Fantasy"
-   },
-   {
-    "player": "BOLOMBOY, JOEL",
-    "stance": "pick",
-    "note": "Επιστρέφει στις προτάσεις ως αξιόπιστη μεσαία λύση στους σέντερ.",
-    "note_en": "Returns to recommendations as a solid mid-range center option.",
+    "note": "Ο Bruno Fernando διαθέτει ενοικιάσια με αντιπάλους χωρίς ισχυρή αμυντική γραμμή στον άξονα.",
+    "note_en": "Bruno Fernando faces matchups against teams lacking strong interior defense.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "LESSORT, MATHIAS",
     "stance": "pick",
-    "note": "Βρίσκει εξαιρετικό ρυθμό με μέσο όρο 20.0 fantasy πόντους στα τελευταία ματς.",
-    "note_en": "Finding his best rhythm, averaging 20.0 fantasy points recently.",
+    "note_en": "Mathias Lessort is finding his best rhythm again with solid numbers for Panathinaikos.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MILUTINOV, NIKOLA",
     "stance": "pick",
-    "note": "Παράγει σταθερά υψηλό PIR χωρίς πολλές προσπάθειες.",
-    "note_en": "Produces steady fantasy numbers without needing many shot attempts.",
+    "note_en": "Nikola Milutinov racks up fantasy points for Olympiacos without needing to shoot much.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "VALANCIUNAS, JONAS",
     "stance": "pick",
-    "note": "Εξαιρετική παραγωγικότητα ανά λεπτό μετά την αλλαγή προπονητή.",
-    "note_en": "Superb per-minute fantasy production following the coaching change.",
+    "note": "Ο Jonas Valanciunas αποδίδει εξαιρετικά για τη Zalgiris μετά την αλλαγή προπονητή.",
+    "note_en": "Jonas Valanciunas has been very productive for Zalgiris since the coaching change.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HAYES, KEVARRIUS",
     "stance": "pick",
-    "note": "Η πιο αξιόπιστη οικονομική λύση στη θέση του σέντερ.",
-    "note_en": "The most reliable budget center option available.",
+    "note": "Ο Kevarrius Hayes αποτελεί σταθερή και οικονομική λύση για την γραμμή των σέντερ του Partizan.",
+    "note_en": "Kevarrius Hayes is a reliable and affordable center option for Partizan.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "JONES, CHRIS",
     "stance": "pick",
-    "note": "Εντυπωσιακή φόρμα με μέσο όρο 31.5 fantasy πόντους στα τρία τελευταία ματς.",
-    "note_en": "Sensational form averaging 31.5 fantasy points in his last three games.",
+    "note": "Ο Chris Jones διανύει καταπληκτική φόρμα με την Crvena Zvezda.",
+    "note_en": "Chris Jones is in sensational form leading Crvena Zvezda.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "CARR, MARCUS",
     "stance": "pick",
-    "note": "Οδηγεί τη Virtus Bologna με χαμηλό ποσοστό ιδιοκτησίας.",
-    "note_en": "Leading Virtus Bologna with low fantasy ownership.",
+    "note": "Ο Marcus Carr προσφέρει υψηλή απόδοση σε μεσαία τιμή για τη Virtus.",
+    "note_en": "Marcus Carr offers high mid-range production for Virtus.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HUERTAS, MARCELINHO",
     "stance": "pick",
-    "note": "Εξαιρετική φθηνή λύση στα γκαρντ που οργανώνει την επίθεση της Dubai Basketball.",
-    "note_en": "Great cheap guard option orchestrating Dubai Basketball offense.",
+    "note": "Ο Marcelinho Huertas αποτελεί κουπόνι-ευκαιρία με μίνιμυμ κόστος στη Dubai Basketball.",
+    "note_en": "Marcelinho Huertas is a great value pick at a minimal cost for Dubai Basketball.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WASHINGTON JR, TYTY",
     "stance": "pick",
-    "note": "Σπουδαίες εμφανίσεις με σχεδόν μηδενική ιδιοκτησία.",
-    "note_en": "Strong recent performances while heavily under the radar.",
+    "note": "Ο TyTy Washington ανεβάζει σταθερά τα νούμερά του στην ASVEL.",
+    "note_en": "TyTy Washington has been quietly putting up strong numbers for ASVEL.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "DUARTE, CHRIS",
     "stance": "pick",
-    "note": "Σε εξαιρετική κατάσταση στο σκοράρισμα ερχόμενος από τον πάγκο.",
-    "note_en": "Hot scoring streak off the bench, worth adding before price rises.",
+    "note": "Ο Chris Duarte δίνει ενέργεια και πολλές λύσεις από τον πάγκο της Baskonia.",
+    "note_en": "Chris Duarte provides instant offense off the bench for Baskonia.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "ABASS, AWUDU",
     "stance": "pick",
-    "note": "Ελάχιστο ρίσκο και μεγάλο περιθώριο απόδοσης στα 5.0 credits.",
-    "note_en": "Minimum risk and maximum upside at just 5.0 credits.",
+    "note": "Ο Awudu Abass προσφέρει μέγιστη απόδοση με ταξιδιωτικό κόστος μόλις 5.0 credits στη Virtus.",
+    "note_en": "Awudu Abass offers high value at just 5.0 credits for Virtus.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "CLYBURN, WILL",
     "stance": "pick",
-    "note": "Εξαιρετικά σταθερός με 21.5 fantasy μέσο όρο πρόσφατα.",
-    "note_en": "Highly consistent with a recent average of 21.5 fantasy points.",
+    "note": "Ο Will Clyburn βρίσκει τελικά σταθερότητα και σκόρ στην Fenerbahce.",
+    "note_en": "Will Clyburn has found consistency and high scoring output for Fenerbahce.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "RICCI, GIAMPAOLO",
     "stance": "pick",
-    "note": "Σταθερός χρόνος και ευνοϊκός αντίπαλος σε πολύ χαμηλή τιμή.",
-    "note_en": "Solid minutes and high-tempo matchup at a rock-bottom price.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "BALDWIN, KAMAR",
-    "stance": "pick",
-    "note": "Εντυπωσιακή επιστροφή με 29.7 fantasy πόντους και αυξημένο ρόλο.",
-    "note_en": "Impressive return with 29.7 fantasy points and expanded role.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "DOKOSSI, ALLAN",
-    "stance": "pick",
-    "note": "Double-double και 24.0 fantasy πόντους ως αξιόπιστος φθηνός σέντερ.",
-    "note_en": "Double-double and 24.0 fantasy points as a reliable cheap center.",
+    "note": "Ο Giampaolo Ricci είναι αξόπιστη και φθηνή λύση με σταθερό χρόνο στη Milano.",
+    "note_en": "Giampaolo Ricci is a reliable and cheap forward with steady minutes in Milano.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "WILLIAMS-GOSS, NIGEL",
     "stance": "avoid",
-    "note": "Απογοητευτική εικόνα με αρνητικό σκορ -5.0 και απώλεια αξίας.",
-    "note_en": "Disappointing showing with -5.0 fantasy score and dropping value.",
-    "source": "EuroLeague Fantasy Tips (official)"
+    "note": "Ο Nigel Williams-Goss απογήτευσε με αρνητικό σουτ και είναι εκτός ράνταρ για τη Zalgiris.",
+    "note_en": "Nigel Williams-Goss disappointed with a negative score and is off the radar for Zalgiris.",
+    "source": "Wednesday's fantasy winners and losers: Baldwin blazes; Mirotic misfires"
    },
    {
     "player": "MIROTIC, NIKOLA",
     "stance": "avoid",
-    "note": "Εκτός ρυθμού με αρνητικό PIR, δεν προτείνεται προς το παρόν.",
-    "note_en": "Out of rhythm with negative PIR, should not be rostered right now.",
-    "source": "EuroLeague Fantasy Tips (official)"
+    "note": "Ο Nikola Mirotic δεν βρήκε ρυθμό και καλό είναι να αποφευγεται για τη Valencia.",
+    "note_en": "Nikola Mirotic could not find his rhythm and should be avoided right now in Valencia.",
+    "source": "Wednesday's fantasy winners and losers: Baldwin blazes; Mirotic misfires"
    }
   ],
   "round": 19,
-  "summary_el": "• Στη Round 19 του EuroLeague Fantasy άνοιξε το παράθυρο των απεριόριστων αλλαγών, προσφέροντας τη δυνατότητα ολικής αναδόμησης των ομάδων πριν από τη Round 23.\n• Σύμφωνα με το ιατρικό δελτίο, οι Guerschon Yabusele και Nigel Hayes-Davis τέθηκαν εκτός δράσης για τη Round 19, ενώ ο Moses Wright δηλώθηκε διαθέσιμος για την Armani Olimpia Milan.\n• Στα γκαρντ ξεχώρισαν ως βασικές επιλογές οι Chris Jones, TJ Shorts, Theo Maledon και Talen Horton Tucker, με υποσχόμενες οικονομικές λύσεις τους Marcelinho Huertas και Mario Saint-Supery.\n• Στους φόργουορντ προτάθηκαν έντονα οι Dario Saric, Sasha Vezenkov και Will Clyburn, καθώς και οι χαμηλού κόστους Awudu Abass και Both Gach.\n• Στους σέντερ κυριάρχησαν οι Mathias Lessort, Jonas Valanciunas, Moses Wright και Bruno Fernando, με αξιόπιστη οικονομική εναλλακτική τον Kevarrius Hayes.\n• Ο Tomas Satoransky ζήτησε να αποχωρήσει από τη Hapoel IBI Tel Aviv για προσωπικούς λόγους, γεγονός που επιβεβαίωσε ο προπονητής Sergio Scariolo.\n• Στα αποτελέσματα της Round 19, οι Kamar Baldwin, Allan Dokossi και Mario Saint-Supery σημείωσαν υψηλές βαθμολογίες, ενώ οι Nikola Mirotic και Nigel Williams-Goss κατέγραψαν αρνητικό fantasy σκορ.",
-  "summary_en": "• Unlimited trades became available in Round 19 of EuroLeague Fantasy, giving managers a key opportunity to fully reshape their rosters before Round 23.\n• According to the official injury report, Guerschon Yabusele and Nigel Hayes-Davis were ruled out for Round 19, while Moses Wright was cleared as available for Armani Olimpia Milan.\n• In the backcourt, Chris Jones, TJ Shorts, Theo Maledon, and Talen Horton Tucker were recommended as top picks, with Marcelinho Huertas and Mario Saint-Supery serving as strong budget options.\n• At forward, primary recommendations featured Dario Saric, Sasha Vezenkov, and Will Clyburn, alongside high-value budget options Awudu Abass and Both Gach.\n• At center, prominent targets included Mathias Lessort, Jonas Valanciunas, Moses Wright, and Bruno Fernando, with Kevarrius Hayes standing out as the top budget choice.\n• Tomas Satoransky requested to leave Hapoel IBI Tel Aviv due to personal reasons, as confirmed by head coach Sergio Scariolo.\n• Round 19 action saw standout fantasy performances from Kamar Baldwin, Allan Dokossi, and Mario Saint-Supery, while Nikola Mirotic and Nigel Williams-Goss posted negative scores.",
-  "_model": "gemini-3.8-flash",
-  "_seconds": 87.2
+  "summary_el": "• Η 19η αγωνιστική προσφέρει τη δυνατότητα απεριορίστων αλλαγών (unlimited trades) στο EuroLeague Fantasy Challenge.\n• Ο Sasha Vezenkov πραγματοποίησε εξαιρετική εμφάνιση με τη φανέλα της Olympiacos απέναντι στην Bayern.\n• Ο T.J. Shorts οδήγησε τη Valencia σε εκτός έδρας νίκη επί της Zalgiris στη Lithuania.\n• Ο Kamar Baldwin έλαμψε με 24 πόντους και κορυφαία εμφάνιση στη νίκη της Maccabi επί της Anadolu Efes.\n• Η Virtus σημείωσε 113 πόντους επικρατώντας της Real Madrid σε ένα χορταστικό παιχνίδι.\n• Η Milano ξεπέρασε το εμπόδιο της Paris με 103-94, παρότι ο Leandro Bolmaro αποχώρησε με τραυματισμό στο κεφάλι.\n• Η Dubai Basketball επικράτησε οριακά της Panathinaikos με 73-70 στην έδρα της.",
+  "summary_en": "• Round 19 offers unlimited trades in the EuroLeague Fantasy Challenge.\n• Sasha Vezenkov delivered a stellar performance for Olympiacos against Bayern.\n• T.J. Shorts led Valencia to an away win over Zalgiris in Lithuania.\n• Kamar Baldwin shone with 24 points in Maccabi's victory over Anadolu Efes.\n• Virtus scored 113 points to defeat Real Madrid in a high-scoring game.\n• Milano overcame Paris 103-94 even though Leandro Bolmaro left with a head injury.\n• Dubai Basketball narrowly edged Panathinaikos 73-70 at home.",
+  "_model": "gemini-3.5-flash-lite",
+  "_seconds": 20.6
  },
- "digest_at": "2026-12-25T05:07:43.310046+00:00",
+ "digest_at": "2026-12-26T05:08:30.939380+00:00",
  "failed": [
   "Eurohoops: ParseError XML or text declaration not at start of entity: line 2, column 0",
   "Eurohoops (GR): ParseError XML or text declaration not at start of entity: line 2, column 0"
