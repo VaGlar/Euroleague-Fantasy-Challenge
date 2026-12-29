@@ -2879,7 +2879,7 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 21.5
+     "x_now": 22.6
     },
     {
      "id": 3850,
@@ -2934,18 +2934,7 @@
      "team": "BAR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 12.1
-    },
-    {
-     "id": 10947,
-     "price": 5.7,
-     "position": "Guard",
-     "person_id": "JUJ",
-     "name": "HUERTAS, MARCELINHO",
-     "team": "DUB",
-     "role": "6ος",
-     "captain": false,
-     "x_now": 6.7
+     "x_now": 12.2
     },
     {
      "id": 3938,
@@ -2959,6 +2948,17 @@
      "x_now": 6.5
     },
     {
+     "id": 10947,
+     "price": 5.7,
+     "position": "Guard",
+     "person_id": "JUJ",
+     "name": "HUERTAS, MARCELINHO",
+     "team": "DUB",
+     "role": "6ος",
+     "captain": false,
+     "x_now": 6.2
+    },
+    {
      "id": 7230,
      "price": 5.0,
      "position": "Forward",
@@ -2967,7 +2967,7 @@
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 5.8
+     "x_now": 6.1
     },
     {
      "id": 3950,
@@ -2992,8 +2992,8 @@
      "x_now": 4.7
     }
    ],
-   "x_total": 140.8,
-   "decided_at": "2026-12-29T14:09+00:00"
+   "x_total": 142.6,
+   "decided_at": "2026-12-29T17:23+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3004,7 +3004,7 @@
   "raw": 2341.3,
   "avg_raw": 1958.1
  },
- "generated": "2026-12-29T14:09:58.386130+00:00",
+ "generated": "2026-12-29T17:23:28.803039+00:00",
  "rank_probe": {
   "my_total": 2695.95,
   "my_pos": 35513,
