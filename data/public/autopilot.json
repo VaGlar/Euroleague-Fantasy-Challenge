@@ -2552,18 +2552,7 @@
    "teams": 514397,
    "rank_final": true,
    "rank_cal": true,
-   "rank": 31012,
-   "rank_probe": {
-    "my_total": 2655.4,
-    "my_pos": 28947,
-    "boards": {
-     "1544": 28841,
-     "17": 1,
-     "1545": 32984,
-     "18": 1,
-     "None": "err:HTTPError"
-    }
-   }
+   "rank": 31012
   },
   {
    "round": 18,
@@ -3089,7 +3078,7 @@
      "team": "BAS",
      "role": "5άδα",
      "captain": false,
-     "x_now": 6.6
+     "x_now": 6.9
     },
     {
      "id": 3938,
@@ -3136,8 +3125,8 @@
      "x_now": 4.8
     }
    ],
-   "x_total": 140.5,
-   "decided_at": "2026-12-30T05:11+00:00"
+   "x_total": 140.9,
+   "decided_at": "2026-12-30T09:56+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3148,18 +3137,5 @@
   "raw": 2341.3,
   "avg_raw": 1958.1
  },
- "generated": "2026-12-30T05:11:23.746606+00:00",
- "rank_probe": {
-  "my_total": 2695.95,
-  "my_pos": 35513,
-  "round": 18,
-  "teams": 519467,
-  "boards": {
-   "1545": 19888,
-   "18": 1,
-   "1546": 1,
-   "19": 1,
-   "None": "err:HTTPError"
-  }
- }
+ "generated": "2026-12-30T09:56:47.681992+00:00"
 }
