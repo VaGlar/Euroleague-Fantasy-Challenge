@@ -492,7 +492,7 @@
    {
     "player": "BALDWIN, KAMAR",
     "status": "out",
-    "note": "Υπέστη μερική ρήξη τένοντα στον δεξιό αστράγαλο και θα μείνει εκτός για 6-8 εβδομάδες.",
+    "note": "Υπέστη μερική ρήξη τένοντα στον δεξί αστράγαλο και θα μείνει εκτός για 6-8 εβδομάδες.",
     "note_en": "Suffered a partially torn tendon in his right ankle and will be sidelined for 6-8 weeks.",
     "source": "EuroLeague (official)"
    },
@@ -509,227 +509,206 @@
     "note": "Υπέστη θλάση στον αριστερό γάμπα στην προπόνηση.",
     "note_en": "Suffered a left calf muscle tear in practice.",
     "source": "EuroLeague (official)"
-   },
-   {
-    "player": "SATORANSKY, TOMAS",
-    "status": "out",
-    "note": "Αποχώρησε από την Hapoel IBI Tel Aviv μετά από έξι μήνες.",
-    "note_en": "Parted ways with Hapoel IBI Tel Aviv after six months.",
-    "source": "EuroLeague (official)"
-   },
-   {
-    "player": "LOYD, JORDAN",
-    "status": "available",
-    "note": "Πήρε μεταγραφή από την Anadolu Efes Istanbul στον Olympiacos Piraeus.",
-    "note_en": "Transferred from Anadolu Efes Istanbul to Olympiacos Piraeus.",
-    "source": "EuroLeague (official)"
    }
   ],
   "expert": [
    {
     "player": "DAINJA, DAIN",
     "stance": "pick",
-    "note": "Εξαιρετική αξία κάτω από τα 10 credits, προέρχεται από εξαιρετική εμφάνιση MVP.",
-    "note_en": "Great value under 10 credits, coming off an MVP performance.",
+    "note": "Εξαιρετική επιλογή για σέντερ κάτω από 10 credits μετά τις εντυπωσιακές του εμφανίσεις.",
+    "note_en": "Great center option priced under 10 credits following his impressive performances.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "DOKOSSI, ALLAN",
     "stance": "pick",
-    "note": "Σταθερότατος με διψήφιο PIR σε 16 από τα 19 παιχνίδια, παίζει εντός έδρας με την Crvena Zvezda.",
-    "note_en": "Very consistent with double-digit PIRs in 16 of 19 games, playing at home against Crvena Zvezda.",
+    "note": "Σταθερότατος και εξαιρετική επιλογή παίζοντας εντός έδρας κόντρα στην Crvena Zvezda.",
+    "note_en": "Highly consistent and a promising option at home against Crvena Zvezda.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "LESSORT, MATHIAS",
     "stance": "pick",
-    "note": "Elite σέντερ που είχε αποδώσει εξαιρετικά στο προηγούμενο παιχνίδι κόντρα στη Fenerbahce.",
-    "note_en": "Elite center who performed very well in the previous matchup against Fenerbahce.",
+    "note": "Παρά το δύσκολο παιχνίδι κόντρα στη Fenerbahce, διαθέτει ελίτ προοπτικές.",
+    "note_en": "Despite facing Fenerbahce, he remains an elite option with strong upside.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MILUTINOV, NIKOLA",
     "stance": "pick",
-    "note": "All-EuroLeague σέντερ σε προσιτή τιμή 12.4 credits, αντιμετωπίζει τη χαμηλή frontline της ASVEL.",
-    "note_en": "All-EuroLeague center at an accessible 12.4 credits, facing ASVEL's small frontline.",
+    "note": "Ανεβασμένος στα τελευταία παιχνίδια και αντιμετωπίζει τη χαμηλή γραμμή ψηλών της ASVEL.",
+    "note_en": "On the rise recently and faces ASVEL's small frontline.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "BLOSSOMGAME, JARON",
     "stance": "pick",
-    "note": "Βρίσκεται σε ανοδική πορεία με PIR 12.8 στα τελευταία επτά παιχνίδια.",
-    "note_en": "On an upward swing with a 12.8 PIR over his last seven games.",
+    "note": "Βρίσκεται σε ανοδική πορεία με συνεχόμενα διψήφια PIR.",
+    "note_en": "Is on the upswing with double-digit PIRs in recent appearances.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HOMMES, DAULTON",
     "stance": "pick",
-    "note": "Εξαιρετική επιλογή χαμηλού μπάτζετ (4.8 credits) μετά την αποχώρηση του TJ Warren.",
-    "note_en": "Great low-budget option (4.8 credits) following TJ Warren's departure.",
+    "note": "εξαιρετική οικονομική επιλογή στα 4.8 credits μετά την αποχώρηση του TJ Warren.",
+    "note_en": "Great budget option at 4.8 credits following TJ Warren's departure.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "JANTUNEN, MIKAEL",
     "stance": "pick",
-    "note": "Εξαιρετική αξία σε τιμή ευκαιρίας μετά την επιστροφή του από τραυματισμό.",
-    "note_en": "Great value at a discount price after returning from injury.",
+    "note": "Εξαιρετική αξία σε χαμηλή τιμή μετά την επιστροφή του από τραυματισμό.",
+    "note_en": "Too good value at a discount price following his return from injury.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "LEDAY, ZACH",
     "stance": "pick",
-    "note": "Εξαιρετική φόρμα υπό τον νέο προπονητή Sergio Scariolo, προέρχεται από 29.7 και 34.1 fantasy points.",
-    "note_en": "Great form under new coach Sergio Scariolo, coming off 29.7 and 34.1 fantasy points.",
+    "note": "Σε εξαιρετική φόρμα υπό τις οδηγίες του Sergio Scariolo.",
+    "note_en": "In great form under new coach Sergio Scariolo.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SEDEKERSKIS, TADAS",
     "stance": "pick",
-    "note": "Σταθερή επιλογή με υψηλό ταβάνι και παιχνίδι Turn 1 απέναντι στη Valencia Basket.",
-    "note_en": "Solid pick with high upside and a Turn 1 game against Valencia Basket.",
+    "note": "Διαθέτει υψηλό ταβάνι και αγωνίζεται σε αγώνα του Turn 1.",
+    "note_en": "Offers solid upside and plays in a Turn 1 game.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "BRYANT, ELIJAH",
     "stance": "pick",
-    "note": "Παίζει περίπου 30 λεπτά ανά αγώνα και διατηρεί υψηλό χρόνο συμμετοχής στο ισραηλινό ντέρμπι.",
-    "note_en": "Plays around 30 minutes per game and maintains heavy playing time in the Israeli derby.",
+    "note": "Παίκτης με τεράστιο χρόνο συμμετοχής γύρω στα 30 λεπτά.",
+    "note_en": "High playing time averaging around 30 minutes per game.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "JONES, CARLIK",
     "stance": "pick",
-    "note": "Αναντικατάστατος ηγέτης της Partizan με πάνω από 15 fantasy points στα τελευταία εννέα παιχνίδια.",
-    "note_en": "Undisputed leader of Partizan with over 15 fantasy points in his last nine games.",
+    "note": "Ο αδιαμφισβήτητος ηγέτης της Partizan με εξαιρετική συνέπεια.",
+    "note_en": "Partizan's undisputed leader with consistent fantasy production.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "FOURNIER, EVAN",
     "stance": "pick",
-    "note": "Ευκαιρία για αντίδραση απέναντι στην αδύναμη άμυνα της ASVEL Villeurbanne.",
-    "note_en": "Opportunity to bounce back against the weak defense of ASVEL Villeurbanne.",
+    "note": "Ευκαιρία για αντίδραση κόντρα στην αδύναμη άμυνα της ASVEL.",
+    "note_en": "An opportunity to bounce back against ASVEL's weak defense.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "CARTER, TYSON",
     "stance": "pick",
-    "note": "Αναμένεται να βελτιώσει τα ποσοστά του σε έναν γρήγορο αγώνα απέναντι στην Paris Basketball.",
-    "note_en": "Expected to improve his shooting percentages in a fast-paced game against Paris Basketball.",
+    "note": "Αναμένεται να βελτιώσει τα ποσοστά του απέναντι στην Paris.",
+    "note_en": "Expected to improve his shooting performance against Paris.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "HALL, DEVON",
     "stance": "pick",
-    "note": "Αυξημένος χρόνος συμμετοχής λόγω των τραυματισμών στην Armani Olimpia Milan, παίζει σε γρήγορο ρυθμό με τη Virtus Bologna.",
-    "note_en": "Increased playing time due to injuries at Armani Olimpia Milan, playing at a fast pace against Virtus Bologna.",
+    "note": "Επωφελείται από τις απουσίες στην περιφέρεια της Milan και αγωνίζεται πολλά λεπτά.",
+    "note_en": "Benefits from Milan's backcourt injuries and plays high minutes.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "DOZIER, PJ",
     "stance": "pick",
-    "note": "Αυξημένος χρόνος συμμετοχής πάνω από 25 λεπτά και αποχώρηση του Jordan Loyd από την Anadolu Efes Istanbul.",
-    "note_en": "Increased playing time over 25 minutes and Jordan Loyd's departure from Anadolu Efes Istanbul.",
+    "note": "Αυξημένος χρόνος συμμετοχής μετά τις αλλαγές στο ρόστερ της Anadolu Efes.",
+    "note_en": "Increased playing time following roster changes at Anadolu Efes.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "VEZENKOV, SASHA",
     "stance": "pick",
-    "note": "Απαραίτητη επιλογή απέναντι στην αδύναμη αμυντικά ASVEL Villeurbanne.",
-    "note_en": "A must-have pick against the defensively weak ASVEL Villeurbanne.",
+    "note": "Απαραίτητη επιλογή απέναντι στη αδύναμη άμυνα της ASVEL.",
+    "note_en": "A must-have option facing ASVEL's weak defense.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MONEKE, CHIMA",
     "stance": "pick",
-    "note": "Σταθερός πυλώνας της Crvena Zvezda με εξαιρετικές εμφανίσεις και ευνοϊκό πρόγραμμα.",
-    "note_en": "Consistent pillar for Crvena Zvezda with great performances and a favorable schedule.",
+    "note": "Εξαιρετική φόρμα και ιδανικό πρόγραμμα αγώνων.",
+    "note_en": "Phenomenal recent form and favorable upcoming schedule.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "SARIC, DARIO",
     "stance": "pick",
-    "note": "Αγωνίζεται πάνω από 27-33 λεπτά λόγω των σοβαρών προβλημάτων τραυματισμών και αποχωρήσεων στην Anadolu Efes Istanbul.",
-    "note_en": "Plays over 27-33 minutes due to serious injury problems and departures at Anadolu Efes Istanbul.",
+    "note": "Αυξημένος χρόνος συμμετοχής λόγω των προβλημάτων τραυματισμών της Anadolu Efes.",
+    "note_en": "Logging high minutes due to Anadolu Efes's injury problems.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "OMORUYI, EUGENE",
     "stance": "pick",
-    "note": "Ευκαιρία για διαφοροποίηση (differential) με πολύ χαμηλή κατοχή κάτω από 1% και ευνοϊκό πρόγραμμα της Besiktas Fuzul Istanbul.",
-    "note_en": "Differential option with very low ownership under 1% and a favorable schedule for Besiktas Fuzul Istanbul.",
+    "note": "Εξαιρετική επιλογή διαφοροποίησης (differential) με πολύ χαμηλό ποσοστό ιδιοκτησίας.",
+    "note_en": "An interesting differential option with very low ownership.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "PERRY, REGINALD",
     "stance": "pick",
-    "note": "Νεοφερμένος παίκτης της Besiktas Fuzul Istanbul με καλή αξία απέναντι στα αμυντικά προβλήματα της FC Bayern Munich στη θέση του σέντερ.",
-    "note_en": "Newcomer for Besiktas Fuzul Istanbul with good value against FC Bayern Munich's defensive problems at the center position.",
+    "note": "Καλή αξία για την τιμή του εκμεταλλευόμενος τα αμυντικά κενά της Bayern.",
+    "note_en": "Good value for his price taking advantage of Bayern's center defense issues.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "ABASS, AWUDU",
     "stance": "pick",
-    "note": "Σταθερός χρόνος συμμετοχής άνω των 16 λεπτών σε χαμηλή τιμή (5.0 credits) για τη Virtus Bologna.",
-    "note_en": "Consistent playing time over 16 minutes at a low price (5.0 credits) for Virtus Bologna.",
+    "note": "Σταθερός χρόνος συμμετοχής σε προσιτή τιμή.",
+    "note_en": "Consistent playing time at an accessible price.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Φανταστική φόρμα με μέσο όρο 30.8 fantasy points στα τελευταία πέντε παιχνίδια για την Armani Olimpia Milan.",
-    "note_en": "Sensational form averaging 30.8 fantasy points over his last five games for Armani Olimpia Milan.",
+    "note": "Απόλυτη αίσθηση στο φανταστικό παιχνίδι με εξαιρετική φόρμα.",
+    "note_en": "Absolute fantasy sensation with phenomenal recent form.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "OTURU, DAN",
     "stance": "pick",
-    "note": "Εξαιρετική πρώτη εντύπωση υπό τον Sergio Scariolo, αντιμετωπίζει τη Maccabi Tel Aviv που έχει λεπτό rotation στη θέση 5.",
-    "note_en": "Great first impression under Sergio Scariolo, facing Maccabi Tel Aviv which has a thin rotation at the center position.",
+    "note": "Εξαιρετική εικόνα υπό τον Sergio Scariolo και ευνοϊκό ντέρμπι.",
+    "note_en": "Great first impression under Sergio Scariolo heading into the derby.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "CLARK III, JIMMY",
     "stance": "pick",
-    "note": "Αυξημένες ευκαιρίες και εξαιρετική φόρμα λόγω των τραυματισμών στην περιφέρεια της Maccabi Tel Aviv.",
-    "note_en": "Increased opportunities and great form due to injuries in Maccabi Tel Aviv's backcourt.",
+    "note": "Αυξημένες πιθανότητες διάκρισης λόγω των πολλών απουσιών στην περιφέρεια της Maccabi.",
+    "note_en": "High upside due to injuries in Maccabi's backcourt.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PAYNE, CAMERON",
     "stance": "pick",
-    "note": "Επωφελείται από την αποχώρηση του Jordan Loyd στην Anadolu Efes Istanbul και αποδίδει εξαιρετικά όταν ξεπερνά τα 20 λεπτά.",
-    "note_en": "Benefits from Jordan Loyd's departure at Anadolu Efes Istanbul and produces excellently when exceeding 20 minutes.",
+    "note": "Αποδίδει εξαιρετικά όταν ξεπερνά τα 20 λεπτά συμμετοχής.",
+    "note_en": "Produces nicely when getting over 20 minutes of action.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SARGIUNAS, IGNAS",
     "stance": "pick",
-    "note": "Επιλογή ρίσκου σε χαμηλή τιμή (5.1 credits) επωφελούμενος από απουσίες στη Fenerbahce Tarfin Istanbul.",
-    "note_en": "Risky low-priced option (5.1 credits) benefiting from absences at Fenerbahce Tarfin Istanbul.",
+    "note": "Ενδιαφέρουσα επιλογή ρίσκου σε χαμηλή τιμή λόγω απουσιών.",
+    "note_en": "A cheap risk option benefiting from teammate absences.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "UBAL, AGUSTIN",
     "stance": "pick",
-    "note": "Εξαιρετική επιλογή sleeper (5.5 credits) με συνεχόμενα αυξανόμενο χρόνο συμμετοχής στην FC Barcelona.",
-    "note_en": "Great sleeper option (5.5 credits) with steadily increasing playing time at FC Barcelona.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "FRISCH, CLEMENT",
-    "stance": "pick",
-    "note": "Προέρχεται από εξαιρετική εμφάνιση με 22 πόντους για τη Kosner Baskonia Vitoria-Gasteiz.",
-    "note_en": "Coming off an exceptional performance with 22 points for Kosner Baskonia Vitoria-Gasteiz.",
+    "note": "Πολύ καλή επιλογή value-for-money από την Barcelona.",
+    "note_en": "A nice sleeper pick from Barcelona.",
     "source": "EuroLeague Fantasy Tips (official)"
    }
   ],
   "round": 20,
-  "summary_el": "- Η 20ή αγωνιστική της EuroLeague προσφέρει σημαντικές αναμετρήσεις και ευκαιρίες στο EuroLeague Fantasy Challenge, με πολλούς παίκτες χαμηλού μπάτζετ να κεντρίζουν το ενδιαφέρον.\n- Ο Dain Dainja της FC Barcelona συνεχίζει να εντυπωσιάζει με την εξαιρετική του απόδοση και παραμένει εξαιρετική επιλογή κάτω από τα 10 credits.\n- Στη Maccabi Tel Aviv, οι τραυματισμοί των Kamar Baldwin και Yam Madar, καθώς και η απουσία του Iffe Lundberg, εκτοξεύουν τον χρόνο και τις δυνατότητες του Jimmy Clark.\n- Ο Zach LeDay της Hapoel IBI Tel Aviv διανύει εξαιρετική περίοδο φόρμας υπό τις οδηγίες του Sergio Scariolo, προσφέροντας υψηλούς πόντους στο fantasy.\n- Η Anadolu Efes Istanbul καλείται να διαχειριστεί σημαντικές απουσίες και αποχωρήσεις παικτών, γεγονός που αυξάνει τον χρόνο συμμετοχής για παίκτες όπως ο Dario Saric και ο PJ Dozier.\n- Ο Sasha Vezenkov του Olympiacos Piraeus παραμένει βασική επιλογή και must-have για το ρόστερ, ιδιαίτερα ενόψει της αναμέτρησης απέναντι στην ASVEL Villeurbanne.\n- Ο Moses Wright της Armani Olimpia Milan συνεχίζει τις εντυπωσιακές εμφανίσεις του, όντας από τους πιο φορμαρισμένους σέντερ της διοργάνωσης.",
-  "summary_en": "- Round 20 of the EuroLeague brings key matchups and opportunities in the EuroLeague Fantasy Challenge, with many low-budget players drawing attention.\n- Dain Dainja of FC Barcelona continues to impress with his exceptional output and remains a great option under 10 credits.\n- At Maccabi Tel Aviv, injuries to Kamar Baldwin and Yam Madar, along with the absence of Iffe Lundberg, elevate Jimmy Clark's playing time and fantasy upside.\n- Zach LeDay of Hapoel IBI Tel Aviv is enjoying a stellar run of form under head coach Sergio Scariolo, delivering high fantasy returns.\n- Anadolu Efes Istanbul must manage significant absences and player departures, increasing playing time for players like Dario Saric and PJ Dozier.\n- Sasha Vezenkov of Olympiacos Piraeus remains a primary choice and a roster must-have, especially ahead of the matchup against ASVEL Villeurbanne.\n- Moses Wright of Armani Olimpia Milan continues his impressive displays, ranking among the most in-form centers in the competition.",
+  "summary_el": "• Η 20ή αγωνιστική της EuroLeague φέρνει κρίσιμες αναμετρήσεις και σημαντικές αλλαγές στα ρόστερ των ομάδων.\n• O Jean Montero αναδείχθηκε κάτοχος της καλύτερης φάσης της χρονιάς για το 2026 στη διοργάνωση.\n• Oι Dain Dainja και Allan Dokossi αποτελούν εξαιρετικές επιλογές στις θέσεις των σέντερ για το EuroLeague Fantasy.\n• O Zach LeDay συνεχίζει τις εντυπωσιακές του εμφανίσεις υπό τις οδηγίες του Sergio Scariolo στη Hapoel IBI Tel Aviv.\n• Oι Jimmy Clark και Clement Frisch ξεχώρισαν ως οι μεγάλες αποδόσεις της πρώτης βραδιάς της 20ής αγωνιστικής.\n• Αρκετές ομάδες αντιμετωπίζουν προβλήματα τραυματισμών, όπως η Maccabi Rapyd Tel Aviv με τον Kamar Baldwin και η Kosner Baskonia Vitoria-Gasteiz με τον Marcio Santos.\n• O Jordan Loyd μετακινήθηκε από την Anadolu Efes Istanbul στον Olympiacos Piraeus.",
+  "summary_en": "• Round 20 of the EuroLeague brings crucial matchups and significant roster updates across the league.\n• Jean Montero won the award for the best play of 2026 in the competition.\n• Dain Dainja and Allan Dokossi emerge as standout center options for the EuroLeague Fantasy.\n• Zach LeDay continues his impressive performances under coach Sergio Scariolo at Hapoel IBI Tel Aviv.\n• Jimmy Clark and Clement Frisch stood out as major fantasy risers on the first night of Round 20.\n• Several teams are dealing with injury blows, such as Maccabi Rapyd Tel Aviv losing Kamar Baldwin and Kosner Baskonia Vitoria-Gasteiz missing Marcio Santos.\n• Jordan Loyd transferred from Anadolu Efes Istanbul to join Olympiacos Piraeus.",
   "_model": "gemini-3.5-flash-lite",
-  "_seconds": 18.4
+  "_seconds": 15.9
  },
- "digest_at": "2026-12-30T14:07:38.445386+00:00",
+ "digest_at": "2026-12-30T14:14:34.028553+00:00",
  "failed": [
   "Eurohoops: ParseError XML or text declaration not at start of entity: line 2, column 0",
   "Eurohoops (GR): ParseError XML or text declaration not at start of entity: line 2, column 0"
