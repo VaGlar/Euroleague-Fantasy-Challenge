@@ -177,6 +177,21 @@ def average_manager(rnd: int, fp: pd.Series, margin: dict) -> float | None:
     return round(11 * float((pr["popularity"] * pts).sum()) / float(pr["popularity"].sum()), 1)
 
 
+def _probe_rank(overall: dict, model_total: float) -> None:
+    """Report §7 «way 1» diagnostic: when the model can't be placed by position (the board stops short),
+    probe whether a points-keyed cursor reaches deeper, and write the numbers to a PRIVATE file for the
+    owner to read after an update. Best-effort and numbers-only; never breaks the run, never published."""
+    try:
+        diag = fantasy.probe_standings(overall["id"], overall.get("matchday_id"), overall["teams"],
+                                       model_total=model_total)
+        diag["round"] = overall.get("round")
+        diag["generated"] = datetime.now(timezone.utc).isoformat()
+        (PUBLIC / "rank_diag.json").write_text(json.dumps(diag, ensure_ascii=False, indent=1,
+                                                          allow_nan=False))
+    except Exception:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
+        pass
+
+
 def _rank(done: list[dict], overall: dict) -> None:
     """The position the autopilot's season total would have in the game's general classification after
     the round just finished (overall: {id, teams, matchday_id, round, my_total} of that round), and the
@@ -209,6 +224,8 @@ def _rank(done: list[dict], overall: dict) -> None:
                     if c not in cands:
                         cands.append(c)
                 e["rank"] = fantasy.model_position(total, my_total, my_pos, overall["id"], overall["teams"], cands)
+                if e["rank"] is None:   # unreachable by position: diagnose «way 1» (points cursor), once
+                    _probe_rank(overall, total)
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort

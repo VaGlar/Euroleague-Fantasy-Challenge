@@ -212,6 +212,80 @@ def model_position(model_total: float, my_total: float, my_position: int, tourna
     return max(1, min(pos, int(teams)))
 
 
+def _standings_raw(tournament_id: int, cursor_obj: dict, matchday=None) -> list:
+    """One standings page for an arbitrary cursor object (diagnostic use). Raw rows, or [] on a non-list."""
+    cur = base64.b64encode(json.dumps(cursor_obj, separators=(",", ":")).encode()).decode()
+    params = {**({"matchday": matchday} if matchday is not None else {}), "cursor": cur}
+    rows = get(f"/tournaments/{tournament_id}/standings", params)
+    return rows if isinstance(rows, list) else []
+
+
+def probe_standings(tournament_id: int, matchday, teams: int, model_total: float | None = None) -> dict:
+    """Diagnostic for report §7 «way 1»: the position cursor stops a few tens of thousands of places in,
+    so a deep team (owner or model) can't be reached by position. Here we (1) measure where the position
+    board actually stops, and (2) try cursors keyed by POINTS instead of position, to see whether any of
+    them pages past that stop. If one does, the accurate deep rank becomes a direct points seek.
+
+    Returns numbers only (positions, totals, row counts, booleans) — no managers' names — so the result
+    is safe to keep in the PRIVATE data repo. Never raises: each probe records its own error instead."""
+    out: dict = {"teams": int(teams), "matchday": matchday,
+                 "model_total": round(float(model_total), 2) if model_total is not None else None}
+
+    # 1) deepest position the board still serves: narrow the empty cliff by binary search
+    def rows_at(pos: int):
+        try:
+            return standings_after(tournament_id, pos, matchday)
+        except TokenError:
+            raise
+        except Exception:  # noqa: BLE001
+            return None
+    lo, hi = 0, max(int(teams), 1)
+    while hi - lo > 50:
+        mid = (lo + hi) // 2
+        rows = rows_at(mid)
+        if rows:
+            lo = mid
+        else:
+            hi = mid
+    out["position_cutoff"] = lo            # last position that still returned a page
+    out["cutoff_is_the_end"] = lo + 50 >= int(teams)   # or does the board really hold `teams` teams?
+
+    # 2) points-keyed cursors: pick deep targets (around the model's total, and low) and see if any
+    #    candidate key returns rows deeper than the position cutoff
+    tops = rows_at(0) or []
+    top_pts = float(tops[0][1]) if tops else None
+    targets = sorted({round(t, 2) for t in (
+        model_total,
+        (top_pts * 0.25) if top_pts else None,
+        (top_pts * 0.05) if top_pts else None,
+        1.0,
+    ) if t is not None}) or [1.0]
+    out["top_pts"] = round(top_pts, 2) if top_pts is not None else None
+
+    probes = []
+    for key in ("tms.total_pts", "tms.points", "tms.total_points", "tms.pts", "tms.score"):
+        for val in targets:
+            rec: dict = {"key": key, "target_pts": val}
+            try:
+                rows = _standings_raw(tournament_id, {key: float(val), "_pointsToNextItems": True}, matchday)
+                poss = [int(r["position"]) for r in rows if r.get("position") is not None]
+                pts = [float(r["total_pts"]) for r in rows if r.get("total_pts") is not None]
+                rec.update(rows=len(rows),
+                           first_pos=min(poss) if poss else None,
+                           last_pos=max(poss) if poss else None,
+                           min_pts=round(min(pts), 2) if pts else None,
+                           max_pts=round(max(pts), 2) if pts else None,
+                           past_cutoff=bool(poss and max(poss) > lo))
+            except TokenError:
+                raise
+            except Exception as exc:  # noqa: BLE001
+                rec["error"] = type(exc).__name__
+            probes.append(rec)
+    out["points_cursor"] = probes
+    out["way1_works"] = any(p.get("past_cutoff") for p in probes)
+    return out
+
+
 def roster(fantasy_team_id: int, matchday_id: int) -> dict:
     return get(f"/fantasy-teams/{fantasy_team_id}/matchdays/{matchday_id}/roster")
 
