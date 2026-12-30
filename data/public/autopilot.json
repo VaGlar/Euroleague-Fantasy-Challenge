@@ -3012,7 +3012,7 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": true,
-     "x_now": 22.9
+     "x_now": 24.0
     },
     {
      "id": 7424,
@@ -3081,6 +3081,17 @@
      "x_now": 6.5
     },
     {
+     "id": 7230,
+     "price": 5.0,
+     "position": "Forward",
+     "person_id": "003527",
+     "name": "ABASS, AWUDU",
+     "team": "VIR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 6.1
+    },
+    {
      "id": 10947,
      "price": 5.7,
      "position": "Guard",
@@ -3090,17 +3101,6 @@
      "role": "6ος",
      "captain": false,
      "x_now": 6.0
-    },
-    {
-     "id": 7230,
-     "price": 5.0,
-     "position": "Forward",
-     "person_id": "003527",
-     "name": "ABASS, AWUDU",
-     "team": "VIR",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 5.8
     },
     {
      "id": 3950,
@@ -3125,8 +3125,8 @@
      "x_now": 4.7
     }
    ],
-   "x_total": 141.1,
-   "decided_at": "2026-12-30T12:09+00:00"
+   "x_total": 143.5,
+   "decided_at": "2026-12-30T13:53+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3137,5 +3137,5 @@
   "raw": 2341.3,
   "avg_raw": 1958.1
  },
- "generated": "2026-12-30T12:09:17.777566+00:00"
+ "generated": "2026-12-30T13:53:17.203488+00:00"
 }

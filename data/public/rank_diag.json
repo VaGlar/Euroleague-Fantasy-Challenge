@@ -1,0 +1,159 @@
+{
+ "teams": 530995,
+ "matchday": 1546,
+ "model_total": 2676.7,
+ "my_total": 2982.4,
+ "my_position": 29493.0,
+ "position_cutoff": 524739,
+ "cutoff_is_the_end": false,
+ "top_pts": 3346.65,
+ "points_cursor": [
+  {
+   "key": "tms.total_pts",
+   "target_pts": 1.0,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_pts",
+   "target_pts": 167.33,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_pts",
+   "target_pts": 836.66,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_pts",
+   "target_pts": 2676.7,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.points",
+   "target_pts": 1.0,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.points",
+   "target_pts": 167.33,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.points",
+   "target_pts": 836.66,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.points",
+   "target_pts": 2676.7,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_points",
+   "target_pts": 1.0,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_points",
+   "target_pts": 167.33,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_points",
+   "target_pts": 836.66,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.total_points",
+   "target_pts": 2676.7,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.pts",
+   "target_pts": 1.0,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.pts",
+   "target_pts": 167.33,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.pts",
+   "target_pts": 836.66,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.pts",
+   "target_pts": 2676.7,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.score",
+   "target_pts": 1.0,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.score",
+   "target_pts": 167.33,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.score",
+   "target_pts": 836.66,
+   "error": "HTTPError"
+  },
+  {
+   "key": "tms.score",
+   "target_pts": 2676.7,
+   "error": "HTTPError"
+  }
+ ],
+ "way1_works": false,
+ "direct_owner_rank": 4,
+ "direct_model_rank": 4,
+ "owner_board_matches_game": false,
+ "board_matchday": {
+  "top": [
+   [
+    1,
+    3346.65
+   ],
+   [
+    2,
+    3141.05
+   ],
+   [
+    3,
+    2997.65
+   ],
+   [
+    4,
+    2660.5
+   ],
+   [
+    5,
+    2996.0
+   ],
+   [
+    6,
+    3196.1
+   ],
+   [
+    7,
+    2936.6
+   ],
+   [
+    8,
+    3129.15
+   ]
+  ],
+  "owner_rank_of": 4,
+  "matches_game": false
+ },
+ "board_live": {
+  "error": "HTTPError"
+ },
+ "round": 19,
+ "generated": "2026-12-30T12:09:17.777151+00:00"
+}
