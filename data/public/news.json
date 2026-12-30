@@ -28,6 +28,15 @@
    "report": false
   },
   {
+   "title": "EuroLeague Fantasy Round 20 Tips: Best Player Picks & Head Coaches",
+   "url": "https://basketballsphere.com/en/euroleague-fantasy-26-27-round-20-best-picks/",
+   "date": "2026-12-28T11:15:30+00:00",
+   "source": "Basketball Sphere – Fantasy",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Tips, Round 20: Guards",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-tips-round-20-guards-clark-hall-payne-sargiunas-ubal/",
    "date": "2026-12-28T00:00:00+00:00",
@@ -235,15 +244,6 @@
    "report": false
   },
   {
-   "title": "Ολυμπιακός: Να κλείσει το 2026 με μία μεγάλη νίκη - Το τεστ με τη Βιλερμπάν στη Γαλλία",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/2598914/olympiakos-na-kleisei-2026-me-mia-megali-niki-test-me-ti-bilermpan",
-   "date": "2026-12-30T10:00:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Ρεάλ Μαδρίτης: Περιμένει προτάσεις ο Ρούντιγκερ",
    "url": "https://www.novasports.gr/sport/podosfairo/event/laliga-division/article/15316041/real-madritis-perimenei-protaseis-o-rountigker/",
    "date": "2026-12-30T06:33:00+00:00",
@@ -328,15 +328,6 @@
    "title": "Super League: Ο Ολυμπιακός πρώτος σε βαθμούς στην Ελλάδα – Οι θέσεις Παναθηναϊκού, ΑΕΚ και ΠΑΟΚ (video)",
    "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15315071/super-league-o-olympiakos-protos-se-vathmous-stin-ellada-oi-theseis-panathinaikou-aek-kai-paok-video/",
    "date": "2026-12-29T21:32:00+00:00",
-   "source": "Novasports",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Χάποελ-Μακάμπι 91-89: Το ντέρμπι του Ισραήλ αποδείχθηκε… ντερμπάρα! (highlights)",
-   "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15315491/xapoel-makampi-91-89-to-ntermpi-tou-israil-apodeixthike-ntermpara-highlights/",
-   "date": "2026-12-29T21:26:45+00:00",
    "source": "Novasports",
    "weight": 1,
    "fantasy": false,
@@ -583,7 +574,6 @@
  },
  "digest_at": "2026-12-30T11:47:36.582629+00:00",
  "failed": [
-  "Basketball Sphere – Fantasy: HTTPError direct 415",
   "Eurohoops: ParseError XML or text declaration not at start of entity: line 2, column 0",
   "Eurohoops (GR): ParseError XML or text declaration not at start of entity: line 2, column 0"
  ]
