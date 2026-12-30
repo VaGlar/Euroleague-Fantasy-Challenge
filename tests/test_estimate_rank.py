@@ -6,11 +6,14 @@ on the same place). Instead estimate_rank samples total_pts across the board —
 ~independent of the season total, so a spread of positions is a representative sample of the population —
 and reads rank(X) = teams * P(total_pts > X). The owner's own known position is a built-in check.
 
-Validated live (owner's run, 30/12): owner 2982.4 -> 30128 vs real 29493 (+2.2%), a real team 2671.4 ->
-92586 vs real 91569 (+1.1%). The board here is synthetic. Expected values come from the game's own rule
-(fewer points -> a worse place) and the estimator's definition, not from what the code returns now."""
+Validated live by the developer (owner's run, 30/12) against two known teams, to within ~2%; the real
+numbers stay out of this public file (report 2026-12-30). The board here is synthetic. Expected values come
+from the game's own rule (fewer points -> a worse place) and the estimator's definition, not from what the
+code returns now."""
 import base64
 import json
+
+import pytest
 
 from elf import fantasy
 
@@ -60,4 +63,33 @@ def test_the_estimate_is_a_plain_int_inside_the_field(monkeypatch):
 
 def test_no_sample_means_no_number(monkeypatch):
     monkeypatch.setattr(fantasy, "get", lambda *a, **k: [])
-    assert fantasy.estimate_rank(2676.7, 2982.4, 29493, 7, 1546, TEAMS) is None
+    assert fantasy.estimate_rank(2500.0, 2800.0, 30000, 7, 1546, TEAMS) is None
+
+
+# ---------------------------------------------------------------- tester, report 2026-12-30
+
+CAP = 19875                                     # the deepest cursor the game was seen to serve (report §7)
+
+TRUNCATED = pytest.mark.xfail(strict=True, reason="KNOWN GAP: estimate_rank() trusts a sample cut short by the "
+                              "board's page limit, the top of the board instead of all of it (report 2026-12-30, §2)")
+
+
+@TRUNCATED
+def test_a_sample_cut_short_by_the_page_limit_gives_no_number(monkeypatch):
+    """The method needs the sample to span the whole board (_sample_totals: «across a spread of positions»).
+    If the board stops serving pages at CAP, the loop breaks there and the sample is the top of the matchday order
+    only (live: ~4% of the board). With an order unrelated to the season total, the owner check (15%) still
+    passes, and the model gets a number from a few hundred values: in simulation up to ±7% off. A sample
+    that didn't reach the end of the board must give no number."""
+    import random
+    rnd = random.Random(4)
+    tot = [rnd.gauss(2200, 350) for _ in range(TEAMS)]          # matchday order unrelated to the total
+    srt = sorted(tot, reverse=True)
+
+    def get(path, params=None, **k):
+        pos = json.loads(base64.b64decode(params["cursor"]))["tms.position"] if params and "cursor" in params else 0
+        if pos >= CAP:
+            return []
+        return [{"position": i + 1, "total_pts": tot[i]} for i in range(pos, min(pos + 25, TEAMS))]
+    monkeypatch.setattr(fantasy, "get", get)
+    assert fantasy.estimate_rank(srt[59999], srt[29999], 30000, 7, 1546, TEAMS) is None

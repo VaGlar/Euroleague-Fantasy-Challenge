@@ -345,3 +345,17 @@ def test_model_position_stays_inside_the_board(monkeypatch, model_total, expecte
 def test_model_position_without_any_board_is_none(monkeypatch):
     monkeypatch.setattr(autopilot.fantasy, "get", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("down")))
     assert autopilot.fantasy.model_position(250.0, 280.0, 21, 7, 300, [55, None]) is None
+
+
+def test_a_round_frozen_with_the_old_method_is_recomputed(monkeypatch):
+    """Report 2026-12-23 §7: the old method (the owner's position + the offset on a board) gave the model the
+    owner's own position. PR 105 replaced it with estimate_rank, but a round already frozen (rank_cal True,
+    rank_final True, a rank) is skipped: its wrong number stays on the page. A rank made by the old method
+    must be redone by the new one, at least while that round's standings are still the ones read.
+    Fixed in PR 106 (rank_cal = estimator version)."""
+    monkeypatch.setattr(autopilot.fantasy, "estimate_rank", lambda *a, **k: 1234)
+    done = [{"round": 18, "pts": 900.0, "rank_cal": True, "rank_final": True, "rank": 36000}]
+    ov = {"id": 7, "teams": 500000, "matchday_id": 55, "round": 18, "my_total": 1000.0,
+          "my_position": 36000, "final": True}
+    autopilot._rank(done, ov)
+    assert done[0]["rank"] == 1234
