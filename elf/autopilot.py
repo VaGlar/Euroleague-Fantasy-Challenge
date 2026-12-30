@@ -180,14 +180,21 @@ def average_manager(rnd: int, fp: pd.Series, margin: dict) -> float | None:
 def _probe_rank(overall: dict, model_total: float) -> None:
     """Report §7 «way 1» diagnostic: when the model can't be placed by position (the board stops short),
     probe whether a points-keyed cursor reaches deeper, and write the numbers to a PRIVATE file for the
-    owner to read after an update. Best-effort and numbers-only; never breaks the run, never published."""
+    owner to read after an update. Best-effort and numbers-only; never breaks the run, never published.
+    Runs at most once per round: the suspect rank of a frozen round never changes, so without this guard
+    the probe would re-run its ~25 requests on every update for good."""
+    path = PUBLIC / "rank_diag.json"
+    try:
+        if json.loads(path.read_text()).get("round") == overall.get("round"):
+            return                              # already diagnosed this round
+    except (OSError, ValueError):
+        pass
     try:
         diag = fantasy.probe_standings(overall["id"], overall.get("matchday_id"), overall["teams"],
                                        model_total=model_total)
         diag["round"] = overall.get("round")
         diag["generated"] = datetime.now(timezone.utc).isoformat()
-        (PUBLIC / "rank_diag.json").write_text(json.dumps(diag, ensure_ascii=False, indent=1,
-                                                          allow_nan=False))
+        path.write_text(json.dumps(diag, ensure_ascii=False, indent=1, allow_nan=False))
     except Exception:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
         pass
 
@@ -224,11 +231,6 @@ def _rank(done: list[dict], overall: dict) -> None:
                     if c not in cands:
                         cands.append(c)
                 e["rank"] = fantasy.model_position(total, my_total, my_pos, overall["id"], overall["teams"], cands)
-                # diagnose «way 1» (points cursor) when the model can't be placed by position: either no
-                # board answered (None), or every reachable board put the owner's and the model's deep
-                # totals on the same last-reachable place, collapsing the gap to 0 (rank == my_pos)
-                if e["rank"] is None or e["rank"] == int(my_pos):
-                    _probe_rank(overall, total)
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
@@ -284,6 +286,15 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
+        # §7 diagnostic, independent of the per-round freeze: if the latest finished round's rank is
+        # suspect (unplaced, or collapsed onto the owner's own position), probe «way 1» against the
+        # current board so the owner gets rank_diag.json even when that round was frozen before the fix
+        latest = max((e for e in done if e.get("round") == overall.get("round")),
+                     key=lambda e: e["round"], default=None)
+        if latest is not None and (latest.get("rank") is None
+                                   or latest.get("rank") == overall.get("my_position")):
+            _probe_rank(overall, round(sum(e["pts"] for e in done
+                                           if e["round"] <= overall.get("round", e["round"])), 1))
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)

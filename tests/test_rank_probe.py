@@ -56,3 +56,21 @@ def test_the_probe_keeps_no_names_only_numbers(monkeypatch):
     d = fantasy.probe_standings(7, 55, TEAMS, model_total=120.0)
     assert "SECRET_MANAGER" not in json.dumps(d)       # no manager names leak into the diagnostic
     json.dumps(d, allow_nan=False)                         # serialisable as the private file is written
+
+
+def test_probe_rank_writes_once_per_round(monkeypatch, tmp_path):
+    """autopilot._probe_rank writes the private rank_diag.json, and a frozen round's suspect rank never
+    changes, so it must not re-run its ~25 requests on every update: once per round, then again for a new
+    round."""
+    from elf import autopilot
+    monkeypatch.setattr(autopilot, "PUBLIC", tmp_path)
+    calls = []
+    monkeypatch.setattr(fantasy, "probe_standings",
+                        lambda *a, **k: calls.append(1) or {"way1_works": False, "points_cursor": []})
+    overall = {"id": 7, "matchday_id": 55, "teams": TEAMS, "round": 19, "my_position": 32042}
+    autopilot._probe_rank(overall, 2676.7)
+    autopilot._probe_rank(overall, 2676.7)                 # same round: skipped
+    assert len(calls) == 1
+    assert json.loads((tmp_path / "rank_diag.json").read_text())["round"] == 19
+    autopilot._probe_rank({**overall, "round": 20}, 2847.0)  # new round: runs again
+    assert len(calls) == 2
