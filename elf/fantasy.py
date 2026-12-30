@@ -220,16 +220,19 @@ def _standings_raw(tournament_id: int, cursor_obj: dict, matchday=None) -> list:
     return rows if isinstance(rows, list) else []
 
 
-def probe_standings(tournament_id: int, matchday, teams: int, model_total: float | None = None) -> dict:
-    """Diagnostic for report §7 «way 1»: the position cursor stops a few tens of thousands of places in,
-    so a deep team (owner or model) can't be reached by position. Here we (1) measure where the position
-    board actually stops, and (2) try cursors keyed by POINTS instead of position, to see whether any of
-    them pages past that stop. If one does, the accurate deep rank becomes a direct points seek.
+def probe_standings(tournament_id: int, matchday, teams: int, model_total: float | None = None,
+                    my_total: float | None = None, my_position: int | None = None) -> dict:
+    """Diagnostic for report §7. Measures (1) how deep the position board actually reaches, (2) whether a
+    points-keyed cursor works at all, and (3) what a DIRECT position rank_of gives for the owner and the
+    model on this board — with the owner's known position next to it, so we can see whether this board is
+    the right one (rank_of(my_total) ≈ my_position) and whether it separates the two deep totals.
 
     Returns numbers only (positions, totals, row counts, booleans) — no managers' names — so the result
     is safe to keep in the PRIVATE data repo. Never raises: each probe records its own error instead."""
     out: dict = {"teams": int(teams), "matchday": matchday,
-                 "model_total": round(float(model_total), 2) if model_total is not None else None}
+                 "model_total": round(float(model_total), 2) if model_total is not None else None,
+                 "my_total": round(float(my_total), 2) if my_total is not None else None,
+                 "my_position": my_position}
 
     # 1) deepest position the board still serves: narrow the empty cliff by binary search
     def rows_at(pos: int):
@@ -283,6 +286,19 @@ def probe_standings(tournament_id: int, matchday, teams: int, model_total: float
             probes.append(rec)
     out["points_cursor"] = probes
     out["way1_works"] = any(p.get("past_cutoff") for p in probes)
+
+    # 3) direct position rank_of on this board, for both totals; compare the owner's to his known position
+    def direct(total):
+        if total is None:
+            return None
+        try:
+            return rank_of(float(total), tournament_id, matchday, teams)
+        except Exception as exc:  # noqa: BLE001
+            return f"err:{type(exc).__name__}"
+    out["direct_owner_rank"] = direct(my_total)
+    out["direct_model_rank"] = direct(model_total)
+    if isinstance(out["direct_owner_rank"], int) and my_position is not None:
+        out["owner_board_matches_game"] = abs(out["direct_owner_rank"] - int(my_position)) <= 50
     return out
 
 

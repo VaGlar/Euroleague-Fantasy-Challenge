@@ -43,6 +43,28 @@ def test_the_probe_finds_the_position_cutoff_and_flags_a_working_points_cursor(m
     assert all(p["last_pos"] > d["position_cutoff"] for p in hit)
 
 
+def test_the_probe_reports_direct_position_ranks_and_whether_the_board_matches_the_game(monkeypatch):
+    # a deep board (reaches well past CUTOFF via position) so direct rank_of places both totals
+    def get(path, params=None, **k):
+        cur = params.get("cursor") if params else None
+        obj = json.loads(base64.b64decode(cur)) if cur else {"tms.position": 0}
+        if any(key.startswith("tms.") and key != "tms.position" for key in obj):
+            raise ValueError("unknown cursor key")
+        pos = int(obj.get("tms.position", 0))
+        total_teams = 60000
+        if pos >= total_teams:
+            return []
+        # points fall 0.01 per position from 300 at position 1
+        return [{"position": i + 1, "total_pts": 300.0 - i * 0.01, "name": "SECRET_MANAGER"}
+                for i in range(pos, min(pos + 25, total_teams))]
+    monkeypatch.setattr(fantasy, "get", get)
+    d = fantasy.probe_standings(7, 55, 60000, model_total=100.0, my_total=150.0, my_position=15000)
+    # my_total 150 -> 300-0.01*(p-1)=150 -> p≈15001; model_total 100 -> p≈20001: distinct, not collapsed
+    assert isinstance(d["direct_owner_rank"], int) and isinstance(d["direct_model_rank"], int)
+    assert d["direct_model_rank"] > d["direct_owner_rank"]        # lower total -> worse (deeper) rank
+    assert d["owner_board_matches_game"] is True                 # rank_of(my_total) ≈ my_position
+
+
 def test_the_probe_flags_when_no_points_cursor_reaches_past_the_cutoff(monkeypatch):
     _board(monkeypatch, points_cursor_works=False)
     d = fantasy.probe_standings(7, 55, TEAMS, model_total=120.0)
@@ -66,7 +88,8 @@ def test_probe_rank_writes_once_per_round(monkeypatch, tmp_path):
     monkeypatch.setattr(autopilot, "PUBLIC", tmp_path)
     calls = []
     monkeypatch.setattr(fantasy, "probe_standings",
-                        lambda *a, **k: calls.append(1) or {"way1_works": False, "points_cursor": []})
+                        lambda *a, **k: calls.append(1) or {"way1_works": False, "points_cursor": [],
+                                                            "direct_owner_rank": 29493})
     overall = {"id": 7, "matchday_id": 55, "teams": TEAMS, "round": 19, "my_position": 32042}
     autopilot._probe_rank(overall, 2676.7)
     autopilot._probe_rank(overall, 2676.7)                 # same round: skipped
