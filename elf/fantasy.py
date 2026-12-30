@@ -212,7 +212,7 @@ def model_position(model_total: float, my_total: float, my_position: int, tourna
     return max(1, min(pos, int(teams)))
 
 
-def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 150) -> list[float]:
+def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 250) -> list[float]:
     """A representative sample of every team's SEASON total. The standings are ordered by the matchday
     score, which is ~independent of the season total, so reading total_pts across a spread of positions
     samples the whole population's totals (not just the leaders). Returns the totals, unsorted."""
@@ -228,157 +228,30 @@ def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 150) -> li
     return vals
 
 
-def estimate_rank(total: float, anchor_total: float, anchor_pos: int, tournament_id: int,
-                  matchday, teams: int, samples: list[float] | None = None) -> int | None:
-    """The season rank of `total`, estimated from the total-points distribution and anchored on a known
-    point (the owner: anchor_total -> anchor_pos). There is no season-ordered board to binary-search (the
-    standings sort by the matchday score), so instead we sample the population's totals and scale by the
-    anchor: rank(total) = anchor_pos * |{sample > total}| / |{sample > anchor_total}|. This is exact at
-    the anchor (removing the sampling bias there) and uses the sample only for the relative density
-    between the two totals. Returns None when the anchor is too near the top to calibrate."""
+def estimate_rank(model_total: float, my_total: float, my_position: int, tournament_id: int,
+                  matchday, teams: int, samples: list[float] | None = None,
+                  tol: float = 0.15) -> int | None:
+    """The model's season rank, estimated from the total-points distribution. There is no season-ordered
+    board to binary-search (the standings sort by the matchday score, not the season total), so instead we
+    sample the population's season totals across a spread of positions and read off where the model sits:
+    rank(total) = teams * |{sample > total}| / |sample|. Validated live against two known teams to within
+    ~2%. The owner's own total is a built-in check: if the same estimate doesn't reproduce his real
+    position within `tol`, the sample is off (wrong board, API change) and we return None rather than a
+    wrong number. Numbers only; the owner's own rank still comes from the game directly, not from here."""
     vals = samples if samples is not None else _sample_totals(tournament_id, matchday, teams)
     if not vals:
         return None
-    above_anchor = sum(1 for v in vals if v > float(anchor_total))
-    if above_anchor == 0:          # the anchor sits at the very top of the sample: no scale to lean on
-        return None
-    above = sum(1 for v in vals if v > float(total))
-    return max(1, min(int(round(int(anchor_pos) * above / above_anchor)), int(teams)))
 
+    def raw(total):
+        # position = 1 + (teams scoring strictly more); estimate that count from the sample's fraction
+        above = sum(1 for v in vals if v > float(total))
+        return max(1, min(int(round(int(teams) * above / len(vals))) + 1, int(teams)))
 
-def _standings_raw(tournament_id: int, cursor_obj: dict, matchday=None) -> list:
-    """One standings page for an arbitrary cursor object (diagnostic use). Raw rows, or [] on a non-list."""
-    cur = base64.b64encode(json.dumps(cursor_obj, separators=(",", ":")).encode()).decode()
-    params = {**({"matchday": matchday} if matchday is not None else {}), "cursor": cur}
-    rows = get(f"/tournaments/{tournament_id}/standings", params)
-    return rows if isinstance(rows, list) else []
+    if my_total is not None and my_position is not None and int(my_position):
+        if abs(raw(my_total) - int(my_position)) / int(my_position) > tol:
+            return None                 # the sample can't reproduce the owner's known rank: don't trust it
+    return raw(model_total)
 
-
-def probe_standings(tournament_id: int, matchday, teams: int, model_total: float | None = None,
-                    my_total: float | None = None, my_position: int | None = None) -> dict:
-    """Diagnostic for report §7. Measures (1) how deep the position board actually reaches, (2) whether a
-    points-keyed cursor works at all, and (3) what a DIRECT position rank_of gives for the owner and the
-    model on this board — with the owner's known position next to it, so we can see whether this board is
-    the right one (rank_of(my_total) ≈ my_position) and whether it separates the two deep totals.
-
-    Returns numbers only (positions, totals, row counts, booleans) — no managers' names — so the result
-    is safe to keep in the PRIVATE data repo. Never raises: each probe records its own error instead."""
-    out: dict = {"teams": int(teams), "matchday": matchday,
-                 "model_total": round(float(model_total), 2) if model_total is not None else None,
-                 "my_total": round(float(my_total), 2) if my_total is not None else None,
-                 "my_position": my_position}
-
-    # 1) deepest position the board still serves: narrow the empty cliff by binary search
-    def rows_at(pos: int):
-        try:
-            return standings_after(tournament_id, pos, matchday)
-        except TokenError:
-            raise
-        except Exception:  # noqa: BLE001
-            return None
-    lo, hi = 0, max(int(teams), 1)
-    while hi - lo > 50:
-        mid = (lo + hi) // 2
-        rows = rows_at(mid)
-        if rows:
-            lo = mid
-        else:
-            hi = mid
-    out["position_cutoff"] = lo            # last position that still returned a page
-    out["cutoff_is_the_end"] = lo + 50 >= int(teams)   # or does the board really hold `teams` teams?
-
-    # 2) points-keyed cursors: pick deep targets (around the model's total, and low) and see if any
-    #    candidate key returns rows deeper than the position cutoff
-    tops = rows_at(0) or []
-    top_pts = float(tops[0][1]) if tops else None
-    targets = sorted({round(t, 2) for t in (
-        model_total,
-        (top_pts * 0.25) if top_pts else None,
-        (top_pts * 0.05) if top_pts else None,
-        1.0,
-    ) if t is not None}) or [1.0]
-    out["top_pts"] = round(top_pts, 2) if top_pts is not None else None
-
-    probes = []
-    for key in ("tms.total_pts", "tms.points", "tms.total_points", "tms.pts", "tms.score"):
-        for val in targets:
-            rec: dict = {"key": key, "target_pts": val}
-            try:
-                rows = _standings_raw(tournament_id, {key: float(val), "_pointsToNextItems": True}, matchday)
-                poss = [int(r["position"]) for r in rows if r.get("position") is not None]
-                pts = [float(r["total_pts"]) for r in rows if r.get("total_pts") is not None]
-                rec.update(rows=len(rows),
-                           first_pos=min(poss) if poss else None,
-                           last_pos=max(poss) if poss else None,
-                           min_pts=round(min(pts), 2) if pts else None,
-                           max_pts=round(max(pts), 2) if pts else None,
-                           past_cutoff=bool(poss and max(poss) > lo))
-            except TokenError:
-                raise
-            except Exception as exc:  # noqa: BLE001
-                rec["error"] = type(exc).__name__
-            probes.append(rec)
-    out["points_cursor"] = probes
-    out["way1_works"] = any(p.get("past_cutoff") for p in probes)
-
-    # 3) direct position rank_of on this board, for both totals; compare the owner's to his known position
-    def direct(total):
-        if total is None:
-            return None
-        try:
-            return rank_of(float(total), tournament_id, matchday, teams)
-        except Exception as exc:  # noqa: BLE001
-            return f"err:{type(exc).__name__}"
-    out["direct_owner_rank"] = direct(my_total)
-    out["direct_model_rank"] = direct(model_total)
-    if isinstance(out["direct_owner_rank"], int) and my_position is not None:
-        out["owner_board_matches_game"] = abs(out["direct_owner_rank"] - int(my_position)) <= 50
-
-    # the matchday board didn't match the game's general classification (the owner ranks near the top on
-    # it): see the raw shape, and whether the LIVE overall board (no matchday) is the right one instead
-    def sample(md):
-        try:
-            head = standings_after(tournament_id, 0, md)[:8]
-            r = rank_of(float(my_total), tournament_id, md, teams) if my_total is not None else None
-            return {"top": [[p, round(pt, 2)] for p, pt in head], "owner_rank_of": r,
-                    "matches_game": (isinstance(r, int) and my_position is not None
-                                     and abs(r - int(my_position)) <= 50)}
-        except Exception as exc:  # noqa: BLE001
-            return {"error": type(exc).__name__}
-    out["board_matchday"] = sample(matchday)
-    out["board_live"] = sample(None)
-
-    # 4) sampling estimate: the board is ordered by the matchday score, which is ~independent of the
-    #    season total, so total_pts read across a spread of positions is a representative sample of the
-    #    whole population's season totals. The season rank of a total X ≈ teams * P(total_pts > X).
-    try:
-        cutoff = out["position_cutoff"]
-        n_calls = 250
-        step = max(25, int(cutoff) // n_calls)
-        vals: list[float] = []
-        pos = 0
-        while pos < cutoff and len(vals) < n_calls * 25 + 25:
-            rows = standings_after(tournament_id, pos, matchday)
-            if not rows:
-                break
-            vals += [pt for _, pt in rows]
-            pos += step
-        vals.sort()
-        out["sample_size"] = len(vals)
-
-        def est(total):
-            if total is None or not vals:
-                return None
-            above = sum(1 for v in vals if v > float(total))
-            return max(1, round(int(teams) * above / len(vals)))
-        out["owner_est"] = est(my_total)
-        out["model_est"] = est(model_total)
-        out["val_2671"] = est(2671.4)          # EXPERIMENT: a second ground truth (tsourap bc -> 91569)
-        if isinstance(out["owner_est"], int) and my_position is not None and int(my_position):
-            out["owner_est_rel_error"] = round(abs(out["owner_est"] - int(my_position)) / int(my_position), 3)
-    except Exception as exc:  # noqa: BLE001
-        out["sample_error"] = type(exc).__name__
-    return out
 
 
 def roster(fantasy_team_id: int, matchday_id: int) -> dict:

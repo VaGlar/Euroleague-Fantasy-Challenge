@@ -177,31 +177,6 @@ def average_manager(rnd: int, fp: pd.Series, margin: dict) -> float | None:
     return round(11 * float((pr["popularity"] * pts).sum()) / float(pr["popularity"].sum()), 1)
 
 
-def _probe_rank(overall: dict, model_total: float) -> None:
-    """Report §7 «way 1» diagnostic: when the model can't be placed by position (the board stops short),
-    probe whether a points-keyed cursor reaches deeper, and write the numbers to a PRIVATE file for the
-    owner to read after an update. Best-effort and numbers-only; never breaks the run, never published.
-    Runs at most once per round: the suspect rank of a frozen round never changes, so without this guard
-    the probe would re-run its ~25 requests on every update for good."""
-    path = PUBLIC / "rank_diag.json"
-    try:
-        print(f"[probe] start id={overall.get('id')} md={overall.get('matchday_id')} "
-              f"teams={overall.get('teams')} my_total={overall.get('my_total')} "
-              f"my_pos={overall.get('my_position')} model_total={model_total}", flush=True)
-        diag = fantasy.probe_standings(overall["id"], overall.get("matchday_id"), overall["teams"],
-                                       model_total=model_total, my_total=overall.get("my_total"),
-                                       my_position=overall.get("my_position"))
-        diag["round"] = overall.get("round")
-        diag["generated"] = datetime.now(timezone.utc).isoformat()
-        path.write_text(json.dumps(diag, ensure_ascii=False, indent=1, allow_nan=False))
-        print(f"[probe] done sample_size={diag.get('sample_size')} owner_est={diag.get('owner_est')} "
-              f"(true 29493) model_est={diag.get('model_est')} val_2671={diag.get('val_2671')} "
-              f"(true 91569) rel_err={diag.get('owner_est_rel_error')} "
-              f"sample_error={diag.get('sample_error')}", flush=True)
-    except Exception as exc:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
-        print(f"[probe] FAILED {type(exc).__name__}: {exc}", flush=True)
-
-
 def _rank(done: list[dict], overall: dict) -> None:
     """The position the autopilot's season total would have in the game's general classification after
     the round just finished (overall: {id, teams, matchday_id, round, my_total} of that round), and the
@@ -225,15 +200,12 @@ def _rank(done: list[dict], overall: dict) -> None:
             if my_pos is not None:
                 e["my_rank"] = int(my_pos)          # the game's own position for the owner, used as is
             if my_total is not None and my_pos is not None:
-                # place the model next to the owner: offset the owner's real position by how many places
-                # separate the two totals on the closest board (fantasy.model_position). Anchored to the
-                # owner's true rank, so it doesn't depend on the drifting boards being absolutely right.
-                cands = []
-                for c in (overall.get("matchday_id"), overall.get("round"),
-                          overall.get("cur_matchday_id"), overall.get("cur_round"), None):
-                    if c not in cands:
-                        cands.append(c)
-                e["rank"] = fantasy.model_position(total, my_total, my_pos, overall["id"], overall["teams"], cands)
+                # the standings sort by the matchday score, not the season total, so there is no board to
+                # binary-search the model's season position on. Estimate it from the total-points
+                # distribution instead (fantasy.estimate_rank), sampled across the board and checked
+                # against the owner's own known position. Validated live to ~2% against two real teams.
+                e["rank"] = fantasy.estimate_rank(total, my_total, my_pos, overall["id"],
+                                                  overall.get("matchday_id"), overall["teams"])
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
@@ -289,10 +261,6 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
-        # EXPERIMENT (branch-only): always run the §7 diagnostic so the sampling estimate regenerates
-        # every update, regardless of which round is current. Reverted to the gated trigger before merge.
-        _probe_rank(overall, round(sum(e["pts"] for e in done
-                                       if e["round"] <= overall.get("round", e["round"])), 1))
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
