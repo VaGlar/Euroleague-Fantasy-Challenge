@@ -212,6 +212,40 @@ def model_position(model_total: float, my_total: float, my_position: int, tourna
     return max(1, min(pos, int(teams)))
 
 
+def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 150) -> list[float]:
+    """A representative sample of every team's SEASON total. The standings are ordered by the matchday
+    score, which is ~independent of the season total, so reading total_pts across a spread of positions
+    samples the whole population's totals (not just the leaders). Returns the totals, unsorted."""
+    step = max(25, int(teams) // max(1, n))
+    vals: list[float] = []
+    pos = 0
+    while pos < int(teams) and len(vals) < n * 25 + 25:
+        rows = standings_after(tournament_id, pos, matchday)
+        if not rows:
+            break
+        vals += [pt for _, pt in rows]
+        pos += step
+    return vals
+
+
+def estimate_rank(total: float, anchor_total: float, anchor_pos: int, tournament_id: int,
+                  matchday, teams: int, samples: list[float] | None = None) -> int | None:
+    """The season rank of `total`, estimated from the total-points distribution and anchored on a known
+    point (the owner: anchor_total -> anchor_pos). There is no season-ordered board to binary-search (the
+    standings sort by the matchday score), so instead we sample the population's totals and scale by the
+    anchor: rank(total) = anchor_pos * |{sample > total}| / |{sample > anchor_total}|. This is exact at
+    the anchor (removing the sampling bias there) and uses the sample only for the relative density
+    between the two totals. Returns None when the anchor is too near the top to calibrate."""
+    vals = samples if samples is not None else _sample_totals(tournament_id, matchday, teams)
+    if not vals:
+        return None
+    above_anchor = sum(1 for v in vals if v > float(anchor_total))
+    if above_anchor == 0:          # the anchor sits at the very top of the sample: no scale to lean on
+        return None
+    above = sum(1 for v in vals if v > float(total))
+    return max(1, min(int(round(int(anchor_pos) * above / above_anchor)), int(teams)))
+
+
 def _standings_raw(tournament_id: int, cursor_obj: dict, matchday=None) -> list:
     """One standings page for an arbitrary cursor object (diagnostic use). Raw rows, or [] on a non-list."""
     cur = base64.b64encode(json.dumps(cursor_obj, separators=(",", ":")).encode()).decode()
@@ -319,7 +353,7 @@ def probe_standings(tournament_id: int, matchday, teams: int, model_total: float
     #    whole population's season totals. The season rank of a total X ≈ teams * P(total_pts > X).
     try:
         cutoff = out["position_cutoff"]
-        n_calls = 150
+        n_calls = 250
         step = max(25, int(cutoff) // n_calls)
         vals: list[float] = []
         pos = 0
@@ -339,6 +373,7 @@ def probe_standings(tournament_id: int, matchday, teams: int, model_total: float
             return max(1, round(int(teams) * above / len(vals)))
         out["owner_est"] = est(my_total)
         out["model_est"] = est(model_total)
+        out["val_2671"] = est(2671.4)          # EXPERIMENT: a second ground truth (tsourap bc -> 91569)
         if isinstance(out["owner_est"], int) and my_position is not None and int(my_position):
             out["owner_est_rel_error"] = round(abs(out["owner_est"] - int(my_position)) / int(my_position), 3)
     except Exception as exc:  # noqa: BLE001

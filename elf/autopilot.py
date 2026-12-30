@@ -195,7 +195,8 @@ def _probe_rank(overall: dict, model_total: float) -> None:
         diag["generated"] = datetime.now(timezone.utc).isoformat()
         path.write_text(json.dumps(diag, ensure_ascii=False, indent=1, allow_nan=False))
         print(f"[probe] done sample_size={diag.get('sample_size')} owner_est={diag.get('owner_est')} "
-              f"model_est={diag.get('model_est')} rel_err={diag.get('owner_est_rel_error')} "
+              f"(true 29493) model_est={diag.get('model_est')} val_2671={diag.get('val_2671')} "
+              f"(true 91569) rel_err={diag.get('owner_est_rel_error')} "
               f"sample_error={diag.get('sample_error')}", flush=True)
     except Exception as exc:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
         print(f"[probe] FAILED {type(exc).__name__}: {exc}", flush=True)
