@@ -291,8 +291,11 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
         # current board so the owner gets rank_diag.json even when that round was frozen before the fix
         latest = max((e for e in done if e.get("round") == overall.get("round")),
                      key=lambda e: e["round"], default=None)
+        # compare the round's own stored pair (model rank vs the owner's rank of the same moment), not the
+        # live position, which has since moved: a frozen round keeps the collapsed rank == my_rank
         if latest is not None and (latest.get("rank") is None
-                                   or latest.get("rank") == overall.get("my_position")):
+                                   or (latest.get("my_rank") is not None
+                                       and latest.get("rank") == latest.get("my_rank"))):
             _probe_rank(overall, round(sum(e["pts"] for e in done
                                            if e["round"] <= overall.get("round", e["round"])), 1))
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
