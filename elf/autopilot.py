@@ -224,7 +224,10 @@ def _rank(done: list[dict], overall: dict) -> None:
                     if c not in cands:
                         cands.append(c)
                 e["rank"] = fantasy.model_position(total, my_total, my_pos, overall["id"], overall["teams"], cands)
-                if e["rank"] is None:   # unreachable by position: diagnose «way 1» (points cursor), once
+                # diagnose «way 1» (points cursor) when the model can't be placed by position: either no
+                # board answered (None), or every reachable board put the owner's and the model's deep
+                # totals on the same last-reachable place, collapsing the gap to 0 (rank == my_pos)
+                if e["rank"] is None or e["rank"] == int(my_pos):
                     _probe_rank(overall, total)
             elif my_pos is not None:
                 e["rank"] = None                     # have the position but not the total to place the model
