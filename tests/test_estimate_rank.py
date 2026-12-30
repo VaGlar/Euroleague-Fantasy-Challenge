@@ -13,8 +13,6 @@ code returns now."""
 import base64
 import json
 
-import pytest
-
 from elf import fantasy
 
 TEAMS = 100000
@@ -70,17 +68,14 @@ def test_no_sample_means_no_number(monkeypatch):
 
 CAP = 19875                                     # the deepest cursor the game was seen to serve (report §7)
 
-TRUNCATED = pytest.mark.xfail(strict=True, reason="KNOWN GAP: estimate_rank() trusts a sample cut short by the "
-                              "board's page limit, the top of the board instead of all of it (report 2026-12-30, §2)")
 
-
-@TRUNCATED
 def test_a_sample_cut_short_by_the_page_limit_gives_no_number(monkeypatch):
     """The method needs the sample to span the whole board (_sample_totals: «across a spread of positions»).
     If the board stops serving pages at CAP, the loop breaks there and the sample is the top of the matchday order
     only (live: ~4% of the board). With an order unrelated to the season total, the owner check (15%) still
     passes, and the model gets a number from a few hundred values: in simulation up to ±7% off. A sample
-    that didn't reach the end of the board must give no number."""
+    that didn't reach the end of the board must give no number. Fixed in PR for report §2: _sample_totals
+    reports the deepest position served and estimate_rank returns None when it falls short of ~90% of teams."""
     import random
     rnd = random.Random(4)
     tot = [rnd.gauss(2200, 350) for _ in range(TEAMS)]          # matchday order unrelated to the total
