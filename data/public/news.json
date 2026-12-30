@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "title": "Tuesday's fantasy winners and losers: LeDay leaps; Nunn nosedives",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-20-tuesday-winners-and-losers/",
+   "date": "2026-12-29T23:59:00+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "EuroLeague Fantasy Tips, Round 20: Centers",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-tips-round-20-centers-dainja-dokossi-lessort-milutinov/",
    "date": "2026-12-28T16:30:00+00:00",
@@ -46,12 +55,12 @@
    "report": false
   },
   {
-   "title": "Tuesday's fantasy winners and losers: Dainja dazzles; Satoransky stalls",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-19-tuesday-winners-losers/",
-   "date": "2026-12-22T23:45:00+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
+   "title": "Partizan pummels Zalgiris behind Jones and 25-2 blitz",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/partizan-pummels-zalgiris-behind-carlik-jones-euroleague-round-20-recap/",
+   "date": "2026-12-29T23:00:00+00:00",
+   "source": "EuroLeague (official)",
+   "weight": 1,
+   "fantasy": false,
    "report": false
   },
   {
@@ -370,42 +379,6 @@
    "report": false
   },
   {
-   "title": "LIVE: Ρεάλ Μαδρίτης - Ντουμπάι BC",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/live-real-madritis-ntoympai-bc-perigrafi-29-12-2026",
-   "date": "2026-12-29T21:45:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "LIVE: Παρτίζαν - Ζάλγκιρις",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/live-partizan-zalgkiris-kaoynas-perigrafi-29-12-2026",
-   "date": "2026-12-29T21:35:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Γκαλίτσιος στο Gazzetta Magazino by Elabet: «Γι' αυτό έφυγα από τον Ολυμπιακό όταν ήρθε ο Βαλβέρδε»",
-   "url": "https://www.gazzetta.gr/football/superleague/2598937/gkalitsios-sto-gazzetta-magazino-elabet-gi-ayto-efyga-apo-ton",
-   "date": "2026-12-29T21:30:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "LIVE: Μπασκόνια - Βαλένθια",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/live-mpaskonia-valenthia-perigrafi-29-12-2026",
-   "date": "2026-12-29T21:20:00+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
    "title": "Ολυμπιακός: Ενδιαφέρον για Ρεντζιάρντο",
    "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15315041/olympiakos-endiaferon-gia-rentziarnto/",
    "date": "2026-12-29T19:06:58+00:00",
@@ -618,36 +591,29 @@
    {
     "player": "LARKIN, SHANE",
     "status": "questionable",
-    "note": "Ο Σέιν Λάρκιν τέθηκε εκτός για την αναμέτρηση της Φενέρμπαχτσε με τον Παναθηναϊκό.",
-    "note_en": "Shane Larkin was ruled out for Fenerbahce's match against Panathinaikos.",
-    "source": "EuroLeague (official)"
+    "note": "Ο Σέιν Λάρκιν τέθηκε οριστικά εκτός, παρά το γεγονός ότι η κατάστασή του παρέμενε αμφίβολη.",
+    "note_en": "Shane Larkin was definitively ruled out, despite the fact that his condition remained questionable.",
+    "source": "Novasports"
    },
    {
     "player": "KEY, BRAXTON",
     "status": "questionable",
-    "note": "Ο Μπράξτον Κεϊ είναι αμφίβολος ενόψει της 20ής αγωνιστικής.",
-    "note_en": "Braxton Key is questionable ahead of Round 20.",
+    "note": "Ο Μπράξτον Κέι είναι αμφίβολος για την 20ή αγωνιστική.",
+    "note_en": "Braxton Key is questionable for Round 20.",
     "source": "EuroLeague (official)"
    },
    {
     "player": "MADAR, YAM",
     "status": "doubtful",
-    "note": "Ο Γιαμ Μαντάρ είναι αμφίβολος για την αναμέτρηση.",
-    "note_en": "Yam Madar is doubtful for the matchup.",
+    "note": "Ο Γιαμ Μαντάρ είναι αμφίβολος/εξαιρετικά αμφίβολος για το παιχνίδι.",
+    "note_en": "Yam Madar is doubtful for the game.",
     "source": "EuroLeague (official)"
    },
    {
     "player": "BIRSEN, METECAN",
     "status": "out",
-    "note": "Ο Μετεκάν Μπιρσέν υπέστη τραυματισμό στον αστράγαλο.",
-    "note_en": "Metecan Birsen suffered an ankle injury.",
-    "source": "EuroLeague (official)"
-   },
-   {
-    "player": "WALKER IV, LONNIE",
-    "status": "available",
-    "note": "Ο Λόνι Γουόκερ πλησιάζει στην επιστροφή του στη δράση για την Μπεσίκτας.",
-    "note_en": "Lonnie Walker is nearing his return to action for Besiktas.",
+    "note": "Ο Μετεκάν Μπιρσέν τραυματίστηκε στον αστράγαλο.",
+    "note_en": "Metecan Birsen injured his ankle.",
     "source": "EuroLeague (official)"
    },
    {
@@ -656,241 +622,220 @@
     "note": "Ο Καμάρ Μπάλντγουιν υπέστη μερική ρήξη τένοντα στον δεξί αστράγαλο και θα μείνει εκτός για 6-8 εβδομάδες.",
     "note_en": "Kamar Baldwin suffered a partially torn tendon in his right ankle and will be sidelined for 6-8 weeks.",
     "source": "EuroLeague (official)"
+   },
+   {
+    "player": "SANTOS, MARCIO",
+    "status": "out",
+    "note": "Ο Μάρσιο Σάντος υπέστη θλάση στη αριστερή γάμπα.",
+    "note_en": "Marcio Santos suffered a left calf muscle tear.",
+    "source": "EuroLeague (official)"
+   },
+   {
+    "player": "SATORANSKY, TOMAS",
+    "status": "out",
+    "note": "Ο Τόμας Σατοράνσκι αποχώρησε από τη Χάποελ Τελ Αβίβ.",
+    "note_en": "Tomas Satoransky and Hapoel parted ways.",
+    "source": "EuroLeague (official)"
    }
   ],
   "expert": [
    {
     "player": "DAINJA, DAIN",
     "stance": "pick",
-    "note": "Ο Ντεν Ντάινζα είναι εξαιρετική επιλογή σέντερ κάτω από 10 credits μετά τις τελευταίες του εμφανίσεις.",
-    "note_en": "Dain Dainja is an excellent center option under 10 credits following his recent performances.",
+    "note": "Ο Ντεν Ντάινγια προτείνεται ως σέντερ αξίας κάτω από 10 κράντιτς.",
+    "note_en": "Dain Dainja is recommended as a center priced under 10 credits.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "DOKOSSI, ALLAN",
     "stance": "pick",
-    "note": "Ο Αλάν Ντοκοσί προσφέρει σταθερότητα και υψηλά νούμερα σε PIR και ριμπάουντ.",
-    "note_en": "Allan Dokossi offers consistency and high numbers in PIR and rebounds.",
+    "note": "Ο Άλαν Ντοκοσί αποτελεί μια εξαιρετική επιλογή εντός έδρας απέναντι στην Crvena Zvezda.",
+    "note_en": "Allan Dokossi is a promising option at home against Crvena Zvezda.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "LESSORT, MATHIAS",
     "stance": "pick",
-    "note": "Ο Ματίας Λεσόρ παραμένει ελίτ επιλογή παρά το δύσκολο εκτός έδρας παιχνίδι με τη Φενέρμπαχτσε.",
-    "note_en": "Mathias Lessort remains an elite option despite the tough away game against Fenerbahce.",
+    "note": "Ο Ματίας Λεσόρ προτείνεται παρά το δύσκολο εκτός έδρας παιχνίδι με τη Fenerbahce.",
+    "note_en": "Mathias Lessort is recommended despite the tough matchup against Fenerbahce.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "MILUTINOV, NIKOLA",
     "stance": "pick",
-    "note": "Ο Νίκολα Μιλουτίνοφ κυριαρχεί στα ριμπάουντ και αποτελεί ευκαιρία στα 12.4 credits.",
-    "note_en": "Nikola Milutinov dominates the boards and represents a bargain at 12.4 credits.",
+    "note": "Ο Νίκολα Μιλουτίνοφ προτείνεται λόγω της πρόσφατης φόρμας του στα ριμπάουντ.",
+    "note_en": "Nikola Milutinov is recommended due to his recent rebounding form.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "BLOSSOMGAME, JARON",
     "stance": "pick",
-    "note": "Ο Τζαρόν Μπλόσομγκειμ βρίσκεται σε ανοδική πορεία με συνεχόμενα διψήφια PIR.",
-    "note_en": "Jaron Blossomgame is on an upward trend with consecutive double-digit PIRs.",
+    "note": "Ο Τζαρόν Μπλόσομγκεϊμ βρίσκεται σε ανοδική πορεία και προτείνεται για τη θέση των φόργουορντ.",
+    "note_en": "Jaron Blossomgame is on the upswing and recommended for forward spots.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "HOMMES, DAULTON",
     "stance": "pick",
-    "note": "Ο Ντόλτον Χομς παίρνει χρόνο και σουτάρει με εξαιρετικά ποσοστά.",
-    "note_en": "Daulton Hommes is getting playing time and shooting with excellent percentages.",
+    "note": "Ο Ντόλτον Χόμες είναι μια οικονομική επιλογή στα 4.8 κράντιτς μετά την αποχώρηση του TJ Warren.",
+    "note_en": "Daulton Hommes is a budget option at 4.8 credits following TJ Warren's departure.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "JANTUNEN, MIKAEL",
     "stance": "pick",
     "note": "Ο Μίκαελ Γιάντουνεν προσφέρει εξαιρετική αξία σε χαμηλή τιμή μετά την επιστροφή του από τραυματισμό.",
-    "note_en": "Mikael Jantunen offers great value at a low price after returning from injury.",
+    "note_en": "Mikael Jantunen offers great value at a discount price after returning from injury.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "LEDAY, ZACH",
     "stance": "pick",
-    "note": "Ο Ζακ ΛεΝτέι προέρχεται από εξαιρετική εμφάνιση και δείχνει να ταιριάζει στο σύστημα του Σέρτζιο Σκαριόλο.",
-    "note_en": "Zach LeDay is coming off a great performance and seems to fit Sergio Scariolo's system.",
+    "note": "Ο Ζακ ΛεΝτέι προτείνεται λόγω της προτίμησης του νέου προπονητή Sergio Scariolo στους πάουερ φόργουορντ.",
+    "note_en": "Zach LeDay is recommended due to new coach Sergio Scariolo's reliance on power forwards.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SEDEKERSKIS, TADAS",
     "stance": "pick",
-    "note": "Ο Τاداس Сеδεκερσκις διαθέτει υψηλό ταβάνι και καλή φόρμα για την αναμέτρηση της Μπασκόνια.",
-    "note_en": "Tadas Sedekerskis has high upside and good form for Baskonia's matchup.",
+    "note": "Ο Τاداس Σεντεκέρσκις έχει υψηλό ταβάνι και αγωνίζεται σε παιχνίδι της 1ης μέρας.",
+    "note_en": "Tadas Sedekerskis has solid upside and plays in a Turn 1 game.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "BRYANT, ELIJAH",
     "stance": "pick",
-    "note": "Ο Ελάιτζα Μπράιαντ έχει σταθερά υψηλό χρόνο συμμετοχής στη Χάποελ Τελ Αβίβ.",
-    "note_en": "Elijah Bryant consistently has high playing time at Hapoel Tel Aviv.",
+    "note": "Ο Ελάιτζα Μπράιαντ έχει σταθερά υψηλό χρόνο συμμετοχής στη Hapoel Tel Aviv.",
+    "note_en": "Elijah Bryant maintains consistently high playing time for Hapoel Tel Aviv.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "JONES, CARLIK",
     "stance": "pick",
-    "note": "Ο Κάρλικ Τζόυνς αποτελεί τον ηγέτη της Παρτίζαν με σταθερή παρουσία πάνω από 15 fantasy points.",
-    "note_en": "Carlik Jones is Partizan's leader with a consistent presence above 15 fantasy points.",
+    "note": "Ο Κάρλικ Τζόουνς είναι ο αδιαμφισβήτητος ηγέτης της Partizan.",
+    "note_en": "Carlik Jones is the undisputed leader of Partizan.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "FOURNIER, EVAN",
     "stance": "pick",
-    "note": "Ο Εβάν Φουρνιέ αντιμετωπίζει μια από τις πιο αδύναμες άμυνες της διοργάνωσης (ΑΣΒΕΛ).",
-    "note_en": "Evan Fournier faces one of the weakest defenses in the competition (ASVEL).",
+    "note": "Ο Εβάν Φουρνιέ έχει ευκαιρία για αντίδραση απέναντι στην αδύναμη άμυνα της ASVEL.",
+    "note_en": "Evan Fournier has an opportunity to bounce back against ASVEL's weak defense.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "CARTER, TYSON",
     "stance": "pick",
-    "note": "Ο Τ໅σον Κάρτερ αναμένεται να βελτιώσει τα ποσοστά του απέναντι στην Παρί.",
-    "note_en": "Tyson Carter is expected to improve his shooting percentages against Paris.",
+    "note": "Ο Τάισον Κάρτερ αναμένεται να βελτιώσει τα ποσοστά του απέναντι στην Paris.",
+    "note_en": "Tyson Carter is expected to improve his shooting performance against Paris.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "HALL, DEVON",
     "stance": "pick",
-    "note": "Ο Ντέβον Χολ κερδίζει αυξημένο χρόνο συμμετοχής λόγω των απουσιών στην Αρμάνι Μιλάνο.",
-    "note_en": "Devon Hall gains increased playing time due to absences in Armani Milan.",
+    "note": "Ο Ντέβον Χολ επωφελείται από τα προβλήματα απουσιών στην περιφέρεια της Milano.",
+    "note_en": "Devon Hall benefits from backcourt absences in Milan's rotation.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "DOZIER, PJ",
     "stance": "pick",
-    "note": "Ο Πι Τζέι Ντόζιερ παίζει πάνω από 25 λεπτά και αποτελεί value for money επιλογή.",
-    "note_en": "PJ Dozier plays over 25 minutes and represents a value for money option.",
+    "note": "Ο Πι Τζέι Ντόζιερ βλέπει τον χρόνο του να αυξάνεται στην Anadolu Efes.",
+    "note_en": "PJ Dozier's playing time has increased significantly for Anadolu Efes.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "VEZENKOV, SASHA",
-    "stance": "captain",
-    "note": "Ο Σάσα Βεζένκοφ είναι must-have επιλογή και ιδανικός για αρχηγός απέναντι στην ΑΣΒΕΛ.",
-    "note_en": "Sasha Vezenkov is a must-have choice and ideal for captain against ASVEL.",
+    "stance": "pick",
+    "note": "Ο Σάσα Βεζένκοφ θεωρείται απαραίτητος (must-have) απέναντι στην ASVEL.",
+    "note_en": "Sasha Vezenkov is considered a must-have against ASVEL.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "MONEKE, CHIMA",
     "stance": "pick",
-    "note": "Ο Τσιμά Μονέκε βρίσκεται σε εξαιρετική φόρμα και ταιριάζει στο ρυθμό των επόμενων αγώνων.",
-    "note_en": "Chima Moneke is in great form and suits the pace of the upcoming games.",
+    "note": "Ο Τσίμα Μονέκε βρίσκεται σε εξαιρετική φόρμα με τη φανέλα της Crvena Zvezda.",
+    "note_en": "Chima Moneke has been delivering phenomenal performances for Crvena Zvezda.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "SARIC, DARIO",
     "stance": "pick",
-    "note": "Ο Ντάριο Σάριτς αγωνίζεται πάνω από 27-33 λεπτά λόγω των πολλών απουσιών της Αναντολού Εφές.",
-    "note_en": "Dario Saric plays over 27-33 minutes due to Anadolu Efes's numerous absences.",
+    "note": "Ο Ντάριο Σάριτς αγωνίζεται πάνω από 27-33 λεπτά λόγω των απουσιών της Anadolu Efes.",
+    "note_en": "Dario Saric plays over 27 to 33 minutes due to Anadolu Efes's injuries.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "OMORUYI, EUGENE",
     "stance": "pick",
-    "note": "Ο Γιουγίν Ομορούγι προσφέρεται ως εξαιρετική επιλογή διαφοροποίησης (differential).",
-    "note_en": "Eugene Omoruyi is offered as a great differential option.",
+    "note": "Ο Γιουτζίν Ομορούγι προσφέρεται ως  diferenciales επιλογή χαμηλής ιδιοκτησίας στη Besiktas.",
+    "note_en": "Eugene Omoruyi serves as a low-ownership differential option for Besiktas.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "PERRY, REGINALD",
     "stance": "pick",
-    "note": "Ο Ρέτζι Πέρι μπορεί να εκμεταλλευτεί τα αμυντικά κενά της Μπάγερν στη θέση του σέντερ.",
-    "note_en": "Reginald Perry can take advantage of Bayern's defensive gaps at the center position.",
+    "note": "Ο Ρετζίντ Πέρι μπορεί να εκμεταλλευτεί τα αμυντικά προβλήματα της Bayern στη θέση του σέντερ.",
+    "note_en": "Reggie Perry can take advantage of Bayern's problems defending the center position.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "ABASS, AWUDU",
     "stance": "pick",
-    "note": "Ο Αβούδου Αμπάς έχει σταθερό χρόνο συμμετοχής και καλή τιμή στη Βίρτους Μπολόνια.",
-    "note_en": "Awudu Abass has consistent playing time and a good price at Virtus Bologna.",
+    "note": "Ο Αβούντου Άμπας αποτελεί μια φθηνή και σταθερή επιλογή στη Virtus.",
+    "note_en": "Awudu Abass is an acceptable, low-priced option for Virtus.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "WRIGHT, MOSES",
     "stance": "pick",
-    "note": "Ο Μόουζες Ράιτ συνεχίζει τις εντυπωσιακές εμφανίσεις και προσφέρει μεγάλη άνοδο τιμής.",
-    "note_en": "Moses Wright continues his impressive performances and offers a huge price increase.",
+    "note": "Ο Μόουζες Ράιτ διανύει περίοδο εξαιρετικής φόρμας στη Milano.",
+    "note_en": "Moses Wright has been an absolute fantasy sensation recently for Milan.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "OTURU, DAN",
     "stance": "pick",
-    "note": "Ο Νταν Οτουρού πραγματοποίησε εξαιρετικό ντεμπούτο υπό τον Σέρτζιο Σκαριόλο.",
-    "note_en": "Dan Oturu had an excellent debut under Sergio Scariolo.",
+    "note": "Ο Νταν Οτουρού τα πήγε περίφημα υπό τις οδηγίες του νέου προπονητή στη Hapoel Tel Aviv.",
+    "note_en": "Dan Oturu made a phenomenal first impression under Hapoel's new coach.",
     "source": "Basketball Sphere – Fantasy"
    },
    {
     "player": "CLARK III, JIMMY",
     "stance": "pick",
-    "note": "Ο Τζίμι Κλαρκ έχει αυξημένες ευκαιρίες στα γκαρντ λόγω των τραυματισμών στη Μακάμπι Τελ Αβίβ.",
-    "note_en": "Jimmy Clark has increased opportunities at guard due to injuries at Maccabi Tel Aviv.",
+    "note": "Ο Τζίμι Κλαρκ προτείνεται λόγω των τραυματισμών στην περιφέρεια της Maccabi Tel Aviv.",
+    "note_en": "Jimmy Clark is recommended due to Maccabi's banged-up backcourt.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "PAYNE, CAMERON",
     "stance": "pick",
-    "note": "Ο Κάμερον Πέιν παίρνει περισσότερο χρόνο και αποδίδει εξαιρετικά όταν ξεπερνά τα 20 λεπτά.",
-    "note_en": "Cameron Payne gets more playing time and performs exceptionally when exceeding 20 minutes.",
+    "note": "Ο Κάμερον Πέιν αποδίδει εξαιρετικά όταν ξεπερνά τα 20 λεπτά συμμετοχής στην Anadolu Efes.",
+    "note_en": "Cameron Payne produces nicely when he plays more than 20 minutes for Anadolu Efes.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "SARGIUNAS, IGNAS",
     "stance": "pick",
-    "note": "Ο Ιγκνάς Σαρκιούνας εκμεταλλεύεται τις απουσίες στη Φενέρμπαχτσε με διαδοχικές διψήφιες εμφανίσεις.",
-    "note_en": "Ignas Sargiunas is taking advantage of Fenerbahce's absences with consecutive double-digit displays.",
+    "note": "Ο Ιγκντας Σαρκιούνας αποτελεί μια φθηνή επιλογή ρίσκου στη Fenerbahce.",
+    "note_en": "Ignas Sargiunas is a budget risk option for Fenerbahce.",
     "source": "EuroLeague Fantasy Tips (official)"
    },
    {
     "player": "UBAL, AGUSTIN",
     "stance": "pick",
-    "note": "Ο Αγκουστίν Ουμπάλ αρπάζει την ευκαιρία στο ροτέισον της Μπαρτσελόνα με εξαιρετική απόδοση.",
-    "note_en": "Agustin Ubal is seizing the opportunity in Barcelona's rotation with exceptional output.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "BALDWIN, KAMAR",
-    "stance": "pick",
-    "note": "Ο Καμάρ Μπάλντγουιν επέστρεψε δυναμικά με 29.7 fantasy points, αν και πλέον τραυματίστηκε.",
-    "note_en": "Kamar Baldwin returned strongly with 29.7 fantasy points, although he is now injured.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "SAINT-SUPERY, MARIO",
-    "stance": "pick",
-    "note": "Ο Μάριο Σαιντ-Σουπερί προσφέρει τεράστια αξία ως φθηνός παίκτης στη Βαλένθια.",
-    "note_en": "Mario Saint-Supery offers immense value as a cheap player at Valencia.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "WILLIAMS-GOSS, NIGEL",
-    "stance": "avoid",
-    "note": "Ο Νάιτζελ Γουίλιαμς-Γκος απογοήτευσε και είναι εκτός φόρμας στη Ζάλγκιρις.",
-    "note_en": "Nigel Williams-Goss disappointed and is out of form at Zalgiris.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "MIROTIC, NIKOLA",
-    "stance": "avoid",
-    "note": "Ο Νίκολα Μίροτιτς δεν βρίσκει ρυθμό και δεν συνιστάται στα 10.6 credits.",
-    "note_en": "Nikola Mirotic is failing to find rhythm and is not recommended at 10.6 credits.",
-    "source": "EuroLeague Fantasy Tips (official)"
-   },
-   {
-    "player": "HUERTAS, MARCELINHO",
-    "stance": "avoid",
-    "note": "Ο Μαρσελίνιο Ουέρτας είδε τον χρόνο του να μειώνεται σημαντικά στην Ντουμπάι.",
-    "note_en": "Marcelinho Huertas saw his playing time drop significantly at Dubai.",
+    "note": "Ο Αγκουστίν Ουμπάλ παίρνει χρόνο και ευκαιρίες στην FC Barcelona.",
+    "note_en": "Augustin Ubal has earned playing time and minutes for FC Barcelona.",
     "source": "EuroLeague Fantasy Tips (official)"
    }
   ],
   "round": 20,
-  "summary_el": "• Η Dubai BC επικράτησε εκτός έδρας της Real Madrid με 102-88, πετυχαίνοντας την τέταρτη διαδοχική της νίκη.\n• Η Hapoel IBI Tel Aviv νίκησε τη Maccabi Rapyd Tel Aviv με 91-89 σε ένα δραματικό ισραηλινό ντέρμπι στη Σόφια, με καθοριστικούς τους Elijah Bryant και Zach LeDay.\n• Η Fenerbahce Tarfin Istanbul υπερασπίστηκε την έδρα της απέναντι στον Panathinaikos AKTOR Athens με 76-72, υποχρεώνοντας τους «πράσινους» στην πρώτη τους έξοδο από την πρώτη τετράδα.\n• Η Partizan Mozzart Bet Belgrade κυριάρχησε απέναντι στη Zalgiris Kaunas με 88-76, με κορυφαίο τον Carlik Jones.\n• Η Valencia Basket συνέχισε την εξαιρετική της πορεία εκτός έδρας, επικρατώντας της Kosner Baskonia Vitoria-Gasteiz με 105-93 χάρη στους 22 πόντους του Kameron Taylor.\n• Στα αγωνιστικά νέα, ο Shane Larkin τέθηκε οριστικά εκτός για τη Φενέρμπαχτσε, ενώ ο Kamar Baldwin της Maccabi υπέστη μερική ρήξη τένοντα και θα μείνει εκτός για 6-8 εβδομάδες.\n• Ο Tomas Satoransky έλυσε τη συνεργασία του με τη Hapoel IBI Tel Aviv στο μέσον της κανονικής περιόδου.\n• Στο fantasy επίπεδο, παίκτες όπως οι Dain Dainja, Zach LeDay, Moses Wright και Carlik Jones προσφέρουν εξαιρετικές λύσεις και αξία.",
-  "summary_en": "• Dubai Basketball secured a dominant 102-88 away win against Real Madrid, extending their winning streak to four games.\n• Hapoel IBI Tel Aviv edged Maccabi Rapyd Tel Aviv 91-89 in a thrilling Israeli derby in Sofia, with Elijah Bryant and Zach LeDay making the difference.\n• Fenerbahce Tarfin Istanbul defended home court against Panathinaikos AKTOR Athens with a 76-72 grind, pushing the Greens out of the top four.\n• Partizan Mozzart Bet Belgrade defeated Zalgiris Kaunas 88-76, led by an impressive performance from Carlik Jones.\n• Valencia Basket continued their strong away form by beating Kosner Baskonia Vitoria-Gasteiz 105-93, powered by Kameron Taylor's 22 points.\n• In injury news, Shane Larkin was ruled out for Fenerbahce, while Maccabi's Kamar Baldwin suffered a partially torn tendon and will miss 6-8 weeks.\n• Tomas Satoransky and Hapoel IBI Tel Aviv parted ways at the midway point of the regular season.\n• On the fantasy front, players like Dain Dainja, Zach LeDay, Moses Wright, and Carlik Jones provide exceptional value and production.",
+  "summary_el": "• Η Partizan επικράτησε της Zalgiris με 88-76 στο Βελιγράδι, με πρωταγωνιστή τον Carlik Jones.\n• Η Dubai BC πέτυχε σπουδαία εκτός έδρας νίκη επί της Real Madrid με 102-88.\n• Η Valencia Basket επιβλήθηκε της Baskonia με 105-93 εκτός έδρας, με οδηγό τον Kameron Taylor.\n• Η Hapoel Tel Aviv λύγισε τη Maccabi Tel Aviv με 91-89 σε ένα συγκλονιστικό ντέρμπι στη Σόφια.\n• Η Fenerbahce κράτησε το αήττητο στην έδρα της νικώντας τον Panathinaikos με 76-72.\n• Ο Sasha Vezenkov αναδείχθηκε MVP του πρώτου γύρου της φετινής EuroLeague.",
+  "summary_en": "• Partizan defeated Zalgiris 88-76 in Belgrade, led by Carlik Jones.\n• Dubai BC achieved a major away win against Real Madrid 102-88.\n• Valencia Basket overcame Baskonia 105-93 on the road, guided by Kameron Taylor.\n• Hapoel Tel Aviv edged Maccabi Tel Aviv 91-89 in a thrilling derby in Sofia.\n• Fenerbahce remained unbeaten at home by defeating Panathinaikos 76-72.\n• Sasha Vezenkov was named MVP of the first half of the EuroLeague regular season.",
   "_model": "gemini-3.5-flash-lite",
-  "_seconds": 10.7
+  "_seconds": 14.2
  },
- "digest_at": "2026-12-29T23:08:13.509802+00:00",
+ "digest_at": "2026-12-30T05:11:21.771514+00:00",
  "failed": [
   "Eurohoops: ParseError XML or text declaration not at start of entity: line 2, column 0",
   "Eurohoops (GR): ParseError XML or text declaration not at start of entity: line 2, column 0"
