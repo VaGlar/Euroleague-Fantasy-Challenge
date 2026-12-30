@@ -299,6 +299,20 @@ def probe_standings(tournament_id: int, matchday, teams: int, model_total: float
     out["direct_model_rank"] = direct(model_total)
     if isinstance(out["direct_owner_rank"], int) and my_position is not None:
         out["owner_board_matches_game"] = abs(out["direct_owner_rank"] - int(my_position)) <= 50
+
+    # the matchday board didn't match the game's general classification (the owner ranks near the top on
+    # it): see the raw shape, and whether the LIVE overall board (no matchday) is the right one instead
+    def sample(md):
+        try:
+            head = standings_after(tournament_id, 0, md)[:8]
+            r = rank_of(float(my_total), tournament_id, md, teams) if my_total is not None else None
+            return {"top": [[p, round(pt, 2)] for p, pt in head], "owner_rank_of": r,
+                    "matches_game": (isinstance(r, int) and my_position is not None
+                                     and abs(r - int(my_position)) <= 50)}
+        except Exception as exc:  # noqa: BLE001
+            return {"error": type(exc).__name__}
+    out["board_matchday"] = sample(matchday)
+    out["board_live"] = sample(None)
     return out
 
 
