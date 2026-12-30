@@ -201,6 +201,17 @@ def test_a_round_frozen_without_a_rank_is_retried(monkeypatch):
     assert done[1]["rank"] == 51                                     # the blank one is filled in now
 
 
+def test_a_round_ranked_by_an_older_estimator_is_recomputed_once(monkeypatch):
+    # the current round was frozen with a wrong rank by the old (pre-estimate) code: its rank_cal marker
+    # is below the current version, so it is recomputed once with the new estimator, not left wrong.
+    totals = [300.0 - i for i in range(300)]
+    fake_standings(monkeypatch, totals)
+    done = [{"round": 2, "pts": 250.5, "rank_cal": True, "rank_final": True, "rank": 21}]  # old marker, wrong
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 2, "my_total": 280.0, "my_position": 21}
+    autopilot._rank(done, ov)
+    assert done[0]["rank"] == 51 and done[0]["rank_cal"] == autopilot._RANK_CAL   # recomputed and re-marked
+
+
 def test_between_turns_swaps_a_flop_for_a_later_player_and_moves_the_armband():
     """T1 -> T2 as for the owner's team: a T1 starter who flopped drops to the bench for a T2 bench
     player; the armband moves only to a player who hasn't played; the played can't come back in."""
