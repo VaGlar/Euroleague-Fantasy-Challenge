@@ -185,20 +185,20 @@ def _probe_rank(overall: dict, model_total: float) -> None:
     the probe would re-run its ~25 requests on every update for good."""
     path = PUBLIC / "rank_diag.json"
     try:
-        prev = json.loads(path.read_text())
-        if prev.get("round") == overall.get("round") and "owner_est" in prev:
-            return                              # already diagnosed this round with the current probe
-    except (OSError, ValueError):
-        pass
-    try:
+        print(f"[probe] start id={overall.get('id')} md={overall.get('matchday_id')} "
+              f"teams={overall.get('teams')} my_total={overall.get('my_total')} "
+              f"my_pos={overall.get('my_position')} model_total={model_total}", flush=True)
         diag = fantasy.probe_standings(overall["id"], overall.get("matchday_id"), overall["teams"],
                                        model_total=model_total, my_total=overall.get("my_total"),
                                        my_position=overall.get("my_position"))
         diag["round"] = overall.get("round")
         diag["generated"] = datetime.now(timezone.utc).isoformat()
         path.write_text(json.dumps(diag, ensure_ascii=False, indent=1, allow_nan=False))
-    except Exception:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
-        pass
+        print(f"[probe] done sample_size={diag.get('sample_size')} owner_est={diag.get('owner_est')} "
+              f"model_est={diag.get('model_est')} rel_err={diag.get('owner_est_rel_error')} "
+              f"sample_error={diag.get('sample_error')}", flush=True)
+    except Exception as exc:  # noqa: BLE001 - the diagnostic is an extra; a failure must not stop the update
+        print(f"[probe] FAILED {type(exc).__name__}: {exc}", flush=True)
 
 
 def _rank(done: list[dict], overall: dict) -> None:
@@ -288,18 +288,10 @@ def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.Da
     done = [e for e in state["rounds"] if e.get("pts") is not None]
     if overall:
         _rank(done, overall)
-        # §7 diagnostic, independent of the per-round freeze: if the latest finished round's rank is
-        # suspect (unplaced, or collapsed onto the owner's own position), probe «way 1» against the
-        # current board so the owner gets rank_diag.json even when that round was frozen before the fix
-        latest = max((e for e in done if e.get("round") == overall.get("round")),
-                     key=lambda e: e["round"], default=None)
-        # compare the round's own stored pair (model rank vs the owner's rank of the same moment), not the
-        # live position, which has since moved: a frozen round keeps the collapsed rank == my_rank
-        if latest is not None and (latest.get("rank") is None
-                                   or (latest.get("my_rank") is not None
-                                       and latest.get("rank") == latest.get("my_rank"))):
-            _probe_rank(overall, round(sum(e["pts"] for e in done
-                                           if e["round"] <= overall.get("round", e["round"])), 1))
+        # EXPERIMENT (branch-only): always run the §7 diagnostic so the sampling estimate regenerates
+        # every update, regardless of which round is current. Reverted to the gated trigger before merge.
+        _probe_rank(overall, round(sum(e["pts"] for e in done
+                                       if e["round"] <= overall.get("round", e["round"])), 1))
     state["total"] = {"rounds": len(done), "pts": round(sum(e["pts"] for e in done), 1),
                       "raw": round(sum(e["raw"] for e in done), 1),
                       "avg_raw": round(sum(e["avg_raw"] for e in done if e.get("avg_raw") is not None), 1)
