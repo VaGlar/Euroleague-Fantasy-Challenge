@@ -186,7 +186,7 @@ def _probe_rank(overall: dict, model_total: float) -> None:
     path = PUBLIC / "rank_diag.json"
     try:
         prev = json.loads(path.read_text())
-        if prev.get("round") == overall.get("round") and "board_live" in prev:
+        if prev.get("round") == overall.get("round") and "owner_est" in prev:
             return                              # already diagnosed this round with the current probe
     except (OSError, ValueError):
         pass

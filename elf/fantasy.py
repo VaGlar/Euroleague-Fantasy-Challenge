@@ -313,6 +313,36 @@ def probe_standings(tournament_id: int, matchday, teams: int, model_total: float
             return {"error": type(exc).__name__}
     out["board_matchday"] = sample(matchday)
     out["board_live"] = sample(None)
+
+    # 4) sampling estimate: the board is ordered by the matchday score, which is ~independent of the
+    #    season total, so total_pts read across a spread of positions is a representative sample of the
+    #    whole population's season totals. The season rank of a total X ≈ teams * P(total_pts > X).
+    try:
+        cutoff = out["position_cutoff"]
+        n_calls = 150
+        step = max(25, int(cutoff) // n_calls)
+        vals: list[float] = []
+        pos = 0
+        while pos < cutoff and len(vals) < n_calls * 25 + 25:
+            rows = standings_after(tournament_id, pos, matchday)
+            if not rows:
+                break
+            vals += [pt for _, pt in rows]
+            pos += step
+        vals.sort()
+        out["sample_size"] = len(vals)
+
+        def est(total):
+            if total is None or not vals:
+                return None
+            above = sum(1 for v in vals if v > float(total))
+            return max(1, round(int(teams) * above / len(vals)))
+        out["owner_est"] = est(my_total)
+        out["model_est"] = est(model_total)
+        if isinstance(out["owner_est"], int) and my_position is not None and int(my_position):
+            out["owner_est_rel_error"] = round(abs(out["owner_est"] - int(my_position)) / int(my_position), 3)
+    except Exception as exc:  # noqa: BLE001
+        out["sample_error"] = type(exc).__name__
     return out
 
 
