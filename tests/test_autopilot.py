@@ -140,28 +140,28 @@ def two_boards(monkeypatch, good_md, good, bad):
     monkeypatch.setattr(autopilot.fantasy, "get", get)
 
 
-def test_rank_offsets_the_model_from_the_owner(monkeypatch):
-    # the default board (matchday_id 55) is wrong/compressed; the live board (no matchday) is the real one.
-    good = [1000.0 - i * 0.1 for i in range(300)]       # 985 -> 151st, 990 -> 101st
-    bad = [1000.0 - i * 1.0 for i in range(300)]        # 985 -> 16th (far too good)
-    two_boards(monkeypatch, None, good, bad)
-    done = [{"round": 5, "pts": 990.0}]
-    # the game reports the owner 151st for 985; the live board reproduces that, so the model (990, +50
-    # places over the owner there) sits at 151 - 50 = 101, offset from the owner's real position.
-    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 985.0, "my_position": 151}
-    autopilot._rank(done, ov)
-    assert done[0]["my_rank"] == 151 and done[0]["rank"] == 101
-
-
-def test_rank_stays_anchored_to_the_owner_on_a_drifted_board(monkeypatch):
-    # even when every board is compressed and none reproduces the owner's real position, the model is
-    # placed by its gap to the owner and anchored to the owner's true rank — a number, never hidden.
-    totals = [1000.0 - i * 1.0 for i in range(300)]     # owner 985 -> 16th here, but really 151st
+def test_rank_estimates_the_model_from_the_points_distribution(monkeypatch):
+    # the standings sort by the matchday score, not the season total, so the model's deep position is
+    # estimated from the spread of season totals (fantasy.estimate_rank): rank = teams * P(total > model).
+    totals = [1000.0 - i * 1.0 for i in range(300)]     # 850 -> 150 teams above (151st), 800 -> 200 (201st)
     two_boards(monkeypatch, 55, totals, totals)
-    done = [{"round": 5, "pts": 950.0}]                 # 950 -> 51st here: 35 places below the owner
-    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 985.0, "my_position": 151}
+    done = [{"round": 5, "pts": 800.0}]
+    # the game reports the owner 151st for 850; the board reproduces that (owner-check passes), so the
+    # model (800, 200 teams above it) is placed at 201.
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 850.0, "my_position": 151}
     autopilot._rank(done, ov)
-    assert done[0]["my_rank"] == 151 and done[0]["rank"] == 151 + (51 - 16)   # 186, offset from the owner
+    assert done[0]["my_rank"] == 151 and done[0]["rank"] == 201
+
+
+def test_rank_is_hidden_when_the_board_does_not_reproduce_the_owner(monkeypatch):
+    # if the sampled board can't put the owner near his real position, it is the wrong board (or the API
+    # changed): the estimate is not trusted and no number is shown — the owner's own rank still is.
+    totals = [1000.0 - i * 1.0 for i in range(300)]     # 850 -> 150th here, but the game says 30th
+    two_boards(monkeypatch, 55, totals, totals)
+    done = [{"round": 5, "pts": 800.0}]
+    ov = {"id": 7, "teams": 300, "matchday_id": 55, "round": 5, "my_total": 850.0, "my_position": 30}
+    autopilot._rank(done, ov)
+    assert done[0]["my_rank"] == 30 and done[0]["rank"] is None
 
 
 def test_rank_is_found_by_binary_search_over_the_cursor(monkeypatch):
@@ -296,7 +296,7 @@ def test_update_makes_the_turn_2_changes_then_scores_and_ranks_the_round(pub, mo
     fp = pd.DataFrame([{"round": 3, "gamecode": 1 if p["team"] == "AAA" else 2, "person_id": p["person_id"],
                         "fp": 10.0} for p in r3["squad"] if p["person_id"]])
     monkeypatch.setattr(autopilot, "actual_points", lambda s: (fp, None))
-    monkeypatch.setattr(autopilot.fantasy, "rank_of", lambda total, *a: 1234)
+    monkeypatch.setattr(autopilot.fantasy, "estimate_rank", lambda *a, **k: 1234)
     s = autopilot.update(2026, rnd=4, trade_rnd=4, rows=rows, table=table, max_trades=4, min_gain=0.5,
                          my_points={"3": 150.0},
                          overall={"id": 7, "teams": 5000, "matchday_id": 55, "round": 3,
