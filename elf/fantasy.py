@@ -212,20 +212,23 @@ def model_position(model_total: float, my_total: float, my_position: int, tourna
     return max(1, min(pos, int(teams)))
 
 
-def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 250) -> list[float]:
+def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 250) -> tuple[list[float], int]:
     """A representative sample of every team's SEASON total. The standings are ordered by the matchday
     score, which is ~independent of the season total, so reading total_pts across a spread of positions
-    samples the whole population's totals (not just the leaders). Returns the totals, unsorted."""
+    samples the whole population's totals (not just the leaders). Returns the totals (unsorted) and the
+    deepest position the board actually served — the sample only spans the population if that reaches the
+    end; a board that stops serving pages early leaves just the top of the matchday order."""
     step = max(25, int(teams) // max(1, n))
     vals: list[float] = []
-    pos = 0
+    pos, deepest = 0, 0
     while pos < int(teams) and len(vals) < n * 25 + 25:
         rows = standings_after(tournament_id, pos, matchday)
         if not rows:
             break
         vals += [pt for _, pt in rows]
+        deepest = max(deepest, rows[-1][0])
         pos += step
-    return vals
+    return vals, deepest
 
 
 def estimate_rank(model_total: float, my_total: float, my_position: int, tournament_id: int,
@@ -238,7 +241,14 @@ def estimate_rank(model_total: float, my_total: float, my_position: int, tournam
     ~2%. The owner's own total is a built-in check: if the same estimate doesn't reproduce his real
     position within `tol`, the sample is off (wrong board, API change) and we return None rather than a
     wrong number. Numbers only; the owner's own rank still comes from the game directly, not from here."""
-    vals = samples if samples is not None else _sample_totals(tournament_id, matchday, teams)
+    if samples is not None:
+        vals = samples
+    else:
+        vals, deepest = _sample_totals(tournament_id, matchday, teams)
+        # the sample must span the whole board; if the game stopped serving pages early it is only the top
+        # of the matchday order, which can slip past the owner check with a biased number -> no number
+        if deepest < 0.9 * int(teams):
+            return None
     if not vals:
         return None
 
