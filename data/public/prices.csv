@@ -6836,7 +6836,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 12471,015159,Iason,Varvaritis,PAN,Guard,4.0,19,False,1.0,,1.4
 12517,012879,Abdu,Kone,BAR,Center,4.0,19,False,1.0,,4.1
 13965,012113,Achille,Lonati,VIR,Guard,4.0,19,False,1.0,,0.1
-3766,003469,Sasha,Vezenkov,OLY,Forward,19.8,20,False,1.0,,37.7
+3766,003469,Sasha,Vezenkov,OLY,Forward,19.8,20,False,1.0,,37.6
 3843,012878,Moses,Wright,MIL,Center,17.7,20,False,1.0,,27.3
 3903,009846,Elijah,Bryant,HTA,Guard,17.6,20,False,1.0,,7.6
 3791,013369,Carlik,Jones,PAR,Guard,17.0,20,False,1.0,,27.9
@@ -6853,7 +6853,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 7424,014108,Aliou,Diarra,VIR,Center,14.3,20,False,1.0,,35.0
 4247,010568,Chris,Jones,RED,Guard,14.2,20,False,1.0,,23.6
 3765,005985,Mike,James,IST,Guard,14.1,20,True,0.0,,0.4
-3887,007975,Sylvain,Francisco,PAN,Guard,14.0,20,False,1.0,,6.7
+3887,007975,Sylvain,Francisco,PAN,Guard,14.0,20,False,1.0,,6.6
 7221,008192,Azuolas,Tubelis,ZAL,Forward,13.9,20,False,1.0,,26.3
 3775,007831,Shavon,Shields,ULK,Forward,13.8,20,False,1.0,,7.6
 3793,013363,Jordan,Nwora,RED,Forward,13.8,20,False,0.5,,6.1
@@ -6933,7 +6933,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 8714,014152,Kobi,Simmons,BAS,Guard,9.3,20,False,1.0,,1.7
 11516,015166,Jae,Crowder,ASV,Forward,9.3,20,False,1.0,,1.5
 11519,015164,Hugo,Besson,ASV,Guard,9.3,20,False,1.0,,0.3
-13930,015396,Christian,Koloko,RED,Center,9.3,20,False,1.0,,2.7
+13930,015396,Christian,Koloko,RED,Center,9.3,20,False,1.0,,2.8
 8762,014178,Jared,Rhoden,PRS,Guard,9.2,20,False,1.0,,0.6
 11544,015029,Trent,Frazier,VIR,Guard,9.2,20,False,1.0,,0.3
 3841,002939,Tomas,Satoransky,HTA,Guard,9.1,20,False,1.0,,0.4
@@ -7069,7 +7069,7 @@ fantasy_id,person_id,first_name,last_name,team,position,price,matchday,is_injure
 3975,012611,Sebastian,Herrera,PRS,Guard,5.7,20,False,1.0,,4.8
 4009,013385,Ousmane,Diop,MIL,Center,5.7,20,False,1.0,,12.1
 7210,014115,Omari,Moore,PAM,Guard,5.7,20,False,1.0,,0.5
-7238,005713,Rodions,Kurucs,BAS,Forward,5.7,20,False,1.0,,0.6
+7238,005713,Rodions,Kurucs,BAS,Forward,5.7,20,False,1.0,,0.7
 10947,JUJ,Marcelinho,Huertas,DUB,Guard,5.7,20,False,1.0,,4.2
 11538,014739,Mo,Gueye,PAM,Forward,5.7,20,False,1.0,,0.2
 3797,008811,Moustapha,Fall,PAN,Center,5.6,20,False,1.0,,0.9
