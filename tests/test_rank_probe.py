@@ -89,7 +89,7 @@ def test_probe_rank_writes_once_per_round(monkeypatch, tmp_path):
     calls = []
     monkeypatch.setattr(fantasy, "probe_standings",
                         lambda *a, **k: calls.append(1) or {"way1_works": False, "points_cursor": [],
-                                                            "direct_owner_rank": 29493})
+                                                            "board_live": {"owner_rank_of": 29493}})
     overall = {"id": 7, "matchday_id": 55, "teams": TEAMS, "round": 19, "my_position": 32042}
     autopilot._probe_rank(overall, 2676.7)
     autopilot._probe_rank(overall, 2676.7)                 # same round: skipped
