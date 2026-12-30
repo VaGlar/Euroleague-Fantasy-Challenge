@@ -185,13 +185,15 @@ def _probe_rank(overall: dict, model_total: float) -> None:
     the probe would re-run its ~25 requests on every update for good."""
     path = PUBLIC / "rank_diag.json"
     try:
-        if json.loads(path.read_text()).get("round") == overall.get("round"):
-            return                              # already diagnosed this round
+        prev = json.loads(path.read_text())
+        if prev.get("round") == overall.get("round") and "direct_owner_rank" in prev:
+            return                              # already diagnosed this round with the current probe
     except (OSError, ValueError):
         pass
     try:
         diag = fantasy.probe_standings(overall["id"], overall.get("matchday_id"), overall["teams"],
-                                       model_total=model_total)
+                                       model_total=model_total, my_total=overall.get("my_total"),
+                                       my_position=overall.get("my_position"))
         diag["round"] = overall.get("round")
         diag["generated"] = datetime.now(timezone.utc).isoformat()
         path.write_text(json.dumps(diag, ensure_ascii=False, indent=1, allow_nan=False))
