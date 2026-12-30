@@ -26,6 +26,11 @@ from . import fantasy, history, optimize
 from .config import BENCH_MULTIPLIER, BUDGET, CAPTAIN_MULTIPLIER, PUBLIC
 from .tracking import _coach_points, actual_points
 
+# Version of the rank estimator. A finished round frozen at an older version is recomputed once with the
+# current one. Bump it whenever fantasy.estimate_rank's result would change. 2 = distribution estimate.
+_RANK_CAL = 2
+
+
 def _path():
     return PUBLIC / "autopilot.json"      # at call time: tests point PUBLIC elsewhere
 
@@ -187,15 +192,15 @@ def _rank(done: list[dict], overall: dict) -> None:
     for e in done:
         total += e["pts"]
         # only the round the standings are for; redone every run until final, then frozen — but recompute
-        # a round the old (pre-calibration) code ranked (no rank_cal marker), and retry one frozen with no
-        # rank at all (its board may not have matched then but does now; the standings are fixed)
+        # a round an older ranker produced (rank_cal below the current version, or none): the estimator
+        # changed, so a once-frozen rank from the old code is recomputed once with the new one.
         if e["round"] != overall.get("round") or (
-                e.get("rank_cal") and e.get("rank_final", True) and e.get("rank") is not None):
+                e.get("rank_cal") == _RANK_CAL and e.get("rank_final", True) and e.get("rank") is not None):
             continue
         try:
             e["teams"] = overall["teams"]
             e["rank_final"] = bool(overall.get("final", True))
-            e["rank_cal"] = True            # computed by the calibrated code: don't recompute once final
+            e["rank_cal"] = _RANK_CAL       # the estimator version: don't recompute once final at this version
             my_total, my_pos = overall.get("my_total"), overall.get("my_position")
             if my_pos is not None:
                 e["my_rank"] = int(my_pos)          # the game's own position for the owner, used as is
