@@ -39,6 +39,17 @@ SHARE_TAGS = "\n".join([
     '<meta name="twitter:card" content="summary_large_image">',
 ])
 
+def _strip_owner(x):
+    """Drop every key that names the owner's own numbers (my_*) at any depth, and the rank_probe
+    subtree (PR 84/88 diagnostic: the owner's total and position) — report 2026-12-23, §8."""
+    if isinstance(x, dict):
+        return {k: _strip_owner(v) for k, v in x.items()
+                if not str(k).startswith("my_") and k != "rank_probe"}
+    if isinstance(x, list):
+        return [_strip_owner(v) for v in x]
+    return x
+
+
 # file -> function returning the sanitized content (None = copy unchanged)
 PUBLIC_FILES = {
     "predictions.json": lambda d: {**d, "my_team": None, "health": [], "price_model": None,
@@ -51,11 +62,9 @@ PUBLIC_FILES = {
     "model_params.json": None,
     "clubs.json": None,
     "tracking.json": lambda d: {**d, "lineups": []},
-    # the autopilot is public; the owner's own points are not
-    "autopilot.json": lambda d: {**d,
-                                 "rounds": [{k: v for k, v in r.items()
-                                             if k not in ("my_pts", "my_rank")}
-                                            for r in d.get("rounds", [])]},
+    # the autopilot is public; the owner's own points are not — strip every my_* key at any depth
+    # (rounds' my_pts/my_rank and the old rank_probe's my_total/my_pos)
+    "autopilot.json": _strip_owner,
 }
 # the report in text is shown only in the personal edition («Round», PR 65): the public site gets none
 RENAME: dict[str, str] = {}

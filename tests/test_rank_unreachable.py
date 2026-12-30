@@ -40,24 +40,17 @@ def test_inside_the_reachable_pages_the_rank_is_exact(capped):
     assert fantasy.rank_of(total_at(5000), 7, 1545, TEAMS) == 5000
 
 
-UNREACHABLE = pytest.mark.xfail(strict=True, reason="KNOWN BUG: rank_of() reads the end of the reachable pages "
-                                "as the end of the board; the model's rank is wrong (report 2026-12-23, §7)")
-
-
-@UNREACHABLE
 def test_a_total_past_the_last_page_is_not_given_a_position_inside_it(capped):
     r = fantasy.rank_of(total_at(36000), 7, 1545, TEAMS)
     assert r is None or r == 36000
 
 
-@UNREACHABLE
 def test_a_model_behind_the_owner_is_ranked_below_him(capped):
     owner_pos, owner = 36000, total_at(36000)
     pos = fantasy.model_position(owner - 150, owner, owner_pos, 7, TEAMS, [1545])
     assert pos is None or pos > owner_pos
 
 
-@UNREACHABLE
 def test_a_model_ahead_of_the_owner_is_ranked_above_him(capped):
     owner_pos, owner = 36000, total_at(36000)
     pos = fantasy.model_position(owner + 40, owner, owner_pos, 7, TEAMS, [1545])

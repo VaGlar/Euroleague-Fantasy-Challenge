@@ -127,13 +127,35 @@ def standings_after(tournament_id: int, position: int, matchday=None) -> list[tu
             if r.get("position") is not None and r.get("total_pts") is not None]
 
 
-def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int:
+def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int | None:
     """The position a team with `total` points would have: 1 + the teams with more points (binary search
-    on positions, ~20 requests). `matchday` is a matchday id/number, or None for the live board."""
-    lo, hi = 0, max(int(teams), 1)                 # invariant: teams at positions <= lo have more points
+    on positions, ~20 requests). `matchday` is a matchday id/number, or None for the live board.
+    Returns None when the board won't serve a page deep enough to place `total`: the game's standings
+    stop after a few tens of thousands of places, and a position past that is unknown, not «last». The
+    caller shows no rank rather than a wrong one (report 2026-12-23, §7)."""
+    page = 0            # the largest page the board serves (its page size, learned as we go)
+    deepest = 0         # the deepest position the board has shown us
+    short = False       # have we seen a non-empty page shorter than the page size (the board's real tail)?
+
+    def fetch(at):
+        nonlocal page, deepest, short
+        rows = standings_after(tournament_id, at, matchday)
+        if rows:
+            if page and len(rows) < page:
+                short = True
+            page, deepest = max(page, len(rows)), max(deepest, rows[-1][0])
+        return rows
+
+    first = fetch(0)                               # learn the page size and the top of the board
+    if not first:
+        return None                               # the board does not answer at all
+    for p, pts in first:
+        if pts <= total:
+            return p
+    lo, hi = first[-1][0], max(int(teams), 1)      # invariant: teams at positions <= lo have more points
     while hi - lo > 25:
         mid = (lo + hi) // 2
-        rows = standings_after(tournament_id, mid, matchday)
+        rows = fetch(mid)
         if not rows:
             hi = mid
         elif rows[0][1] > total:
@@ -144,12 +166,17 @@ def rank_of(total: float, tournament_id: int, matchday, teams: int) -> int:
     # answer doesn't depend on the page size (hi - lo can be up to 25) and ties keep their position
     pos = lo
     while True:
-        rows = standings_after(tournament_id, pos, matchday)
+        rows = fetch(pos)
         for p, pts in rows:
             if pts <= total:
                 return p
-        if not rows or rows[-1][0] <= pos:          # past the last team (or a page that doesn't move on)
-            return (rows[-1][0] if rows else pos) + 1
+        if not rows:
+            # an empty page is the real end only if we reached the team count or saw the board's short
+            # tail; full pages right up to the empty one are the server cutting off deep pages -> unknown
+            ended = short or pos >= int(teams) or deepest >= int(teams)
+            return deepest + 1 if ended else None
+        if rows[-1][0] <= pos:                      # a page that doesn't move on
+            return rows[-1][0] + 1
         pos = rows[-1][0]
 
 
@@ -170,13 +197,18 @@ def model_position(model_total: float, my_total: float, my_position: int, tourna
             r = rank_of(my_total, tournament_id, md, teams)
         except Exception:  # noqa: BLE001 - a board that doesn't answer is just skipped
             continue
+        if r is None:      # the board won't reach the owner's depth: it can't anchor the model
+            continue
         err = abs(r - int(my_position))
         if best is None or err < best[0]:
             best = (err, md, r)
     if best is None:
         return None
     _, md, owner_on_board = best
-    pos = int(my_position) + (rank_of(model_total, tournament_id, md, teams) - owner_on_board)
+    model_on_board = rank_of(model_total, tournament_id, md, teams)
+    if model_on_board is None:    # the model is deeper than the board serves: unknown, not a wrong number
+        return None
+    pos = int(my_position) + (model_on_board - owner_on_board)
     return max(1, min(pos, int(teams)))
 
 

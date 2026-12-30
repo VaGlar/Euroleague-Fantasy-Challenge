@@ -150,8 +150,6 @@ def _owner_keys(o):
     return set()
 
 
-@pytest.mark.xfail(strict=True, reason="KNOWN LEAK: the sanitizer strips my_* from the rounds only; the old "
-                   "rank_probe keeps the owner's total and position in the public autopilot.json (report 2026-12-23, §8)")
 def test_the_public_autopilot_has_no_owner_number_at_any_depth():
     """publish.py says «the autopilot is public; the owner's own points are not». The sanitizer drops my_pts
     and my_rank from each round, but the state also carries rank_probe (PR 84/88, no longer written since
