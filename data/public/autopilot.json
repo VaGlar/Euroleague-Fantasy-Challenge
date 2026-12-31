@@ -2999,16 +2999,20 @@
    },
    "pts": 143.3,
    "raw": 132.9,
-   "avg_raw": 119.4
+   "avg_raw": 119.4,
+   "teams": 531946,
+   "rank_final": true,
+   "rank_cal": 2,
+   "rank": 71803
   },
   {
    "round": 21,
-   "trades": 4,
-   "bank": 0.1,
+   "trades": 3,
+   "bank": -0.0,
    "squad": [
     {
      "id": 3843,
-     "price": 17.7,
+     "price": 18.2,
      "position": "Center",
      "person_id": "012878",
      "name": "WRIGHT, MOSES",
@@ -3019,7 +3023,7 @@
     },
     {
      "id": 3903,
-     "price": 17.6,
+     "price": 18.0,
      "position": "Guard",
      "person_id": "009846",
      "name": "BRYANT, ELIJAH",
@@ -3030,7 +3034,7 @@
     },
     {
      "id": 3938,
-     "price": 7.2,
+     "price": 7.3,
      "position": "Head Coach",
      "person_id": "000019",
      "name": "NAVARRO, IBON",
@@ -3040,41 +3044,30 @@
      "x_now": 17.5
     },
     {
-     "id": 4247,
-     "price": 14.2,
-     "position": "Guard",
-     "person_id": "010568",
-     "name": "JONES, CHRIS",
-     "team": "RED",
-     "role": "πάγκος",
-     "captain": false,
-     "x_now": 17.4
-    },
-    {
      "id": 7424,
      "price": 14.3,
      "position": "Center",
      "person_id": "014108",
      "name": "DIARRA, ALIOU",
      "team": "VIR",
-     "role": "πάγκος",
+     "role": "5άδα",
      "captain": false,
      "x_now": 17.4
     },
     {
-     "id": 3799,
-     "price": 13.1,
+     "id": 7221,
+     "price": 13.5,
      "position": "Forward",
-     "person_id": "008987",
-     "name": "LEDAY, ZACH",
-     "team": "HTA",
+     "person_id": "008192",
+     "name": "TUBELIS, AZUOLAS",
+     "team": "ZAL",
      "role": "5άδα",
      "captain": false,
-     "x_now": 15.0
+     "x_now": 16.6
     },
     {
      "id": 3851,
-     "price": 10.2,
+     "price": 10.6,
      "position": "Guard",
      "person_id": "011247",
      "name": "FELIZ, ANDRES",
@@ -3084,8 +3077,30 @@
      "x_now": 13.8
     },
     {
+     "id": 11545,
+     "price": 10.9,
+     "position": "Guard",
+     "person_id": "012707",
+     "name": "CARR, MARCUS",
+     "team": "VIR",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 13.1
+    },
+    {
+     "id": 10947,
+     "price": 5.8,
+     "position": "Guard",
+     "person_id": "JUJ",
+     "name": "HUERTAS, MARCELINHO",
+     "team": "DUB",
+     "role": "πάγκος",
+     "captain": false,
+     "x_now": 7.3
+    },
+    {
      "id": 3950,
-     "price": 4.6,
+     "price": 4.8,
      "position": "Forward",
      "person_id": "004007",
      "name": "DOBRIC, OGNJEN",
@@ -3096,18 +3111,18 @@
     },
     {
      "id": 3933,
-     "price": 4.2,
+     "price": 4.6,
      "position": "Forward",
      "person_id": "013373",
      "name": "CAVALIERE, LEOPOLD",
      "team": "PRS",
-     "role": "5άδα",
+     "role": "6ος",
      "captain": false,
      "x_now": 5.1
     },
     {
      "id": 7230,
-     "price": 5.0,
+     "price": 4.8,
      "position": "Forward",
      "person_id": "003527",
      "name": "ABASS, AWUDU",
@@ -3115,21 +3130,10 @@
      "role": "πάγκος",
      "captain": false,
      "x_now": 4.7
-    },
-    {
-     "id": 3977,
-     "price": 4.1,
-     "position": "Guard",
-     "person_id": "TGB",
-     "name": "LLULL, SERGIO",
-     "team": "MAD",
-     "role": "6ος",
-     "captain": false,
-     "x_now": 4.6
     }
    ],
-   "x_total": 148.7,
-   "decided_at": "2026-12-31T05:08+00:00"
+   "x_total": 154.0,
+   "decided_at": "2026-12-31T07:06+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3140,5 +3144,5 @@
   "raw": 2474.2,
   "avg_raw": 2077.5
  },
- "generated": "2026-12-31T05:08:42.948061+00:00"
+ "generated": "2026-12-31T07:09:03.140019+00:00"
 }
