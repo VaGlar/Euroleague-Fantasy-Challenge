@@ -1,6 +1,15 @@
 {
  "articles": [
   {
+   "title": "Wednesday's fantasy winners and losers: Dozier delivers, Dainja drops",
+   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-20-turn-2-winners-and-losers/",
+   "date": "2026-12-30T23:55:00+00:00",
+   "source": "EuroLeague Fantasy Tips (official)",
+   "weight": 2,
+   "fantasy": true,
+   "report": false
+  },
+  {
    "title": "Tuesday's fantasy winners and losers: LeDay leaps; Nunn nosedives",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-20-tuesday-winners-and-losers/",
    "date": "2026-12-29T23:59:00+00:00",
@@ -40,15 +49,6 @@
    "title": "EuroLeague Fantasy Tips, Round 20: Guards",
    "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-tips-round-20-guards-clark-hall-payne-sargiunas-ubal/",
    "date": "2026-12-28T00:00:00+00:00",
-   "source": "EuroLeague Fantasy Tips (official)",
-   "weight": 2,
-   "fantasy": true,
-   "report": false
-  },
-  {
-   "title": "Wednesday's fantasy winners and losers: Baldwin blazes; Mirotic misfires",
-   "url": "https://www.euroleaguebasketball.net/en/euroleague/news/euroleague-fantasy-challenge-round-19-wednesday-winners-and-losers/",
-   "date": "2026-12-23T23:39:00+00:00",
    "source": "EuroLeague Fantasy Tips (official)",
    "weight": 2,
    "fantasy": true,
@@ -418,24 +418,6 @@
    "title": "Τσέλσι: Τέλος το Fantasy Premier League για παίκτες και προσωπικό υπό τον φόβο νέων διαρροών",
    "url": "https://www.gazzetta.gr/football/premier-league/2599217/tselsi-telos-fantasy-premier-league-gia-paiktes-kai-prosopiko-ypo",
    "date": "2026-12-30T20:46:43+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "Καλαμάτα 80' – Ολυμπιακός 2-3: Αντέδρασαν και πήραν το δίποντο οι «ερυθρόλευκοι»",
-   "url": "https://www.gazzetta.gr/volleyball/volley-league/2599215/kalamata-80-olympiakos-2-3-antedrasan-kai-piran-diponto-oi",
-   "date": "2026-12-30T20:42:21+02:00",
-   "source": "Gazzetta",
-   "weight": 1,
-   "fantasy": false,
-   "report": false
-  },
-  {
-   "title": "LIVE: Βιλερμπάν - Ολυμπιακός",
-   "url": "https://www.gazzetta.gr/basketball/euroleague/live-vilermpan-olympiakos-perigrafi-30-12-2026",
-   "date": "2026-12-30T20:15:00+02:00",
    "source": "Gazzetta",
    "weight": 1,
    "fantasy": false,
