@@ -27,6 +27,13 @@ def pub(monkeypatch, tmp_path):
     return use_public(monkeypatch, tmp_path / "public")
 
 
+@pytest.fixture(autouse=True)
+def _isolate_public(pub):
+    # every test gets its own data/public, so the cached rank sample (fantasy.rank_sample.json) can't leak
+    # between tests (a stale board from one test reused by another gives wrong ranks)
+    return pub
+
+
 def test_decides_frozen_rounds_and_trades(pub, monkeypatch):
     monkeypatch.setattr(autopilot, "actual_points", lambda s: (pd.DataFrame(columns=["round", "gamecode", "person_id", "fp"]), None))
     monkeypatch.setattr(autopilot.history, "load", lambda *a, **k: pd.DataFrame())
@@ -185,7 +192,21 @@ def test_ranks_the_round_just_finished_once(monkeypatch):
     assert done[1]["my_rank"] == 21                                  # the game's own position, used as is
     n = len(calls)
     autopilot._rank(done, ov)
-    assert len(calls) == n                                           # never ranked again
+    assert len(calls) == n                                           # re-ranked, but the cached sample reads no new pages
+
+
+def test_the_current_round_is_reranked_each_update(monkeypatch):
+    # the game posts everyone's points gradually after the games, so the current round's standings keep
+    # settling; its rank must follow each update, while an earlier round stays frozen as it was.
+    vals = iter([71803, 77000])
+    monkeypatch.setattr(autopilot.fantasy, "estimate_rank", lambda *a, **k: next(vals))
+    done = [{"round": 19, "pts": 100.0}, {"round": 20, "pts": 143.3}]
+    ov = {"id": 7, "teams": 500000, "matchday_id": 60, "round": 20, "my_total": 2000.0, "my_position": 36000}
+    autopilot._rank(done, ov)
+    assert done[1]["rank"] == 71803
+    autopilot._rank(done, ov)
+    assert done[1]["rank"] == 77000                                  # re-ranked as the board settled
+    assert "rank" not in done[0]                                     # the earlier round is untouched
 
 
 def test_a_round_frozen_without_a_rank_is_retried(monkeypatch):

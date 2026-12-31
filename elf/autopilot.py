@@ -26,8 +26,7 @@ from . import fantasy, history, optimize
 from .config import BENCH_MULTIPLIER, BUDGET, CAPTAIN_MULTIPLIER, PUBLIC
 from .tracking import _coach_points, actual_points
 
-# Version of the rank estimator. A finished round frozen at an older version is recomputed once with the
-# current one. Bump it whenever fantasy.estimate_rank's result would change. 2 = distribution estimate.
+# Version stamp for which estimator produced a round's rank (provenance). 2 = distribution estimate.
 _RANK_CAL = 2
 
 
@@ -183,40 +182,41 @@ def average_manager(rnd: int, fp: pd.Series, margin: dict) -> float | None:
 
 
 def _rank(done: list[dict], overall: dict) -> None:
-    """The position the autopilot's season total would have in the game's general classification after
-    the round just finished (overall: {id, teams, matchday_id, round, my_total} of that round), and the
-    owner's for comparison (my_rank: personal edition only). Once per round from the final standings;
-    the game's standings of a past matchday are fixed, so an earlier round is never ranked again — except
-    a round left without a rank (board unreachable then) is retried while it is still the finished one."""
+    """The position the autopilot's season total would have in the game's general classification after the
+    round just finished (overall: {id, teams, matchday_id, round, my_total}), and the owner's for comparison
+    (my_rank: personal edition only). The current round is re-ranked on every update: the game posts each
+    team's points gradually after the games, so its standings keep settling for a while, and a rank frozen
+    the moment the games end comes out too optimistic (fewer teams counted above it yet). Once a later round
+    becomes the current one, this round is no longer touched, so it freezes at its last, settled value."""
     total = 0.0
     for e in done:
         total += e["pts"]
-        # only the round the standings are for; redone every run until final, then frozen — but recompute
-        # a round an older ranker produced (rank_cal below the current version, or none): the estimator
-        # changed, so a once-frozen rank from the old code is recomputed once with the new one.
-        if e["round"] != overall.get("round") or (
-                e.get("rank_cal") == _RANK_CAL and e.get("rank_final", True) and e.get("rank") is not None):
-            continue
+        if e["round"] != overall.get("round"):
+            continue                     # earlier rounds are frozen as they were when they were current
         try:
             e["teams"] = overall["teams"]
             e["rank_final"] = bool(overall.get("final", True))
-            e["rank_cal"] = _RANK_CAL       # the estimator version: don't recompute once final at this version
+            e["rank_cal"] = _RANK_CAL           # which estimator version produced this rank (provenance)
             my_total, my_pos = overall.get("my_total"), overall.get("my_position")
             if my_pos is not None:
                 e["my_rank"] = int(my_pos)          # the game's own position for the owner, used as is
             if my_total is not None and my_pos is not None:
                 # the standings sort by the matchday score, not the season total, so there is no board to
                 # binary-search the model's season position on. Estimate it from the total-points
-                # distribution instead (fantasy.estimate_rank), sampled across the board and checked
-                # against the owner's own known position. Validated live to ~2% against two real teams.
-                e["rank"] = fantasy.estimate_rank(total, my_total, my_pos, overall["id"],
-                                                  overall.get("matchday_id"), overall["teams"])
+                # distribution instead (fantasy.estimate_rank, sampling cached per matchday), checked
+                # against the owner's known position.
+                est = fantasy.estimate_rank(total, my_total, my_pos, overall["id"],
+                                            overall.get("matchday_id"), overall["teams"])
+                if est is not None:
+                    e["rank"] = est
+                else:
+                    e.setdefault("rank", None)      # keep the last good number if a run can't place it
             elif my_pos is not None:
-                e["rank"] = None                     # have the position but not the total to place the model
+                e.setdefault("rank", None)           # have the position but not the total to place the model
             else:  # no owner anchor at all (shouldn't happen in the owner's run): best effort
                 e["rank"] = fantasy.rank_of(total, overall["id"], overall.get("matchday_id"), overall["teams"])
         except Exception:  # noqa: BLE001 - the rank is an extra; next run tries again
-            e.pop("rank", None)
+            e.setdefault("rank", None)
 
 
 def update(season: int, rnd: int, trade_rnd: int, rows: list[dict], table: pd.DataFrame,
