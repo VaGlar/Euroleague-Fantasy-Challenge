@@ -146,7 +146,7 @@ jobs:
           python -m elf.publish --repo
           git rm -r -q --cached --ignore-unmatch data/archive data/public/report.json \
             data/public/lineup_log.json data/public/roster_shape.json data/public/health_last.json \
-            data/public/watch.json data/public/watch_state.json
+            data/public/watch.json data/public/watch_state.json data/public/rank_sample.json
 
       - name: Commit data
         if: ${{ env.LIVE == 'true' }}

@@ -13,7 +13,18 @@ code returns now."""
 import base64
 import json
 
+import pytest
+
 from elf import fantasy
+from tests.conftest import use_public
+
+
+@pytest.fixture(autouse=True)
+def _isolate_public(monkeypatch, tmp_path):
+    # fresh data/public per test, so the cached rank sample (fantasy.rank_sample.json) can't leak between
+    # tests: each estimate_rank call re-samples through the mocked endpoint instead of reading a stale board
+    use_public(monkeypatch, tmp_path / "public")
+
 
 TEAMS = 100000
 TOP, SLOPE = 3000.0, 0.02                       # total points by position: TOP at #1, down ~2000 over the board
@@ -44,6 +55,26 @@ def test_fewer_points_is_a_worse_place(monkeypatch):
     behind = fantasy.estimate_rank(total_at(70000), owner_total, owner_pos, 7, 1546, TEAMS)
     ahead = fantasy.estimate_rank(total_at(10000), owner_total, owner_pos, 7, 1546, TEAMS)
     assert ahead < owner_pos < behind                      # the game's own rule, through the estimate
+
+
+def test_the_sample_is_cached_per_matchday(monkeypatch):
+    # the current round is ranked on every update, so the ~250-page board read is cached per matchday; a
+    # second estimate on the same board reads no new pages, but a new matchday re-samples.
+    pages = {"n": 0}
+
+    def get(path, params=None, **k):
+        pages["n"] += 1
+        pos = json.loads(base64.b64decode(params["cursor"]))["tms.position"] if params and "cursor" in params else 0
+        return [{"position": i + 1, "total_pts": total_at(i + 1)} for i in range(pos, min(pos + 25, TEAMS))]
+    monkeypatch.setattr(fantasy, "get", get)
+
+    r1 = fantasy.estimate_rank(total_at(50000), total_at(30000), 30000, 7, 1546, TEAMS)
+    after_first = pages["n"]
+    assert after_first > 1                                  # it read several pages to build the sample
+    r2 = fantasy.estimate_rank(total_at(50000), total_at(30000), 30000, 7, 1546, TEAMS)
+    assert r2 == r1 and pages["n"] == after_first           # same matchday: served from the cache
+    fantasy.estimate_rank(total_at(50000), total_at(30000), 30000, 7, 1547, TEAMS)
+    assert pages["n"] > after_first                        # a new matchday reads the board again
 
 
 def test_it_refuses_when_the_sample_cannot_reproduce_the_owner(monkeypatch):

@@ -3,7 +3,8 @@ the owner's credits and the autopilot's rank lagged a round: proposals at the ol
 credits 3.2 here and 0.3 in the app, «θέση μετά το R12» after round 13. Now:
 - the bot runs an update as soon as the game opens a new round (worker/src/index.js);
 - the credits come from the game's own prices of the team (elf/run.py roster_value);
-- a finished round is ranked from the game's current matchday, again until the final standings
+- a finished round is ranked from the game's current matchday, redone every update while it is the current
+  round (the standings settle gradually after the games), then frozen once a later round takes over
   (elf/run.py fantasy_results, elf/autopilot.py _rank);
 - the page and Telegram say when the prices are still the last round's."""
 import pytest
@@ -44,16 +45,19 @@ def test_no_current_standings_keeps_the_previous_ones():
     assert ov["round"] == 12 and pts == {"12": 1.0}
 
 
-def test_a_provisional_rank_is_redone_until_the_final_one(monkeypatch):
+def test_the_current_rounds_rank_is_redone_until_a_later_round_takes_over(monkeypatch):
+    # the game posts everyone's points gradually after the games, so a round's standings keep settling even
+    # once its games are over (final). The rank is redone every update while it is the current round — not
+    # frozen at `final`, which would leave it too optimistic — and stops only once a later round is current.
     asked = []
     monkeypatch.setattr(autopilot.fantasy, "rank_of", lambda total, *a: asked.append(a[1]) or int(total))
     done = [{"round": 12, "pts": 100.0, "rank": 5, "teams": 1000}, {"round": 13, "pts": 50.0}]
-    cur = {**FS["overall_cur"], "my_total": None}                  # the autopilot's rank only
+    cur = {**FS["overall_cur"], "my_total": None}                  # the autopilot's rank only (no owner anchor)
     autopilot._rank(done, cur)                                     # games over, game not moved on
     assert done[1]["rank"] == 150 and done[1]["rank_final"] is False
-    autopilot._rank(done, cur)                                     # next run: asked again
-    autopilot._rank(done, {**cur, "final": True})                  # the final one
-    autopilot._rank(done, {**cur, "final": True})                  # then never again
+    autopilot._rank(done, cur)                                     # still current: redone
+    autopilot._rank(done, {**cur, "final": True})                 # games final, still current: redone again
+    autopilot._rank(done, {**cur, "final": True, "round": 14, "matchday_id": 1541})   # round 14 now current
     assert asked == [1540, 1540, 1540] and done[1]["rank_final"] is True
     assert done[0]["rank"] == 5                                    # an earlier round is left alone
 

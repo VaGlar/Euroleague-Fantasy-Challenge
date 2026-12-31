@@ -15,7 +15,11 @@ import time
 
 import requests
 
-from .config import FANTASY_API, FANTASY_LEAGUE_ID
+from .config import FANTASY_API, FANTASY_LEAGUE_ID, PUBLIC
+
+# How long a standings sample is reused before re-reading it (seconds). The current round is re-ranked every
+# update while the game's standings settle; the season totals barely move within a day.
+_SAMPLE_TTL_S = 3 * 3600
 
 
 class TokenError(RuntimeError):
@@ -231,6 +235,30 @@ def _sample_totals(tournament_id: int, matchday, teams: int, n: int = 250) -> tu
     return vals, deepest
 
 
+def _cached_sample_totals(tournament_id: int, matchday, teams: int) -> tuple[list[float], int]:
+    """_sample_totals, reused for a few hours per matchday. The current round is ranked on every update (its
+    standings keep settling as the game posts everyone's points after the games), so without this cache that
+    would re-read ~250 pages each run. The season totals barely move within a day; a new matchday, a changed
+    team count or a stale entry re-samples."""
+    path = PUBLIC / "rank_sample.json"
+    teams = int(teams)
+    try:
+        c = json.loads(path.read_text())
+        if (c.get("matchday_id") == matchday and c.get("teams") == teams
+                and time.time() - float(c.get("at", 0)) < _SAMPLE_TTL_S):
+            return c["vals"], int(c["deepest"])
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    vals, deepest = _sample_totals(tournament_id, matchday, teams)
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"matchday_id": matchday, "teams": teams, "deepest": deepest,
+                                    "at": time.time(), "vals": vals}, allow_nan=False))
+    except OSError:
+        pass
+    return vals, deepest
+
+
 def estimate_rank(model_total: float, my_total: float, my_position: int, tournament_id: int,
                   matchday, teams: int, samples: list[float] | None = None,
                   tol: float = 0.15) -> int | None:
@@ -240,15 +268,16 @@ def estimate_rank(model_total: float, my_total: float, my_position: int, tournam
     rank(total) = teams * |{sample > total}| / |sample|. Validated live against two known teams to within
     ~2%. The owner's own total is a built-in check: if the same estimate doesn't reproduce his real
     position within `tol`, the sample is off (wrong board, API change) and we return None rather than a
-    wrong number. Numbers only; the owner's own rank still comes from the game directly, not from here."""
-    if samples is not None:
-        vals = samples
-    else:
-        vals, deepest = _sample_totals(tournament_id, matchday, teams)
+    wrong number. The sample is cached per matchday; a caller may pass a ready `samples` instead. Numbers
+    only; the owner's own rank still comes from the game directly, not from here."""
+    if samples is None:
+        vals, deepest = _cached_sample_totals(tournament_id, matchday, teams)
         # the sample must span the whole board; if the game stopped serving pages early it is only the top
         # of the matchday order, which can slip past the owner check with a biased number -> no number
         if deepest < 0.9 * int(teams):
             return None
+    else:
+        vals = samples
     if not vals:
         return None
 
