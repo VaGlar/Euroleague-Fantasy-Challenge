@@ -3000,10 +3000,10 @@
    "pts": 143.3,
    "raw": 132.9,
    "avg_raw": 119.4,
-   "teams": 532797,
+   "teams": 533357,
    "rank_final": true,
    "rank_cal": 2,
-   "rank": 83032
+   "rank": 77914
   },
   {
    "round": 21,
@@ -3019,7 +3019,7 @@
      "team": "MIL",
      "role": "5άδα",
      "captain": true,
-     "x_now": 23.1
+     "x_now": 22.0
     },
     {
      "id": 3903,
@@ -3030,7 +3030,7 @@
      "team": "HTA",
      "role": "5άδα",
      "captain": false,
-     "x_now": 21.3
+     "x_now": 20.3
     },
     {
      "id": 3938,
@@ -3129,11 +3129,11 @@
      "team": "VIR",
      "role": "πάγκος",
      "captain": false,
-     "x_now": 4.7
+     "x_now": 4.4
     }
    ],
-   "x_total": 154.0,
-   "decided_at": "2027-01-01T05:08+00:00"
+   "x_total": 150.7,
+   "decided_at": "2027-01-02T05:08+00:00"
   }
  ],
  "seed_id": "5a453a755a9b",
@@ -3144,5 +3144,5 @@
   "raw": 2474.2,
   "avg_raw": 2077.5
  },
- "generated": "2027-01-01T05:10:31.032186+00:00"
+ "generated": "2027-01-02T05:11:16.583692+00:00"
 }
